@@ -6,14 +6,35 @@ MAXG = 10
 
 
 def score_matrix(lh, la, rho=-0.06):
+    """Dixon-Coles score matrix. Every corrected cell is clipped at 0 (as in predict.dc_scores) and the matrix is
+    normalised by the sum of the clipped cells, so numerator and denominator use the same tau."""
     k = np.arange(MAXG + 1)
     M = np.outer(poisson.pmf(k, lh), poisson.pmf(k, la))
-    M[0, 0] *= max(1 - lh * la * rho, 0); M[0, 1] *= 1 + lh * rho; M[1, 0] *= 1 + la * rho; M[1, 1] *= 1 - rho
+    M[0, 0] *= max(1 - lh * la * rho, 0); M[0, 1] *= max(1 + lh * rho, 0)
+    M[1, 0] *= max(1 + la * rho, 0); M[1, 1] *= max(1 - rho, 0)
     return M / M.sum()
 
 
-def goal_markets(lh, la, rho=-0.06):
-    M = score_matrix(lh, la, rho)
+def calibrated_matrix(lh, la, rho, T):
+    """One calibrated score distribution for a match, from which every goal market is read.
+
+    1. stretch the expected total (goals_k around goals_mu), 2. Dixon-Coles matrix, 3. rescale the home-win, draw and
+    away-win regions so their sums equal the 1X2 temperature-scaled probabilities. Within each region the shape of the
+    score distribution is kept, so 1X2, BTTS, over/under and correct score all describe the same matrix.
+    """
+    h, a = stretch_goals(lh, la, T.get("goals_k", 1.0), T.get("goals_mu", lh + la))
+    M = score_matrix(float(h), float(a), rho)
+    t1 = T.get("1x2", 1.0)
+    if t1 != 1.0:
+        lo, dg, up = np.tril(np.ones_like(M), -1), np.eye(len(M)), np.triu(np.ones_like(M), 1)
+        p = np.array([(M * lo).sum(), np.trace(M), (M * up).sum()])
+        q = temper(p[None, :], t1)[0]
+        M = M * (lo * q[0] / p[0] + dg * q[1] / p[1] + up * q[2] / p[2])
+    return M / M.sum()
+
+
+def matrix_markets(M):
+    """1X2, BTTS, goal lines and the likeliest score from a score matrix."""
     tot = np.add.outer(np.arange(MAXG + 1), np.arange(MAXG + 1))
     out = {"p_home": np.tril(M, -1).sum(), "p_draw": np.trace(M), "p_away": np.triu(M, 1).sum(),
            "p_btts": M[1:, 1:].sum()}
@@ -22,6 +43,11 @@ def goal_markets(lh, la, rho=-0.06):
     i, j = np.unravel_index(M.argmax(), M.shape)
     out["likely_score"] = f"{i}-{j}"
     return out
+
+
+def goal_markets(lh, la, rho=-0.06):
+    """Uncalibrated goal markets from the raw expected goals."""
+    return matrix_markets(score_matrix(lh, la, rho))
 
 
 def nb_sf(line, mu, alpha):
@@ -156,6 +182,20 @@ def kelly(p, odds, fraction=0.25, cap=0.05):
     p, o = np.asarray(p, float), np.asarray(odds, float)
     f = (p * o - 1) / (o - 1)
     return np.clip(np.nan_to_num(fraction * f, nan=0.0), 0, cap)
+
+
+def cap_stakes(stakes, match, day, match_cap=0.05, day_cap=0.10):
+    """Scale stakes down so that no match carries more than match_cap and no day more than day_cap of the bankroll.
+
+    stakes: (n,) per-bet Kelly stakes; match, day: (n,) labels. Bets on the same match (1X2, over/under, BTTS) are
+    correlated, so the per-bet 5% cap alone lets their risk add up.
+    """
+    s = np.asarray(stakes, float).copy(); match = np.asarray(match); day = np.asarray(day)
+    for labels, cap in ((match, match_cap), (day, day_cap)):
+        for g in np.unique(labels):
+            i = labels == g; tot = s[i].sum()
+            if tot > cap: s[i] *= cap / tot
+    return s
 
 
 def max_drawdown(pnl):

@@ -28,13 +28,13 @@ from features import build
 from models import GBM, DeepNet, dc_walk, corner_walk, TARGETS
 from markets import (goal_markets, nb_sf, nb_alpha, rps, logloss, pois_dev, devig_shin, temper, fit_temperature,
                      kelly, max_drawdown, corner_joint, fit_corner_dispersion, corner_markets, CMAX, fit_nb_alpha,
-                     stretch_goals, fit_goal_stretch)
+                     fit_goal_stretch, calibrated_matrix, matrix_markets, fit_rho)
 
 OUT = ROOT / "engine" / "output"; OUT.mkdir(parents=True, exist_ok=True)
 WARMUP = ["2223"]                      # predicted out of sample only to fit the first test season's calibration
 TEST = ["2324", "2425", "2526", "2627"]
 HOLDOUT_START = pd.Timestamp("2027-01-01")   # never scored unless --final: keep it untouched while tuning
-RHO = -0.06
+RHO = -0.06   # low-score correction for the warm-up season only; test seasons fit it on earlier seasons (fit_rhos)
 EDGE = 0.05
 BLEND_W = 0.5   # model share when blending with the market
 MIN_GATE_BETS = 200
@@ -104,9 +104,20 @@ def main(nn_seeds=3, final=False):
 
 
 # ---------------------------------------------------------------- probabilities
-def probs(P):
+def fit_rhos(P):
+    """Dixon-Coles rho per test season, by maximum likelihood on the ensemble's out-of-sample forecasts of earlier
+    seasons (warm-up included): the same procedure predict.py uses on all of them."""
+    E = P[(P.model == "Ensemble")].dropna(subset=["lam_hg", "lam_ag", "hg", "ag"])
+    out = {s: RHO for s in WARMUP}
+    for s in TEST:
+        past = E[E.season < s]
+        out[s] = fit_rho(past.lam_hg, past.lam_ag, past.hg, past.ag)[0] if len(past) else RHO
+    return out
+
+
+def probs(P, rhos):
     """Add market probabilities to a predictions frame."""
-    rows = [goal_markets(h, a, RHO) if pd.notna(h) else {} for h, a in zip(P.lam_hg, P.lam_ag)]
+    rows = [goal_markets(h, a, rhos.get(s, RHO)) if pd.notna(h) else {} for h, a, s in zip(P.lam_hg, P.lam_ag, P.season)]
     G = pd.DataFrame(rows, index=P.index)
     P = pd.concat([P, G], axis=1)
     tc = P.lam_hcard + P.lam_acard
@@ -131,41 +142,44 @@ def card_dispersion(P):
     return P, out
 
 
-def fit_temps(E):
-    """Calibration from out-of-sample ensemble forecasts with known results (E needs lam_hg, lam_ag, p_home.., hg, ag).
+def fit_temps(E, rho):
+    """Calibration from out-of-sample ensemble forecasts with known results (E needs lam_hg, lam_ag, hg, ag).
 
-    1X2: temperature scaling. Goal lines: a stretch of the expected-total spread (goals_k, around goals_mu), which
-    moves every line consistently; a temperature fitted on the 2.5 line and applied to all lines made 1.5 and 3.5
-    much worse. BTTS is left raw: its fitted temperature swung between 0.48 and 0.83 by season and hurt out of sample.
+    Goal totals: a stretch of the expected-total spread (goals_k, around goals_mu), which moves every line
+    consistently (a temperature fitted on the 2.5 line made 1.5 and 3.5 much worse). 1X2: a temperature fitted on the
+    1X2 of the stretched matrix. calibrated_matrix applies both to one score matrix, so BTTS, every goal line and
+    correct score are read from the same distribution as the 1X2.
     """
     y = np.select([E.hg > E.ag, E.hg == E.ag], [0, 1], 2)
     k, mu = fit_goal_stretch(E.lam_hg, E.lam_ag, E.hg, E.ag)
-    return {"1x2": fit_temperature(E[["p_home", "p_draw", "p_away"]].values.astype(float), y), "goals_k": k, "goals_mu": mu}
+    T = {"1x2": 1.0, "goals_k": k, "goals_mu": mu}
+    p1 = np.array([[g["p_home"], g["p_draw"], g["p_away"]] for g in
+                   (matrix_markets(calibrated_matrix(h, a, rho, T)) for h, a in zip(E.lam_hg, E.lam_ag))])
+    T["1x2"] = fit_temperature(p1, y)
+    return T
 
 
-def goal_lines(lh, la, T, rho=RHO):
-    """Calibrated over-probabilities for GOAL_LINES: {line: array}."""
-    h, a = stretch_goals(lh, la, T["goals_k"], T["goals_mu"])
-    G = [goal_markets(x, z, rho) for x, z in zip(h, a)]
-    return {line: np.array([g[f"p_goals_over_{line}"] for g in G]) for line in GOAL_LINES}
+def calibrated_markets(lh, la, T, rho):
+    """Every goal market from the calibrated score matrix, one row per match."""
+    return pd.DataFrame([matrix_markets(calibrated_matrix(h, a, rho, T)) for h, a in zip(lh, la)])
 
 
-def apply_temps(E, T, rho=RHO):
+def apply_temps(E, T, rho):
     E = E.copy()
-    E[["p_home", "p_draw", "p_away"]] = temper(E[["p_home", "p_draw", "p_away"]].values.astype(float), T["1x2"])
-    for line, p in goal_lines(E.lam_hg.values.astype(float), E.lam_ag.values.astype(float), T, rho).items():
-        E[f"p_goals_over_{line}"] = p
+    G = calibrated_markets(E.lam_hg.values.astype(float), E.lam_ag.values.astype(float), T, rho)
+    for c in G.columns:
+        E[c] = G[c].values
     return E
 
 
-def calibrate(P):
-    """Adds model CAL: the ensemble with temperatures fitted on all earlier seasons (warm-up included)."""
+def calibrate(P, rhos):
+    """Adds model CAL: the ensemble with calibration (rho, stretch, 1X2 temperature) fitted on earlier seasons only."""
     E = P[P.model == "Ensemble"]; out, temps = [], {}
     for s in TEST:
-        past = E[E.season < s]
-        T = fit_temps(past) if len(past) else {"1x2": 1.0, "goals_k": 1.0, "goals_mu": 2.6}
-        temps[s] = T
-        out.append(apply_temps(E[E.season == s], T).assign(model=CAL))
+        past = E[E.season < s].dropna(subset=["lam_hg", "lam_ag", "hg", "ag"])
+        T = fit_temps(past, rhos[s]) if len(past) else {"1x2": 1.0, "goals_k": 1.0, "goals_mu": 2.6}
+        temps[s] = {**T, "rho": rhos[s]}
+        out.append(apply_temps(E[E.season == s], T, rhos[s]).assign(model=CAL))
     return pd.concat([P, *out]), temps
 
 
@@ -281,8 +295,9 @@ def backtest(p, odds, y, close_fair, dates, rng, threshold=EDGE):
 # ---------------------------------------------------------------- scoring
 def score(P):
     P, card_alpha = card_dispersion(P)
-    P = probs(P)
-    P, temps = calibrate(P)
+    rhos = fit_rhos(P)
+    P = probs(P, rhos)
+    P, temps = calibrate(P, rhos)
     P, corner_out = corners(P)
     P = P[P.season.isin(TEST)]
     base = P[P.model == "GBM"].copy()
@@ -291,7 +306,7 @@ def score(P):
     out = {"by_model": [], "betting": [], "calibration": {}, "calibration_detail": {}, "n_by_season": base.season.value_counts().to_dict(),
            "temperature": temps, "edge": {}, "paired": [], "threshold_curve": [], "baseline_all_outcomes": [],
            "corners": corner_out, "card_dispersion": card_alpha,
-           "settings": {"edge": EDGE, "rho": RHO, "blend_w": BLEND_W, "min_gate_bets": MIN_GATE_BETS, "test": TEST, "warmup": WARMUP}}
+           "settings": {"edge": EDGE, "rho": rhos, "blend_w": BLEND_W, "min_gate_bets": MIN_GATE_BETS, "test": TEST, "warmup": WARMUP}}
     y_res = np.select([base.hg > base.ag, base.hg == base.ag], [0, 1], 2)
     y_o25 = ((base.hg + base.ag) > 2.5).astype(int).values
     y_btts = ((base.hg > 0) & (base.ag > 0)).astype(int)

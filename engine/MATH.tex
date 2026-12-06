@@ -22,10 +22,11 @@ status are reported separately in \texttt{README.md} and \texttt{output/eval.jso
 \subsection{Elo rating}
 For a home team $h$ and away team $a$ with pre-match ratings $E_h,E_a$,
 \begin{equation}
-  p_{\mathrm{Elo}} = \Pr(h\text{ beats }a)
+  p_{\mathrm{Elo}} = \mathbb{E}[s]
   = \frac{1}{1 + 10^{-(E_h + \mathrm{HFA} - E_a)/400}},
   \qquad \mathrm{HFA}=65.
 \end{equation}
+$p_{\mathrm{Elo}}$ is the home team's \emph{expected score} (a draw counts as one half), not its win probability.
 Let the realized home result be $s\in\{1,0.5,0\}$ (win/draw/loss) and goals be $g_h,g_a$.
 The goal-difference multiplier and update are
 \begin{align}
@@ -43,9 +44,9 @@ $H\in\{8,40\}$ matches, and decay $w=0.5^{1/H}$,
   S_t = w S_{t-1} + x_t, \qquad N_t = w N_{t-1} + \mathbf{1}[x_t\ \text{observed}].
 \end{equation}
 With league baseline $\bar{x}_{\mathrm{lg}}$ (rolling per-team league mean) and shrinkage
-$\lambda=\mathrm{SHRINK}=6$ pseudo-matches, the league-relative rate is
+$\kappa=\mathrm{SHRINK}=6$ pseudo-matches, the league-relative rate is
 \begin{equation}
-  r = \frac{S + \lambda \bar{x}_{\mathrm{lg}}}{N+\lambda}\,\frac{1}{\bar{x}_{\mathrm{lg}}}.
+  r = \frac{S + \kappa \bar{x}_{\mathrm{lg}}}{N+\kappa}\,\frac{1}{\bar{x}_{\mathrm{lg}}}.
 \end{equation}
 Thus $r\approx 1$ is league average. Sparse streams (e.g. xG/ESPN-only fields) return missing
 when there is no history.
@@ -79,7 +80,7 @@ The model is a Poisson log-linear GLM. For home goals $y_h$ and away goals $y_a$
   \log \mathbb{E}[y_a] &= \mu + \alpha_a + \delta_h,
 \end{align}
 where $\mu$ is an intercept, $\gamma$ is home-field advantage, $\alpha$ is attack strength, and
-$\delta$ is defence strength. It is fit as a weighted Poisson GLM with L2 regularization
+$\delta$ is defensive \emph{weakness}: a higher $\delta$ means more goals conceded. It is fit as a weighted Poisson GLM with L2 regularization
 (\texttt{alpha}=0.002). Predicted rates are
 \begin{equation}
   \hat\lambda_h = \exp(\mu+\gamma+\alpha_h+\delta_a),\qquad
@@ -159,12 +160,15 @@ The low-score dependence correction $\tau_\rho$ is
   \tau_\rho(1,0)=1+\lambda_a\rho,\quad
   \tau_\rho(1,1)=1-\rho,
 \end{equation}
-and $\tau_\rho(i,j)=1$ otherwise. The normalized score matrix is
+and $\tau_\rho(i,j)=1$ otherwise. With $\tau^+_\rho=\max(\tau_\rho,0)$ in every cell, the normalized
+score matrix is
 \begin{equation}
-  P(i,j)=\frac{P_0(i,j)\,\max(\tau_\rho(i,j),0\ \text{for }(0,0))}{\sum_{u=0}^{\mathrm{MAXG}}\sum_{v=0}^{\mathrm{MAXG}} P_0(u,v)\,\tau_\rho(u,v)}.
+  P(i,j)=\frac{P_0(i,j)\,\tau^+_\rho(i,j)}{\sum_{u=0}^{\mathrm{MAXG}}\sum_{v=0}^{\mathrm{MAXG}} P_0(u,v)\,\tau^+_\rho(u,v)}.
 \end{equation}
-The parameter $\rho$ is selected by maximum likelihood on out-of-sample expected goals/actual
-scores:
+The season simulation (\S\ref{sec:sim}) samples from exactly this distribution. The parameter $\rho$ is
+selected by maximum likelihood on out-of-sample expected goals and actual scores. In
+\texttt{evaluate.py} it is refitted for each test season on the earlier seasons only; \texttt{predict.py}
+fits it the same way on all out-of-sample predictions:
 \begin{equation}
   \hat\rho = \arg\max_{\rho\in\mathcal{G}} \sum_{n} \log P_\rho(g_{h,n},g_{a,n}).
 \end{equation}
@@ -178,6 +182,11 @@ scores:
 
 \section{Calibration (\texttt{markets.py}, \texttt{evaluate.py}, \texttt{predict.py})}
 
+Every calibration parameter ($\rho$, $k$, $\mu$, $T$, the card dispersion $\alpha$ and the corner parameters
+$\alpha_T, c$) is fitted, for each test season, on out-of-sample forecasts of \emph{earlier} seasons only (the
+2022/23 warm-up season included) and then applied to that season. For live forecasts the same fits use every
+out-of-sample prediction. Matches from 1 January 2027 are a holdout that is not scored while tuning.
+
 \subsection{Temperature scaling}
 For a probability vector $p$ (e.g. 1X2),
 \begin{equation}
@@ -187,8 +196,9 @@ For a binary probability $p$,
 \begin{equation}
   q(T)=\sigma\!\left(T\,\operatorname{logit}(p)\right)=\frac{1}{1+\exp(-T\log\frac{p}{1-p})}.
 \end{equation}
-The temperature $T$ is fit by minimizing negative log-likelihood on past out-of-sample
-predictions (grid search in code).
+$T$ multiplies the log-probabilities, so it acts as an \emph{inverse} temperature: $T>1$ sharpens the
+probabilities and $T<1$ flattens them. The fitted 1X2 values are $1.2$--$1.35$, so the raw ensemble is too
+cautious. $T$ is fit by minimizing negative log-likelihood (grid search in code).
 
 \subsection{Goal-total spread stretch}
 To calibrate all goal lines consistently, the expected total is stretched around center $\mu$
@@ -203,7 +213,19 @@ totals $y=g_h+g_a$:
 \begin{equation}
   k = \arg\min_{k} -\frac{1}{n}\sum_{i=1}^{n}\log \mathrm{Pois}(y_i;\lambda_{h,i}'+\lambda_{a,i}').
 \end{equation}
-Calibrated over/under probabilities are then computed from $P_{\rho}(\cdot,\cdot;\lambda_h',\lambda_a')$.
+\subsection{One calibrated score matrix}
+All goal markets of a match are read from one matrix, so they cannot contradict each other:
+\begin{enumerate}[nosep]
+  \item stretch the expected goals: $(\lambda_h',\lambda_a')$ as above;
+  \item build $P_\rho(i,j;\lambda_h',\lambda_a')$;
+  \item fit $T$ on the 1X2 of this stretched matrix, and rescale its three regions to the tempered 1X2:
+  \begin{equation}
+    \tilde P(i,j) = P(i,j)\,\frac{q_{r(i,j)}(T)}{p_{r(i,j)}},\qquad
+    r(i,j)\in\{H,D,A\},\quad p_r=\sum_{(u,v)\in r}P(u,v).
+  \end{equation}
+\end{enumerate}
+1X2, BTTS, every over/under line and the score probabilities all come from $\tilde P$. Within each region the
+shape of the score distribution is kept.
 
 \section{Cards and corners distributions (\texttt{markets.py})}
 
@@ -233,7 +255,12 @@ Thus the joint distribution is
              P_{\mathrm{BetaBin}}(H=h\mid T=h+a; c\pi,c(1-\pi)).
 \end{equation}
 Corner markets (team totals, match total, most corners, handicaps) are computed by summing this
-joint mass. Parameters $(\alpha_T,c)$ are fit by MLE on out-of-sample forecasts.
+joint mass. The implied covariance is
+\begin{equation}
+  \operatorname{Cov}(H,A)=\pi(1-\pi)\,\mu_T^2\,\frac{c\,\alpha_T-1}{c+1},
+\end{equation}
+which is negative only when $c\,\alpha_T<1$. The fitted values give $c\,\alpha_T\approx 0.2$--$0.26$ in every
+season; \texttt{predict.py} warns if the product reaches 1. Parameters $(\alpha_T,c)$ are fit by MLE on out-of-sample forecasts.
 
 \section{Odds de-vigging, value, and staking (\texttt{markets.py})}
 
@@ -254,7 +281,9 @@ The staked fraction of bankroll is fractional Kelly:
 \begin{equation}
   s = \operatorname{clip}(\phi f^*,\,0,\,s_{\max}),\qquad \phi=0.25,\; s_{\max}=0.05,
 \end{equation}
-and is set to zero when there is no positive edge or when the betting gate is closed.
+and is set to zero when there is no positive edge or when the betting gate is closed. Bets on the same match
+(1X2 and over/under) are correlated, so after the per-bet cap all stakes on one match are scaled down
+proportionally to at most $5\%$ of the bankroll in total, and all stakes on one day to at most $10\%$.
 
 \section{Evaluation metrics (\texttt{markets.py}, \texttt{evaluate.py})}
 
@@ -283,13 +312,16 @@ Evaluation also includes paired per-match loss differences (mean/SE/$t$), encomp
 tests against market probabilities, edge-slope regressions on model-market disagreement, and
 walk-forward backtests (ROI, drawdown, CLV) under a betting gate.
 
-\section{Season simulation (\texttt{predict.py})}
+\section{Season simulation (\texttt{predict.py})}\label{sec:sim}
 
 For remaining fixtures with baseline rates $(\lambda_h,\lambda_a)$, each simulated season draws
 independent team attack/defence shocks
 \begin{equation}
-  \epsilon^{\mathrm{att}}_t,\epsilon^{\mathrm{def}}_t \sim \mathcal{N}(0,0.08^2),
+  \epsilon^{\mathrm{att}}_t,\epsilon^{\mathrm{def}}_t \sim \mathcal{N}(-\sigma^2/2,\,\sigma^2),\qquad \sigma=0.08,
 \end{equation}
+The mean $-\sigma^2/2$ makes $\mathbb{E}[\exp(\epsilon^{\mathrm{att}}+\epsilon^{\mathrm{def}})]=1$; with mean 0 the
+shocks would raise expected goals by $e^{\sigma^2}-1\approx 0.64\%$. $\sigma=0.08$ is a fixed
+judgement of how much team strength is uncertain over the rest of a season; it has not been fitted.
 and sets match rates
 \begin{equation}
   \Lambda_h=\lambda_h\exp(\epsilon^{\mathrm{att}}_h+\epsilon^{\mathrm{def}}_a),\qquad

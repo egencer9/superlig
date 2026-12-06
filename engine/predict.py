@@ -3,7 +3,7 @@
 Usage: python engine/predict.py [--sims 20000] [--seeds 5]
 Writes engine/output/: predictions_next.csv, simulation.csv, team_ratings.csv, engine_results.json
 
-Probabilities for next week are temperature-calibrated (temperatures fitted on evaluate.py's out-of-sample
+Probabilities for next week are calibrated (temperatures fitted on evaluate.py's out-of-sample
 predictions) and compared with the latest odds in data/current/fd_fixtures.csv (fetch.py). Suggested stakes are
 quarter Kelly, and stay at 0 unless evaluate.py's betting gate is open for that market.
 """
@@ -15,8 +15,8 @@ warnings.filterwarnings("ignore")
 from data import load_matches, load_fixtures, load_upcoming_odds, load_corner_odds, CORNER_ODDS, ROOT, DISPLAY, BIG4
 from features import build
 from models import GBM, DeepNet, DixonColes, corner_frame, TARGETS
-from markets import (goal_markets, score_matrix, nb_sf, fit_rho, devig_shin, temper, kelly, corner_joint,
-                     corner_markets, fit_corner_dispersion, fit_nb_alpha, TOTAL_LINES, TEAM_LINES, HANDICAPS)
+from markets import (goal_markets, nb_sf, fit_rho, devig_shin, kelly, cap_stakes, corner_joint, calibrated_matrix,
+                     matrix_markets, corner_markets, fit_corner_dispersion, fit_nb_alpha, TOTAL_LINES, TEAM_LINES, HANDICAPS)
 
 OUT = ROOT / "engine" / "output"; OUT.mkdir(parents=True, exist_ok=True)
 SEASON_FIX = ROOT / "data" / "current" / "season_2627_fixtures.csv"
@@ -28,6 +28,8 @@ CARD_ALPHA_DEFAULT = 0.07
 EDGE = 0.05          # same threshold as the evaluate.py backtest
 MAX_PLAUSIBLE_EV = 0.15   # above this the model most likely lacks information the market has (team news): flagged
 GOAL_LINES = (0.5, 1.5, 2.5, 3.5, 4.5)
+MATCH_CAP, DAY_CAP = 0.05, 0.10   # most bankroll staked on one match (all its markets) and on one day
+SHOCK_SD = 0.08   # season simulation: sd of each team's attack and defence shift (log scale)
 
 
 def fitted_calibration():
@@ -42,8 +44,7 @@ def fitted_calibration():
     q = q[q.model == "Ensemble"].dropna(subset=["lam_hg", "lam_ag", "hg", "ag"])
     rho = fit_rho(q.lam_hg, q.lam_ag, q.hg, q.ag)[0]
     from evaluate import fit_temps
-    G = pd.DataFrame([goal_markets(h, a, rho) for h, a in zip(q.lam_hg, q.lam_ag)], index=q.index)
-    return rho, fit_temps(pd.concat([q[["hg", "ag", "lam_hg", "lam_ag"]], G], axis=1))
+    return rho, fit_temps(q, rho)
 
 
 def fitted_card_dispersion():
@@ -217,6 +218,9 @@ def main(sims=20000, seeds=5):
     pc_ = pd.DataFrame([cdc.rates(h, a) for h, a in zip(rem.home, rem.away)], columns=["hc", "ac"], index=rem.index)
     ens[["hc", "ac"]] = (pn[["hc", "ac"]] + pc_) / 2
     C_ALPHA, C_CONC = fitted_corner_dispersion()
+    if C_ALPHA * C_CONC >= 1:   # Cov(home, away) = pi(1-pi) mu^2 (conc*alpha - 1)/(conc + 1): negative only below 1
+        print(f"WARNING: corner conc*alpha_total = {C_ALPHA * C_CONC:.2f} >= 1, home and away corners are no longer "
+              "negatively correlated", flush=True)
     print(f"models {time.time() - t0:.0f}s", flush=True)
 
     a_cards = fitted_card_dispersion()   # same out-of-sample fit as the evaluate.py test
@@ -229,14 +233,11 @@ def main(sims=20000, seeds=5):
     rows = []
     for i in np.where(is_next)[0]:
         r = rem.iloc[i]; e = ens.iloc[i]
-        g = goal_markets(e.hg, e.ag, RHO); M = score_matrix(e.hg, e.ag, RHO)
-        raw = {k: g[k] for k in ("p_home", "p_draw", "p_away")}
-        # calibration (evaluate.py found the raw probabilities too cautious): 1X2 temperature; goal lines from the
-        # expected-total spread stretched by goals_k, so every line stays consistent
-        g["p_home"], g["p_draw"], g["p_away"] = temper(np.array([[g["p_home"], g["p_draw"], g["p_away"]]]), TEMP["1x2"])[0]
-        from evaluate import goal_lines
-        for line, p in goal_lines(np.array([e.hg]), np.array([e.ag]), TEMP, RHO).items():
-            g[f"p_goals_over_{line}"] = float(p[0])
+        raw = {k: v for k, v in goal_markets(e.hg, e.ag, RHO).items() if k in ("p_home", "p_draw", "p_away")}
+        # calibration (evaluate.py found the raw probabilities too cautious): one calibrated score matrix (stretched
+        # expected total, 1X2 temperature) gives 1X2, BTTS, every goal line and the scores, so they agree
+        M = calibrated_matrix(e.hg, e.ag, RHO, TEMP)
+        g = {k: (float(v) if k != "likely_score" else v) for k, v in matrix_markets(M).items()}
         top = sorted(((M[a, b], f"{a}-{b}") for a in range(6) for b in range(6)), reverse=True)[:5]
         cells = [(M[a, b], a, b) for a in range(MAXS) for b in range(MAXS)]
         best = lambda cond: max((c for c in cells if cond(c[1], c[2])), key=lambda c: c[0])
@@ -265,6 +266,12 @@ def main(sims=20000, seeds=5):
             row[f"p_away_cards_over_{line}"] = float(nb_sf(line, e.acard, a_cards))
         row.update(market_view(row, upk.get((r.home, r.away)), gate, T_mkt, now))
         rows.append(row)
+    # combined risk: correlated bets on one match (1X2 and over/under) and all bets of a day share a cap
+    keys = [(j, k) for j, r in enumerate(rows) for k in ("stake_1x2", "stake_ou25") if r.get(k, 0) > 0]
+    if keys:
+        capped = cap_stakes([rows[j][k] for j, k in keys], [j for j, _ in keys], [rows[j]["date"] for j, _ in keys],
+                            MATCH_CAP, DAY_CAP)
+        for (j, k), v in zip(keys, capped): rows[j][k] = float(v)
     corner_vals = corner_values(rows, load_corner_odds(), pd.Timestamp.now(tz="Europe/Istanbul").strftime("%Y-%m-%d %H:%M"))
     rows = [{k: v for k, v in r.items() if k not in ("home_fd", "away_fd")} for r in rows]
     nextdf = pd.DataFrame(rows)
@@ -298,7 +305,8 @@ def main(sims=20000, seeds=5):
     for b0 in range(0, sims, B):
         nb = min(B, sims - b0)
         # team-strength uncertainty: each simulated season draws its own attack/defence shift per team
-        att = rng.normal(0, 0.08, (nb, nT)); dfn = rng.normal(0, 0.08, (nb, nT))
+        # mean -sd^2/2 per shock: each rate gets two shocks, so E[exp(att + dfn)] = 1 and expected goals are unbiased
+        att = rng.normal(-SHOCK_SD ** 2 / 2, SHOCK_SD, (nb, nT)); dfn = rng.normal(-SHOCK_SD ** 2 / 2, SHOCK_SD, (nb, nT))
         LH = lh[None] * np.exp(att[:, H] + dfn[:, A]); LA = la[None] * np.exp(att[:, A] + dfn[:, H])
         GH, GA = dc_scores(LH, LA, RHO, rng)
         pts = np.tile(pts0, (nb, 1)); gd = np.tile(gd0, (nb, 1)); gf = np.tile(gf0, (nb, 1))
