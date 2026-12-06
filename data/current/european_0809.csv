@@ -1,0 +1,13 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+0809,2008-07-30,2008-07-30T18:00Z,Fenerbahce,UCL,uefa.champions,Qualifying Second Round,H,MTK Hungaria,2,0,W,played,251102
+0809,2008-08-06,2008-08-06T18:45Z,Fenerbahce,UCL,uefa.champions,Qualifying Second Round,A,MTK Hungaria,5,0,W,played,251117
+0809,2008-08-13,2008-08-13T19:00Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,A,Partizan Belgrade,2,2,D,played,252053
+0809,2008-08-13,2008-08-13T18:15Z,Galatasaray,UCL,uefa.champions,Qualifying Third Round,H,FCSB,2,2,D,played,252062
+0809,2008-08-27,2008-08-27T18:00Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,H,Partizan Belgrade,2,1,W,played,252422
+0809,2008-08-27,2008-08-27T17:45Z,Galatasaray,UCL,uefa.champions,Qualifying Third Round,A,FCSB,0,1,L,played,252421
+0809,2008-09-17,2008-09-17T18:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,A,FC Porto,1,3,L,played,254735
+0809,2008-09-30,2008-09-30T18:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,H,Dynamo Kyiv,0,0,D,played,254666
+0809,2008-10-21,2008-10-21T18:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,H,Arsenal,2,5,L,played,254745
+0809,2008-11-05,2008-11-05T19:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,A,Arsenal,0,0,D,played,254705
+0809,2008-11-25,2008-11-25T19:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,H,FC Porto,1,2,L,played,254753
+0809,2008-12-10,2008-12-10T19:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,A,Dynamo Kyiv,0,1,L,played,254734

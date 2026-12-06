@@ -1,0 +1,51 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+2526,2025-07-24,2025-07-24T18:00Z,Besiktas,UEL qual,uefa.europa_qual,Second Round,H,Shakhtar Donetsk,2,4,L,played,741731
+2526,2025-07-24,2025-07-24T17:00Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,A,Cherno More,1,0,W,played,741756
+2526,2025-07-31,2025-07-31T18:00Z,Besiktas,UEL qual,uefa.europa_qual,Second Round,A,Shakhtar Donetsk,0,2,L,played,741740
+2526,2025-07-31,2025-07-31T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,H,Cherno More,4,0,W,played,741757
+2526,2025-08-06,2025-08-06T19:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Third Round,A,Feyenoord Rotterdam,1,2,L,played,754708
+2526,2025-08-07,2025-08-07T18:45Z,Besiktas,UECL qual,uefa.europa.conf_qual,Third Round,A,St Patrick's Athletic,4,1,W,played,755158
+2526,2025-08-07,2025-08-07T17:00Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Third Round,A,Viking FK,3,1,W,played,755153
+2526,2025-08-12,2025-08-12T17:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Third Round,H,Feyenoord Rotterdam,5,2,W,played,754715
+2526,2025-08-13,2025-08-13T16:00Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Third Round,H,Viking FK,1,1,D,played,755181
+2526,2025-08-14,2025-08-14T18:00Z,Besiktas,UECL qual,uefa.europa.conf_qual,Third Round,H,St Patrick's Athletic,3,2,W,played,755187
+2526,2025-08-20,2025-08-20T19:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Playoff Round,H,Benfica,0,0,D,played,756217
+2526,2025-08-21,2025-08-21T18:15Z,Besiktas,UECL qual,uefa.europa.conf_qual,Playoff Round,A,Lausanne Sports,1,1,D,played,756307
+2526,2025-08-21,2025-08-21T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Playoff Round,H,CSU Craiova,1,2,L,played,756273
+2526,2025-08-21,2025-08-21T18:00Z,Samsunspor,UEL qual,uefa.europa_qual,Playoff Round,A,Panathinaikos,1,2,L,played,755469
+2526,2025-08-27,2025-08-27T19:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Playoff Round,A,Benfica,0,1,L,played,756226
+2526,2025-08-28,2025-08-28T17:00Z,Besiktas,UECL qual,uefa.europa.conf_qual,Playoff Round,H,Lausanne Sports,0,1,L,played,756308
+2526,2025-08-28,2025-08-28T17:30Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Playoff Round,A,CSU Craiova,1,3,L,played,756274
+2526,2025-08-28,2025-08-28T17:00Z,Samsunspor,UEL qual,uefa.europa_qual,Playoff Round,H,Panathinaikos,0,0,D,played,755471
+2526,2025-09-18,2025-09-18T19:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,Eintracht Frankfurt,1,5,L,played,757668
+2526,2025-09-24,2025-09-24T19:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,Dinamo Zagreb,1,3,L,played,757800
+2526,2025-09-30,2025-09-30T19:00Z,Galatasaray,UCL,uefa.champions,League Phase,H,Liverpool,1,0,W,played,757676
+2526,2025-10-02,2025-10-02T16:45Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Nice,2,1,W,played,757817
+2526,2025-10-02,2025-10-02T19:00Z,Samsunspor,UECL,uefa.europa.conf,League Phase,A,Legia Warsaw,1,0,W,played,757974
+2526,2025-10-22,2025-10-22T16:45Z,Galatasaray,UCL,uefa.champions,League Phase,H,Bodo/Glimt,3,1,W,played,757698
+2526,2025-10-23,2025-10-23T16:45Z,Fenerbahce,UEL,uefa.europa,League Phase,H,VfB Stuttgart,1,0,W,played,757841
+2526,2025-10-23,2025-10-23T19:00Z,Samsunspor,UECL,uefa.europa.conf,League Phase,H,Dynamo Kyiv,3,0,W,played,757993
+2526,2025-11-05,2025-11-05T20:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,Ajax Amsterdam,3,0,W,played,757721
+2526,2025-11-06,2025-11-06T20:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,Viktoria Plzen,0,0,D,played,757863
+2526,2025-11-06,2025-11-06T17:45Z,Samsunspor,UECL,uefa.europa.conf,League Phase,H,Hamrun Spartans,3,0,W,played,758001
+2526,2025-11-25,2025-11-25T17:45Z,Galatasaray,UCL,uefa.champions,League Phase,H,Union St.-Gilloise,0,1,L,played,757726
+2526,2025-11-27,2025-11-27T17:45Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Ferencvaros,1,1,D,played,757871
+2526,2025-11-27,2025-11-27T20:00Z,Samsunspor,UECL,uefa.europa.conf,League Phase,A,Breidablik,2,2,D,played,758029
+2526,2025-12-09,2025-12-09T20:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,AS Monaco,0,1,L,played,757751
+2526,2025-12-11,2025-12-11T20:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,SK Brann,4,0,W,played,757900
+2526,2025-12-11,2025-12-11T17:45Z,Samsunspor,UECL,uefa.europa.conf,League Phase,H,AEK Athens,1,2,L,played,758039
+2526,2025-12-18,2025-12-18T20:00Z,Samsunspor,UECL,uefa.europa.conf,League Phase,A,Mainz,0,2,L,played,758055
+2526,2026-01-21,2026-01-21T17:45Z,Galatasaray,UCL,uefa.champions,League Phase,H,Atlético Madrid,1,1,D,played,757771
+2526,2026-01-22,2026-01-22T17:45Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Aston Villa,0,1,L,played,757908
+2526,2026-01-28,2026-01-28T20:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,Manchester City,0,2,L,played,757790
+2526,2026-01-29,2026-01-29T20:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,FCSB,1,1,D,played,757933
+2526,2026-02-17,2026-02-17T17:45Z,Galatasaray,UCL,uefa.champions,Knockout Round Playoffs,H,Juventus,5,2,W,played,401858759
+2526,2026-02-19,2026-02-19T17:45Z,Fenerbahce,UEL,uefa.europa,Knockout Round Playoffs,H,Nottingham Forest,0,3,L,played,401858776
+2526,2026-02-19,2026-02-19T20:00Z,Samsunspor,UECL,uefa.europa.conf,Knockout Round Playoffs,A,KF Shkëndija,1,0,W,played,401854528
+2526,2026-02-25,2026-02-25T20:00Z,Galatasaray,UCL,uefa.champions,Knockout Round Playoffs,A,Juventus,2,3,L,played,401858765
+2526,2026-02-26,2026-02-26T20:00Z,Fenerbahce,UEL,uefa.europa,Knockout Round Playoffs,A,Nottingham Forest,2,1,W,played,401858780
+2526,2026-02-26,2026-02-26T17:45Z,Samsunspor,UECL,uefa.europa.conf,Knockout Round Playoffs,H,KF Shkëndija,4,0,W,played,401854535
+2526,2026-03-10,2026-03-10T17:45Z,Galatasaray,UCL,uefa.champions,Round of 16,H,Liverpool,1,0,W,played,401862667
+2526,2026-03-12,2026-03-12T17:45Z,Samsunspor,UECL,uefa.europa.conf,Round of 16,H,Rayo Vallecano,1,3,L,played,401862847
+2526,2026-03-18,2026-03-18T20:00Z,Galatasaray,UCL,uefa.champions,Round of 16,A,Liverpool,0,4,L,played,401862668
+2526,2026-03-19,2026-03-19T20:00Z,Samsunspor,UECL,uefa.europa.conf,Round of 16,A,Rayo Vallecano,1,0,W,played,401862852

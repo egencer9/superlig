@@ -1,0 +1,279 @@
+<title>Beşiktaş – Galatasaray Preview</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one scoreboard column, home side always left in ink, away side always right in crimson; every number in mono. */
+:root {
+  --bg: #eef0f3; --surface: #ffffff; --ink: #16181d; --muted: #5d6472; --rule: #d6dae1;
+  --home: #1c1f26; --home-soft: #c9ced8; --away: #b3122e; --away-soft: #f1c9d0; --draw: #9097a4;
+  --heat: 179, 18, 46; --warn: #b26b00;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121419; --surface: #1b1e25; --ink: #e9ebef; --muted: #9aa1ae; --rule: #2d313b;
+  --home: #f2f3f5; --home-soft: #3a3f4a; --away: #ff5a6e; --away-soft: #5a2430; --draw: #6f7684;
+  --heat: 255, 90, 110; --warn: #f0a640; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121419; --surface: #1b1e25; --ink: #e9ebef; --muted: #9aa1ae; --rule: #2d313b;
+  --home: #f2f3f5; --home-soft: #3a3f4a; --away: #ff5a6e; --away-soft: #5a2430; --draw: #6f7684;
+  --heat: 255, 90, 110; --warn: #f0a640; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+.num, td.n, .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: .01em; }
+h2 { font-size: 1.55rem; font-weight: 600; text-transform: uppercase; }
+.eyebrow { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+p { margin: 0; }
+.lede { color: var(--muted); max-width: 65ch; }
+
+/* scoreboard */
+.board { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 22px 20px 18px; display: grid; gap: 16px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+.teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 12px; }
+.team { display: grid; gap: 2px; min-width: 0; }
+.team.r { text-align: right; }
+.team h1 { font-size: clamp(2rem, 7vw, 3.6rem); line-height: .95; font-weight: 700; text-transform: uppercase; overflow-wrap: anywhere; }
+.team.l h1 { color: var(--home); } .team.r h1 { color: var(--away); }
+.xg { font-family: var(--mono); font-size: .9rem; color: var(--muted); }
+.xg b { color: var(--ink); font-weight: 500; font-size: 1.25rem; }
+.vs { font-family: var(--display); font-size: 1.1rem; color: var(--muted); padding-bottom: 10px; }
+.verdict { border-top: 1px solid var(--rule); padding-top: 14px; max-width: 70ch; }
+
+/* result bar */
+.bar { display: flex; height: 44px; border-radius: 4px; overflow: hidden; }
+.bar > div { display: flex; align-items: center; padding: 0 10px; font-family: var(--mono); font-size: .95rem; white-space: nowrap; min-width: 0; }
+.bar .h { background: var(--home); color: var(--bg); }
+.bar .d { background: var(--draw); color: #fff; justify-content: center; }
+.bar .a { background: var(--away); color: #fff; justify-content: flex-end; }
+.barlab { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; font-size: .82rem; color: var(--muted); }
+.barlab div:nth-child(2) { text-align: center; } .barlab div:nth-child(3) { text-align: right; }
+
+section { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 20px; display: grid; gap: 14px; min-width: 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.two > * { min-width: 0; }
+@media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+
+/* score grid */
+.grid5 { display: grid; grid-template-columns: 34px repeat(5, 1fr); gap: 3px; font-family: var(--mono); font-size: .82rem; }
+.grid5 .hd { color: var(--muted); display: flex; align-items: center; justify-content: center; font-size: .75rem; }
+.grid5 .c { aspect-ratio: 1.35; max-width: 100%; display: grid; place-items: center; border-radius: 3px; color: var(--ink); }
+.grid5 .c.top { outline: 2px solid var(--ink); outline-offset: -2px; font-weight: 500; }
+.axis { font-size: .75rem; color: var(--muted); }
+
+/* stat list */
+.stats { display: grid; gap: 10px; }
+.stat { display: grid; grid-template-columns: minmax(0, 1fr) 52px; gap: 4px 10px; align-items: center; }
+.stat .lbl { font-size: .9rem; }
+.stat .v { text-align: right; font-family: var(--mono); }
+.track { grid-column: 1 / -1; height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--ink); }
+
+/* cards */
+.bigline { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.big { font-family: var(--display); font-size: 3.4rem; font-weight: 700; line-height: 1; }
+.chart { width: 100%; height: auto; display: block; }
+.chart text { fill: var(--muted); font-family: var(--mono); font-size: 11px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+th { text-align: left; font-weight: 600; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+td { padding: 7px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+td.n, th.n { text-align: right; }
+tr.hl td { font-weight: 600; }
+.split { display: flex; height: 26px; border-radius: 4px; overflow: hidden; font-family: var(--mono); font-size: .85rem; }
+.split div { display: flex; align-items: center; padding: 0 8px; }
+.split .h { background: var(--home); color: var(--bg); } .split .a { background: var(--away); color: #fff; justify-content: flex-end; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 640px) { .facts { grid-template-columns: 1fr; } }
+.fact { border-top: 2px solid var(--ink); padding-top: 8px; display: grid; gap: 2px; }
+.fact .num { font-size: 1.5rem; }
+.fact small { color: var(--muted); font-size: .82rem; }
+.fact.warn { border-color: var(--warn); }
+
+/* compare bars */
+.cmp { display: grid; gap: 12px; }
+.cmprow { display: grid; grid-template-columns: 110px 1fr; gap: 10px; align-items: center; }
+.cmpbars { display: grid; gap: 3px; }
+.cmpbars div { height: 14px; border-radius: 2px; display: flex; align-items: center; justify-content: flex-end; padding-right: 6px; font-family: var(--mono); font-size: .75rem; min-width: 36px; }
+.cmpbars .x { background: var(--ink); color: var(--bg); } .cmpbars .lg { background: var(--rule); color: var(--ink); }
+.legend { display: flex; gap: 16px; font-size: .8rem; color: var(--muted); flex-wrap: wrap; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; background: var(--k); }
+
+.pills { display: flex; gap: 4px; }
+.pill { width: 22px; height: 22px; border-radius: 3px; display: grid; place-items: center; font-family: var(--mono); font-size: .75rem; font-weight: 500; color: #fff; }
+.pill.W { background: #2f8a4c; } .pill.D { background: var(--draw); } .pill.L { background: #c0392b; }
+.res-W { color: #2f8a4c; } .res-L { color: #c0392b; }
+.side { display: grid; gap: 8px; min-width: 0; }
+.side h3 { margin: 0; font-family: var(--display); font-size: 1.25rem; text-transform: uppercase; font-weight: 600; }
+.note { color: var(--muted); font-size: .85rem; max-width: 70ch; }
+ul.limits { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--muted); font-size: .9rem; max-width: 75ch; }
+.dotH { color: var(--home); } .dotA { color: var(--away); }
+</style>
+
+<div class="wrap">
+  <div class="board">
+    <div class="meta">
+      <span class="eyebrow">Süper Lig · Matchweek 13</span>
+      <span class="eyebrow">Mon 30 Nov 2026 · 21:00 · Referee not appointed</span>
+    </div>
+    <div class="teams">
+      <div class="team l"><h1>Beşiktaş</h1><div class="xg">xG <b id="xgH"></b> · 3rd, 25 pts</div></div>
+      <div class="vs">v</div>
+      <div class="team r"><h1>Galatasaray</h1><div class="xg">1st, 31 pts · xG <b id="xgA"></b></div></div>
+    </div>
+    <div class="bar" id="resbar"></div>
+    <div class="barlab" id="reslab"></div>
+    <p class="verdict" id="verdict"></p>
+  </div>
+
+  <div class="two">
+    <section>
+      <div><h2>Likely scores</h2><p class="note">Chance of each exact score. Rows are Beşiktaş goals, columns Galatasaray goals.</p></div>
+      <div class="grid5" id="scores"></div>
+    </section>
+    <section>
+      <div><h2>Goals</h2><p class="note">From the same score model.</p></div>
+      <div class="stats" id="goalstats"></div>
+    </section>
+  </div>
+
+  <section>
+    <div class="bigline">
+      <div><div class="eyebrow">Expected cards</div><div class="big num" id="lam"></div></div>
+      <p class="lede" id="cardlede"></p>
+    </div>
+    <div class="two">
+      <div style="display:grid;gap:8px;min-width:0">
+        <div class="eyebrow">Chance of each card total</div>
+        <svg class="chart" id="dist" viewBox="0 0 440 190" role="img" aria-label="Card total distribution"></svg>
+      </div>
+      <div style="display:grid;gap:8px;min-width:0">
+        <div class="eyebrow">Over/Under lines</div>
+        <div class="tablewrap"><table id="lines"></table></div>
+        <p class="note">Bet only at or above the minimum odds. They allow for the model being 0.5 cards off and require a 5% edge.</p>
+      </div>
+    </div>
+    <div style="display:grid;gap:6px">
+      <div class="eyebrow">Expected split by team</div>
+      <div class="split" id="split"></div>
+    </div>
+    <div class="facts" id="facts"></div>
+  </section>
+
+  <section>
+    <div><h2>Match stats</h2><p class="note">Average of the last 10 meetings against the league average, 2021/22–2025/26 (football-data.co.uk). Not model output.</p></div>
+    <div class="legend"><span style="--k:var(--ink)">This fixture</span><span style="--k:var(--rule)">League average</span></div>
+    <div class="cmp" id="cmp"></div>
+  </section>
+
+  <section>
+    <h2>Form this season</h2>
+    <div class="two" id="form"></div>
+  </section>
+
+  <section>
+    <div><h2>Head to head</h2><p class="note">Last 10 league meetings. Cards are yellow + red per side.</p></div>
+    <div class="tablewrap"><table id="h2h"></table></div>
+  </section>
+
+  <section>
+    <h2>How these numbers are made</h2>
+    <ul class="limits">
+      <li>Cards come from the Süper Lig Card Lab negative-binomial model, trained on 1,827 matches from 2021/22 to 23 Nov 2026. Tested out of sample, it beats the league average in 98% of bootstrap resamples.</li>
+      <li>Goals, results and scores come from a Poisson model of team attack and defence with a home edge. Older matches count less (weight halves every 12 months). It has not been backtested.</li>
+      <li>Home advantage is the league-wide figure. Beşiktaş have won all 6 home games this season, so the home win chance may be too low.</li>
+      <li>No injuries, suspensions or lineups are included. The referee is unknown, so cards assume an average referee.</li>
+      <li>2026/27 results are from TFF match reports. Earlier seasons are from football-data.co.uk.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+const D = {"score": [[0.05693785996018878, 0.06550073358744633, 0.06323240725835319, 0.03491356123057665, 0.014458054152764334], [0.054634928592908964, 0.11931288748342467, 0.0898339226966095, 0.04960149860871593, 0.02054047561080709], [0.04651463688100236, 0.07704870144644291, 0.06381327247346195, 0.035234284007610146, 0.014590868655637624], [0.022027693683272526, 0.03648755118734117, 0.030219718205447926, 0.01668571588024271, 0.006909721474156372], [0.007823654899941704, 0.01295941430538839, 0.010733245604938216, 0.005926325501095397, 0.0024541505364026215]], "xg": [1.420694333675588, 1.6564399211275227], "res": [0.319127277788619, 0.2594507538365365, 0.4214219683748446], "dist": [0.0064153611941262356, 0.02653449571339401, 0.059364228081907465, 0.0952380608851773, 0.12265015743216708, 0.1346628924942415, 0.1308053034004773, 0.11523067782908379, 0.09369602785849244, 0.07124378714887743, 0.05116550871739478, 0.034979333663286684, 0.02290727825882562, 0.014443869174312198], "lam": 6.25170967429403, "lines": [{"line": 3.5, "p": 0.8124478541253952, "fo": 1.2308482260396956, "fu": 5.331850485296972, "mo": 1.3652468936320192, "mu": 6.907330820925133}, {"line": 4.5, "p": 0.6897976966932282, "fo": 1.449700404616931, "fu": 3.223702691243588, "mo": 1.661523302238716, "mu": 4.035337477691442}, {"line": 5.5, "p": 0.555134804198987, "fo": 1.8013642676267005, "fu": 2.2478719608519278, "mo": 2.144758410541581, "mu": 2.7265208838594024}, {"line": 6.5, "p": 0.42432950079850956, "fo": 2.356659148416938, "fu": 1.7371048219199954, "mo": 2.9265716351402444, "mu": 2.0480468917472794}, {"line": 7.5, "p": 0.3090988229694255, "fo": 3.2352112841882774, "fu": 1.4473849998315271, "mo": 4.202766764209417, "mu": 1.6643927302114874}], "ref": {"lo": 0.7628215889559691, "hi": 1.3488197654447964, "lo_name": "Ozan Ergün", "hi_name": "Ali Şansalan", "n": 17}, "goals": {"xg_home": 1.420694333675588, "xg_away": 1.6564399211275203, "p_home": 0.3191272777886195, "p_draw": 0.2594507538365366, "p_away": 0.4214219683748439, "over15": 0.8229264778594554, "over25": 0.5938665462366751, "over35": 0.37004266717977363, "btts": 0.6245741678878133, "cs_home": 0.1908173683107957, "cs_away": 0.24154632376157983, "top_scores": [[0.11931288748342476, "1-1"], [0.08983392269660945, "1-2"], [0.07704870144644298, "2-1"], [0.0655007335874464, "0-1"], [0.06381327247346191, "2-2"], [0.06323240725835316, "0-2"]], "fair_1": 3.1335459849420033, "fair_X": 3.854295989558143, "fair_2": 2.3729185354440894}, "cards": {"lam_total": 6.25170967429403, "lam_home": 2.994238297286393, "lam_away": 3.257471377007637, "p_over_3.5": 0.8124478541253952, "p_over_4.5": 0.6897976966932282, "p_over_5.5": 0.555134804198987, "p_over_6.5": 0.42432950079850956, "p_over_7.5": 0.3090988229694255, "p_red_any_derby_hist": 0.4375, "p_red_any_all_hist": 0.19430760810071154, "n_derbies": 64, "home_more_cards_hist": 0.328125, "away_more_cards_hist": 0.5625}, "h2h": [{"season": "2122", "date": "2021-10-25", "home": "Beşiktaş", "away": "Galatasaray", "hg": 2, "ag": 1, "hy": 3.0, "ay": 2.0, "hr": 0.0, "ar": 0.0, "tc": 5.0, "hf": 17.0, "af": 19.0}, {"season": "2122", "date": "2022-03-14", "home": "Galatasaray", "away": "Beşiktaş", "hg": 2, "ag": 1, "hy": 4.0, "ay": 4.0, "hr": 0.0, "ar": 0.0, "tc": 8.0, "hf": 12.0, "af": 16.0}, {"season": "2223", "date": "2022-11-05", "home": "Galatasaray", "away": "Beşiktaş", "hg": 2, "ag": 1, "hy": 3.0, "ay": 4.0, "hr": 0.0, "ar": 0.0, "tc": 7.0, "hf": 15.0, "af": 13.0}, {"season": "2223", "date": "2023-04-30", "home": "Beşiktaş", "away": "Galatasaray", "hg": 3, "ag": 1, "hy": 6.0, "ay": 2.0, "hr": 0.0, "ar": 0.0, "tc": 8.0, "hf": 12.0, "af": 13.0}, {"season": "2324", "date": "2023-10-21", "home": "Galatasaray", "away": "Beşiktaş", "hg": 2, "ag": 1, "hy": 3.0, "ay": 5.0, "hr": 0.0, "ar": 1.0, "tc": 9.0, "hf": 12.0, "af": 19.0}, {"season": "2324", "date": "2024-03-03", "home": "Beşiktaş", "away": "Galatasaray", "hg": 0, "ag": 1, "hy": 2.0, "ay": 0.0, "hr": 1.0, "ar": 0.0, "tc": 3.0, "hf": 7.0, "af": 14.0}, {"season": "2425", "date": "2024-10-28", "home": "Galatasaray", "away": "Beşiktaş", "hg": 2, "ag": 1, "hy": 4.0, "ay": 3.0, "hr": 0.0, "ar": 0.0, "tc": 7.0, "hf": 19.0, "af": 13.0}, {"season": "2425", "date": "2025-03-29", "home": "Beşiktaş", "away": "Galatasaray", "hg": 2, "ag": 1, "hy": 3.0, "ay": 3.0, "hr": 1.0, "ar": 1.0, "tc": 8.0, "hf": 14.0, "af": 23.0}, {"season": "2526", "date": "2025-10-04", "home": "Galatasaray", "away": "Beşiktaş", "hg": 1, "ag": 1, "hy": 1.0, "ay": 6.0, "hr": 1.0, "ar": 0.0, "tc": 8.0, "hf": 7.0, "af": 16.0}, {"season": "2526", "date": "2026-03-07", "home": "Beşiktaş", "away": "Galatasaray", "hg": 0, "ag": 1, "hy": 3.0, "ay": 7.0, "hr": 0.0, "ar": 1.0, "tc": 11.0, "hf": 10.0, "af": 15.0}], "h2h_stats": {"n": 10, "fouls": 28.6, "corners": 11.3, "shots": 26.9, "sot": 8.6}, "league_stats": {"fouls": 25.37347294938918, "corners": 9.5782431646306, "shots": 25.292030250145434, "sot": 8.920884235020361}, "form": {"Beşiktaş": {"played": 12, "pts": 25, "gf": 27, "ga": 14, "cards_for_pm": 2.3333333333333335, "cards_against_pm": 2.3333333333333335, "last5": "LWDWW", "home_rec": {"W": 6}, "away_rec": {"L": 3, "W": 2, "D": 1}, "games": [{"date": "08-16", "opp": "Eyüpspor", "ha": "H", "gf": 1, "ga": 0, "res": "W", "cf": 2, "ca": 3}, {"date": "08-23", "opp": "Alanyaspor", "ha": "A", "gf": 0, "ga": 1, "res": "L", "cf": 0, "ca": 0}, {"date": "08-31", "opp": "Çorum FK", "ha": "H", "gf": 6, "ga": 2, "res": "W", "cf": 2, "ca": 3}, {"date": "09-05", "opp": "Fenerbahçe", "ha": "A", "gf": 2, "ga": 1, "res": "W", "cf": 3, "ca": 4}, {"date": "09-11", "opp": "Erzurumspor FK", "ha": "H", "gf": 3, "ga": 0, "res": "W", "cf": 2, "ca": 0}, {"date": "09-20", "opp": "Amed SK", "ha": "A", "gf": 2, "ga": 3, "res": "L", "cf": 5, "ca": 8}, {"date": "10-11", "opp": "Kocaelispor", "ha": "H", "gf": 2, "ga": 1, "res": "W", "cf": 1, "ca": 2}, {"date": "10-19", "opp": "Trabzonspor", "ha": "A", "gf": 0, "ga": 2, "res": "L", "cf": 4, "ca": 1}, {"date": "10-26", "opp": "İstanbul Başakşehir", "ha": "H", "gf": 2, "ga": 0, "res": "W", "cf": 1, "ca": 2}, {"date": "11-01", "opp": "Kasımpaşa SK", "ha": "A", "gf": 2, "ga": 2, "res": "D", "cf": 2, "ca": 1}, {"date": "11-08", "opp": "Gençlerbirliği", "ha": "H", "gf": 3, "ga": 0, "res": "W", "cf": 3, "ca": 3}, {"date": "11-22", "opp": "Konyaspor", "ha": "A", "gf": 4, "ga": 2, "res": "W", "cf": 3, "ca": 1}]}, "Galatasaray": {"played": 12, "pts": 31, "gf": 29, "ga": 16, "cards_for_pm": 1.9166666666666667, "cards_against_pm": 2.3333333333333335, "last5": "WWWWW", "home_rec": {"W": 6, "D": 1}, "away_rec": {"W": 4, "L": 1}, "games": [{"date": "08-14", "opp": "Çorum FK", "ha": "H", "gf": 2, "ga": 2, "res": "D", "cf": 1, "ca": 1}, {"date": "08-21", "opp": "Erzurumspor FK", "ha": "A", "gf": 4, "ga": 0, "res": "W", "cf": 0, "ca": 1}, {"date": "08-29", "opp": "Göztepe", "ha": "H", "gf": 3, "ga": 2, "res": "W", "cf": 2, "ca": 2}, {"date": "09-04", "opp": "İstanbul Başakşehir", "ha": "A", "gf": 3, "ga": 2, "res": "W", "cf": 4, "ca": 3}, {"date": "09-13", "opp": "Kocaelispor", "ha": "H", "gf": 1, "ga": 0, "res": "W", "cf": 3, "ca": 1}, {"date": "09-19", "opp": "Trabzonspor", "ha": "A", "gf": 0, "ga": 4, "res": "L", "cf": 2, "ca": 4}, {"date": "10-09", "opp": "Kasımpaşa SK", "ha": "H", "gf": 3, "ga": 1, "res": "W", "cf": 3, "ca": 4}, {"date": "10-17", "opp": "Gençlerbirliği", "ha": "A", "gf": 1, "ga": 0, "res": "W", "cf": 1, "ca": 0}, {"date": "10-26", "opp": "Fenerbahçe", "ha": "H", "gf": 2, "ga": 1, "res": "W", "cf": 4, "ca": 6}, {"date": "10-30", "opp": "Konyaspor", "ha": "A", "gf": 4, "ga": 0, "res": "W", "cf": 1, "ca": 2}, {"date": "11-07", "opp": "Amed SK", "ha": "H", "gf": 4, "ga": 3, "res": "W", "cf": 0, "ca": 3}, {"date": "11-21", "opp": "Samsunspor", "ha": "H", "gf": 2, "ga": 1, "res": "W", "cf": 2, "ca": 1}]}}, "table": [[1, "Galatasaray", 31, 29, 16], [2, "Trabzonspor", 28, 27, 8], [3, "Beşiktaş", 25, 27, 14], [4, "Amed SK", 23, 28, 17], [5, "Kasımpaşa SK", 23, 19, 12], [6, "Fenerbahçe", 20, 31, 12], [7, "İstanbul Başakşehir", 20, 23, 19], [8, "Kocaelispor", 20, 15, 11], [9, "Göztepe", 18, 23, 19], [10, "Çaykur Rizespor", 17, 15, 16], [11, "Çorum FK", 16, 23, 25], [12, "Gençlerbirliği", 14, 13, 21], [13, "Erzurumspor FK", 14, 10, 18], [14, "Alanyaspor", 12, 10, 20], [15, "Konyaspor", 8, 8, 18], [16, "Gaziantep FK", 8, 9, 20], [17, "Samsunspor", 7, 12, 28], [18, "Eyüpspor", 3, 3, 31]], "elo": {"home": 1638.3472122661585, "away": 1745.140006501208, "p_home_expected_score": 0.4330639811759136}};
+const pct = x => Math.round(x * 100) + "%";
+const f2 = x => x.toFixed(2);
+const $ = id => document.getElementById(id);
+const H = "Beşiktaş", A = "Galatasaray";
+
+$("xgH").textContent = f2(D.xg[0]); $("xgA").textContent = f2(D.xg[1]);
+const [ph, pd, pa] = D.res;
+$("resbar").innerHTML = `<div class="h" style="width:${ph*100}%">${pct(ph)}</div><div class="d" style="width:${pd*100}%">${pct(pd)}</div><div class="a" style="width:${pa*100}%">${pct(pa)}</div>`;
+$("reslab").innerHTML = `<div>Beşiktaş win · fair <span class="mono">${f2(1/ph)}</span></div><div>Draw · fair <span class="mono">${f2(1/pd)}</span></div><div>Galatasaray win · fair <span class="mono">${f2(1/pa)}</span></div>`;
+$("verdict").textContent = `A close match with Galatasaray slightly ahead. The most likely score is 1-1, and a one-goal win either way is next. Expect a lot of cards: ${D.lam.toFixed(1)} on average, the highest of the week.`;
+
+// score grid
+const sg = $("scores"); let maxp = 0, top = [0, 0];
+D.score.forEach((r, i) => r.forEach((p, j) => { if (p > maxp) { maxp = p; top = [i, j]; } }));
+let html = `<div class="hd"></div>` + [0,1,2,3,4].map(j => `<div class="hd dotA">${j}</div>`).join("");
+D.score.forEach((r, i) => {
+  html += `<div class="hd dotH">${i}</div>`;
+  r.forEach((p, j) => {
+    const a = Math.min(1, p / maxp) * 0.85 + 0.04;
+    html += `<div class="c${i===top[0]&&j===top[1]?" top":""}" style="background:rgba(var(--heat),${a.toFixed(2)});${a>0.5?"color:#fff":""}" title="${H} ${i}–${j} ${A}">${(p*100).toFixed(1)}</div>`;
+  });
+});
+sg.innerHTML = html;
+
+// goal stats
+const g = D.goals;
+const gs = [["Over 1.5 goals", g.over15], ["Over 2.5 goals", g.over25], ["Over 3.5 goals", g.over35], ["Both teams score", g.btts], ["Beşiktaş keep a clean sheet", g.cs_home], ["Galatasaray keep a clean sheet", g.cs_away]];
+$("goalstats").innerHTML = gs.map(([l, p]) => `<div class="stat"><span class="lbl">${l}</span><span class="v">${pct(p)}</span><div class="track"><i style="width:${p*100}%"></i></div></div>`).join("");
+
+// cards
+const c = D.cards;
+$("lam").textContent = f2(D.lam);
+$("cardlede").textContent = `Derbies between big-4 clubs draw about 38% more cards than similar matches, and this one has history: 7.4 cards per game across the last 10 meetings, with 8 or more in 6 of them.`;
+// distribution chart
+(function () {
+  const svg = $("dist"), W = 440, Hh = 190, l = 30, r = 8, t = 10, b = 26;
+  const n = D.dist.length, bw = (W - l - r) / n, mx = Math.ceil(Math.max(...D.dist) * 100 / 4) * 4 / 100;
+  const y = p => t + (Hh - t - b) * (1 - p / mx);
+  let s = "";
+  for (let k = 0; k <= mx + 1e-9; k += mx / 4) s += `<line x1="${l}" x2="${W-r}" y1="${y(k)}" y2="${y(k)}" stroke="var(--rule)" stroke-width="1"/><text x="${l-6}" y="${y(k)+4}" text-anchor="end">${Math.round(k*100)}%</text>`;
+  D.dist.forEach((p, k) => {
+    const x = l + k * bw + 2, over = k >= 5;
+    s += `<rect x="${x}" y="${y(p)}" width="${bw-4}" height="${y(0)-y(p)}" fill="${over ? "var(--away)" : "var(--home-soft)"}" rx="1"><title>${k} cards: ${(p*100).toFixed(1)}%</title></rect>`;
+    s += `<text x="${x + (bw-4)/2}" y="${Hh-8}" text-anchor="middle">${k}</text>`;
+  });
+  const xm = l + 5 * bw;
+  s += `<line x1="${xm}" x2="${xm}" y1="${t}" y2="${y(0)}" stroke="var(--ink)" stroke-dasharray="3 3"/><text x="${xm+5}" y="${t+10}" style="fill:var(--ink)">Over 4.5 → ${pct(D.lines[1].p)}</text>`;
+  svg.innerHTML = s;
+})();
+$("lines").innerHTML = `<thead><tr><th>Line</th><th class="n">P(Over)</th><th class="n">Fair O</th><th class="n">Fair U</th><th class="n">Min O</th><th class="n">Min U</th></tr></thead><tbody>` +
+  D.lines.map(x => `<tr${x.line===4.5?' class="hl"':""}><td class="n" style="text-align:left">${x.line}</td><td class="n">${pct(x.p)}</td><td class="n">${f2(x.fo)}</td><td class="n">${f2(x.fu)}</td><td class="n">${f2(x.mo)}</td><td class="n">${f2(x.mu)}</td></tr>`).join("") + `</tbody>`;
+const sh = c.lam_home / D.lam;
+$("split").innerHTML = `<div class="h" style="width:${sh*100}%">Beşiktaş ${c.lam_home.toFixed(1)}</div><div class="a" style="width:${(1-sh)*100}%">${c.lam_away.toFixed(1)} Galatasaray</div>`;
+$("facts").innerHTML = `
+  <div class="fact warn"><span class="eyebrow">Red card</span><span class="num">${pct(c.p_red_any_derby_hist)}</span><small>of ${c.n_derbies} big-4 derbies had at least one red, against ${pct(c.p_red_any_all_hist)} of all league matches. 5 of the last 10 meetings did.</small></div>
+  <div class="fact"><span class="eyebrow">Who gets booked more</span><span class="num">${pct(c.away_more_cards_hist)}</span><small>of derbies saw the away side collect more cards. In the last two meetings the away side took 6 and then 7 yellows.</small></div>
+  <div class="fact"><span class="eyebrow">Referee effect</span><span class="num">${(D.lam*D.ref.lo).toFixed(1)}–${(D.lam*D.ref.hi).toFixed(1)}</span><small>expected cards from the most lenient to the strictest of ${D.ref.n} referees with 4+ games this season (${D.ref.lo_name} to ${D.ref.hi_name}).</small></div>`;
+
+// match stats
+const h = D.h2h_stats, L = D.league_stats;
+const rows = [["Fouls", h.fouls, L.fouls], ["Corners", h.corners, L.corners], ["Shots", h.shots, L.shots], ["On target", h.sot, L.sot]];
+$("cmp").innerHTML = rows.map(([n, x, lg]) => { const m = Math.max(x, lg) * 1.05; return `<div class="cmprow"><span>${n}</span><div class="cmpbars"><div class="x" style="width:${x/m*100}%">${x.toFixed(1)}</div><div class="lg" style="width:${lg/m*100}%">${lg.toFixed(1)}</div></div></div>`; }).join("");
+
+// form
+function side(name, cls) {
+  const f = D.form[name], games = f.games.slice(-6).reverse();
+  const rec = o => ["W","D","L"].map(k => (o[k]||0) + k).join(" ");
+  return `<div class="side"><h3 class="${cls}">${name}</h3>
+    <div class="pills">${f.last5.split("").map(r => `<span class="pill ${r}">${r}</span>`).join("")}</div>
+    <p class="note">${f.played} played · ${f.pts} pts · goals ${f.gf}–${f.ga} · home ${rec(f.home_rec)} · away ${rec(f.away_rec)} · cards ${f.cards_for_pm.toFixed(1)} per game</p>
+    <div class="tablewrap"><table><thead><tr><th>Date</th><th>Opponent</th><th class="n">Score</th><th class="n">Cards</th></tr></thead><tbody>
+    ${games.map(x => `<tr><td class="mono">${x.date.replace("-", ".")}</td><td>${x.ha === "H" ? "" : "@ "}${x.opp}</td><td class="n res-${x.res}">${x.gf}–${x.ga}</td><td class="n">${x.cf}</td></tr>`).join("")}
+    </tbody></table></div></div>`;
+}
+$("form").innerHTML = side(H, "dotH") + side(A, "dotA");
+
+// h2h
+const hh = D.h2h.slice().reverse();
+$("h2h").innerHTML = `<thead><tr><th>Date</th><th>Home</th><th class="n">Score</th><th>Away</th><th class="n">Cards</th><th class="n">Reds</th></tr></thead><tbody>` +
+  hh.map(x => `<tr><td class="mono">${x.date}</td><td class="${x.home===H?"dotH":"dotA"}">${x.home}</td><td class="n">${x.hg}–${x.ag}</td><td class="${x.away===H?"dotH":"dotA"}">${x.away}</td><td class="n">${x.hy+x.hr} – ${x.ay+x.ar}</td><td class="n">${x.hr+x.ar || ""}</td></tr>`).join("") + `</tbody>`;
+</script>

@@ -1,0 +1,1349 @@
+<title>Süper Lig Card Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F4F6F3; --surface:#FFFFFF; --ink:#16201A; --muted:#58665D; --faint:#8A968E; --line:#DCE2DB; --soft:#EAEFE9;
+  --pitch:#16825A; --pitch-ink:#0F5E41; --card:#B8860B; --card-bg:#FFF3C9; --card-ink:#6B4E00;
+  --red:#B8322A; --red-bg:#FBE4E1; --good-bg:#DDF1E6; --good-ink:#0F5E41;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){color-scheme:dark;
+    --bg:#101612; --surface:#161E19; --ink:#E6ECE7; --muted:#A1AEA5; --faint:#77857C; --line:#2A352E; --soft:#1D2721;
+    --pitch:#3FA877; --pitch-ink:#7DD3A8; --card:#B88A25; --card-bg:#3A2F10; --card-ink:#F2D27A;
+    --red:#E5655C; --red-bg:#3D1C19; --good-bg:#16372A; --good-ink:#8FE0B6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#101612; --surface:#161E19; --ink:#E6ECE7; --muted:#A1AEA5; --faint:#77857C; --line:#2A352E; --soft:#1D2721;
+  --pitch:#3FA877; --pitch-ink:#7DD3A8; --card:#B88A25; --card-bg:#3A2F10; --card-ink:#F2D27A;
+  --red:#E5655C; --red-bg:#3D1C19; --good-bg:#16372A; --good-ink:#8FE0B6;}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-inline:16px;padding-block:28px 64px}
+.wrap{max-width:1120px;margin:0 auto;display:grid;gap:40px}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:.01em;text-wrap:balance;margin:0;line-height:1.05}
+h1{font-size:clamp(40px,7vw,64px);font-weight:700;text-transform:uppercase}
+h2{font-size:30px;text-transform:uppercase}
+h3{font-size:20px}
+p{margin:0;max-width:68ch}
+.muted{color:var(--muted)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+header{display:grid;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:22px}
+.hdr-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.cards-mark{display:inline-flex;gap:5px;margin-left:10px;vertical-align:middle}
+.cards-mark i{display:block;width:16px;height:22px;border-radius:2px;background:var(--card);transform:rotate(-8deg)}
+.cards-mark i+i{background:var(--red);transform:rotate(6deg)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:var(--surface);border-radius:6px}
+.fact{padding:14px 16px;display:grid;gap:4px;align-content:start}
+.fact+.fact{border-left:1px solid var(--line)}
+.fact b{font:600 30px/1 var(--display)}
+.fact span{font-size:13px;color:var(--muted)}
+section{display:grid;gap:16px}
+.sec-head{display:grid;gap:6px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px}
+.controls{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:end}
+.ctl{display:grid;gap:4px}
+.ctl label{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+select,input{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 8px}
+input[type=number]{width:66px;font-family:var(--mono)}
+#fxTable select{max-width:170px}
+#fxTable td.num{white-space:nowrap}
+#fxTable td,#fxTable th{padding-inline:8px}
+select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--pitch);outline-offset:1px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.seg button{font:500 14px var(--mono);border:0;background:var(--bg);color:var(--muted);padding:6px 12px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font:500 11px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);white-space:nowrap;background:var(--soft)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+.match{font-weight:600;white-space:nowrap}
+.match small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--mono);padding:5px 8px;border-radius:3px;white-space:nowrap}
+.chip.bet{background:var(--good-bg);color:var(--good-ink)}
+.chip.no{background:var(--soft);color:var(--muted)}
+.chip.warn{background:var(--red-bg);color:var(--red)}
+.chip.wait{background:var(--card-bg);color:var(--card-ink)}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{fill:var(--muted);font:12px var(--mono)}
+.chart .lbl{fill:var(--ink);font:13px var(--body)}
+.chart .val{fill:var(--ink);font:500 12px var(--mono)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:2px;display:inline-block}
+.note{font-size:13px;color:var(--muted)}
+.steps{display:grid;gap:10px;margin:0;padding-left:22px}
+.steps li{max-width:70ch}
+code{font:13px var(--mono);background:var(--soft);padding:1px 5px;border-radius:3px}
+.bar{height:8px;border-radius:0 4px 4px 0;background:var(--pitch)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font:12px/1.4 var(--mono);padding:6px 8px;border-radius:4px;z-index:9;max-width:260px}
+details summary{cursor:pointer;font-weight:600}
+@media (max-width:820px){.facts{grid-template-columns:1fr 1fr}.fact:nth-child(3){border-left:0}.fact:nth-child(n+3){border-top:1px solid var(--line)}.grid2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="hdr-top">
+    <div style="display:grid;gap:8px">
+      <span class="eyebrow" lang="tr">Trendyol Süper Lig · total cards model</span>
+      <h1 lang="tr">Süper Lig Card Lab<span class="cards-mark" aria-hidden="true"><i></i><i></i></span></h1>
+    </div>
+    <div class="eyebrow" id="meta"></div>
+  </div>
+  <p class="muted" id="lede"></p>
+  <div class="facts" id="facts"></div>
+</header>
+
+<section id="price">
+  <div class="sec-head">
+    <span class="eyebrow">This matchweek</span>
+    <h2>Price the card lines</h2>
+    <p class="muted">Pick the referee once the federation announces it, type the bookmaker's Over and Under odds, and the table tells you whether the price clears the minimum. Minimums assume the expected card count could be 0.5 off and ask for a 5% edge on top.</p>
+  </div>
+  <div class="panel controls">
+    <div class="ctl"><label>Line</label><div class="seg" id="lineSeg" role="group" aria-label="Card line"></div></div>
+    <div class="ctl"><label for="bankroll">Bankroll (TL)</label><input type="number" id="bankroll" min="0" step="100" value="1000" style="width:100px"></div>
+    <div class="ctl"><label for="maxMargin">Max margin %</label><input type="number" id="maxMargin" min="0" max="20" step="0.5" value="8"></div>
+    <p class="note" style="flex:1 1 260px">Stake = quarter Kelly, capped at 1% of bankroll. Inputs stay in this browser only.</p>
+  </div>
+  <div class="tbl-wrap"><table id="fxTable"><thead><tr>
+    <th>Match</th><th>Referee</th><th class="r">Exp. cards</th><th class="r">P(Over)</th><th class="r">Fair O / U</th><th class="r">Min O / U</th><th class="r">Book Over</th><th class="r">Book Under</th><th>Verdict</th>
+  </tr></thead><tbody></tbody></table></div>
+  <p class="note" id="fxNote"></p>
+</section>
+
+<section>
+  <div class="sec-head">
+    <span class="eyebrow">What moves the count</span>
+    <h2>Drivers of total cards</h2>
+    <p class="muted">Multipliers from a negative-binomial model fitted on every match since 2021/22. A value of 1.20 means 20% more cards than an otherwise identical match. Bars show the 95% confidence interval; those crossing 1.00 are not distinguishable from no effect.</p>
+  </div>
+  <div class="grid2">
+    <div class="panel chart" id="forest"></div>
+    <div class="panel" style="display:grid;gap:14px;align-content:start" id="drivers"></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <span class="eyebrow">Does it work</span>
+    <h2>Out-of-sample evidence</h2>
+    <p class="muted">Each season was predicted using only earlier seasons (2024/25, 2025/26 and the current season). The model is compared against simply using the league average.</p>
+  </div>
+  <div class="grid2">
+    <div class="panel chart"><h3 style="margin-bottom:6px">Predicted vs actual, by prediction fifth</h3><div class="legend" id="liftLegend"></div><div id="lift"></div></div>
+    <div class="panel chart"><h3 style="margin-bottom:6px">Share of matches over 4.5 cards</h3><div class="legend" id="calLegend"></div><div id="cal"></div></div>
+  </div>
+  <div class="tbl-wrap"><table id="evalTable"></table></div>
+  <p class="note">Poisson deviance and log-loss: lower is better. The bootstrap figure is the share of 10,000 resamples of the test matches in which the model beat the league average.</p>
+</section>
+
+<section>
+  <div class="sec-head">
+    <span class="eyebrow">Context</span>
+    <h2>League card levels</h2>
+  </div>
+  <div class="grid2">
+    <div class="panel chart"><h3 style="margin-bottom:6px">Cards per match by season</h3><div id="seasons"></div></div>
+    <div class="panel chart"><h3 style="margin-bottom:6px">Cards per match by round (2021/22–2025/26)</h3><div id="rounds"></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <span class="eyebrow">Ratings</span>
+    <h2>Teams and referees</h2>
+    <p class="muted">Team ratings blend this season with previous seasons and are pulled toward the league average when data is thin. Referee factors use this season only and are heavily shrunk: a factor from three matches is a hint, not a fact.</p>
+  </div>
+  <div class="grid2">
+    <div class="tbl-wrap"><table id="teamTable"></table></div>
+    <div class="tbl-wrap"><table id="refTable"></table></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <span class="eyebrow">Method</span>
+    <h2>How it's built</h2>
+  </div>
+  <div class="panel" style="display:grid;gap:14px">
+    <ol class="steps">
+      <li><b>Data.</b> Five seasons from football-data.co.uk (cards, fouls, shots, closing odds) plus this season's TFF match reports, which also give the referee.</li>
+      <li><b>Features, all pre-match.</b> Each team's card rate and the rate its opponents get booked, as exponentially weighted averages (half-life 45 matches, 80% carried over the summer, shrunk by 12 matches of league average). An Elo rating measures how one-sided the match is. Flags for big-4 clubs, derbies and promoted teams.</li>
+      <li><b>Model.</b> Negative-binomial regression with the season's league average as an offset. Fouls, closing odds and gradient boosting were tested and added nothing out of sample.</li>
+      <li><b>Pricing.</b> The negative-binomial distribution turns expected cards into P(Over), fair odds and minimum odds. The referee factor is applied on top.</li>
+    </ol>
+    <details><summary>Limits to keep in mind</summary>
+      <ul class="steps" style="margin-top:10px">
+        <li>The edge over the league average is real but small (about 2% lower deviance). Treat the model as a filter, not a money printer.</li>
+        <li>No historical referee data for Turkey, so referee effects rest on this season alone.</li>
+        <li>Bookmakers differ on whether coach cards and second yellows count. Check the rules before comparing prices.</li>
+        <li>No historical card odds were available, so profit after bookmaker margin has not been backtested.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+</div>
+<div class="tip" id="tip" hidden></div>
+
+<script type="application/json" id="data">{
+ "generated": "2026-10-08 21:30",
+ "n_matches": 1773,
+ "n_history": 1719,
+ "n_current": 54,
+ "alpha": 0.08149420992935452,
+ "seasons": [
+  {
+   "season": "2122",
+   "cards": 4.478947368421053,
+   "n": 380,
+   "yellow": 4.234210526315789,
+   "red": 0.24473684210526317
+  },
+  {
+   "season": "2223",
+   "cards": 4.757188498402556,
+   "n": 313,
+   "yellow": 4.49520766773163,
+   "red": 0.26198083067092653
+  },
+  {
+   "season": "2324",
+   "cards": 4.588390501319261,
+   "n": 379,
+   "yellow": 4.387862796833773,
+   "red": 0.20052770448548812
+  },
+  {
+   "season": "2425",
+   "cards": 4.932551319648094,
+   "n": 341,
+   "yellow": 4.718475073313783,
+   "red": 0.21407624633431085
+  },
+  {
+   "season": "2526",
+   "cards": 4.852941176470588,
+   "n": 306,
+   "yellow": 4.637254901960785,
+   "red": 0.21568627450980393
+  },
+  {
+   "season": "2627",
+   "cards": 4.055555555555555,
+   "n": 54,
+   "yellow": 3.888888888888889,
+   "red": 0.16666666666666666
+  }
+ ],
+ "by_round": [
+  {
+   "round": "1–6",
+   "cards": 4.743975903614458,
+   "n": 332
+  },
+  {
+   "round": "7–12",
+   "cards": 5.0580204778157,
+   "n": 293
+  },
+  {
+   "round": "13–24",
+   "cards": 4.718038528896672,
+   "n": 571
+  },
+  {
+   "round": "25–30",
+   "cards": 4.684397163120567,
+   "n": 282
+  },
+  {
+   "round": "31–34",
+   "cards": 4.253112033195021,
+   "n": 241
+  }
+ ],
+ "derby": {
+  "derby": 6.8,
+  "n_derby": 60,
+  "one_big4": 4.697829716193656,
+  "none": 4.599056603773585
+ },
+ "home_away": {
+  "home": 2.2786503781268177,
+  "away": 2.4316463059918556
+ },
+ "dist": {
+  "0": 53,
+  "1": 101,
+  "2": 185,
+  "3": 255,
+  "4": 280,
+  "5": 264,
+  "6": 190,
+  "7": 140,
+  "8": 109,
+  "9": 69,
+  "10": 35,
+  "11": 14,
+  "12": 16,
+  "13": 5,
+  "15": 2,
+  "17": 1
+ },
+ "eval": [
+  {
+   "season": "2425",
+   "model": "League average (baseline)",
+   "n": 341,
+   "MAE": 2.1140785738221823,
+   "Poisson deviance": 1.6502384631755573,
+   "LogLoss O3.5": 0.6283787630027463,
+   "Brier O3.5": 0.21819232001258543,
+   "LogLoss O4.5": 0.6950925838413345,
+   "Brier O4.5": 0.2509602142944009,
+   "LogLoss O5.5": 0.6706530705778863,
+   "Brier O5.5": 0.2386695179158141,
+   "O4.5 rate, top 20% predicted": 0.45588235294117646,
+   "O4.5 rate, bottom 20% predicted": 0.5507246376811594,
+   "Avg cards, top 20%": 4.279411764705882,
+   "Avg cards, bottom 20%": 4.840579710144928,
+   "Prediction spread (sd)": 0.23130468395919457
+  },
+  {
+   "season": "2425",
+   "model": "Negative binomial GLM (core)",
+   "n": 341,
+   "MAE": 2.125118188250189,
+   "Poisson deviance": 1.6583293028238235,
+   "LogLoss O3.5": 0.6320242999750887,
+   "Brier O3.5": 0.22000681701268165,
+   "LogLoss O4.5": 0.7036115064723933,
+   "Brier O4.5": 0.2551077585368367,
+   "LogLoss O5.5": 0.6722651821756577,
+   "Brier O5.5": 0.23897494728010793,
+   "O4.5 rate, top 20% predicted": 0.5294117647058824,
+   "O4.5 rate, bottom 20% predicted": 0.4782608695652174,
+   "Avg cards, top 20%": 4.867647058823529,
+   "Avg cards, bottom 20%": 4.333333333333333,
+   "Prediction spread (sd)": 0.5020559367472567
+  },
+  {
+   "season": "2425",
+   "model": "NB GLM + fouls + odds",
+   "n": 341,
+   "MAE": 2.1415727491880077,
+   "Poisson deviance": 1.6663496086471081,
+   "LogLoss O3.5": 0.6357778165489166,
+   "Brier O3.5": 0.22156806367479134,
+   "LogLoss O4.5": 0.7077259748101876,
+   "Brier O4.5": 0.2570397667310422,
+   "LogLoss O5.5": 0.6719513152454146,
+   "Brier O5.5": 0.23909551024232417,
+   "O4.5 rate, top 20% predicted": 0.5,
+   "O4.5 rate, bottom 20% predicted": 0.5652173913043478,
+   "Avg cards, top 20%": 4.823529411764706,
+   "Avg cards, bottom 20%": 4.840579710144928,
+   "Prediction spread (sd)": 0.5494201458104689
+  },
+  {
+   "season": "2425",
+   "model": "Gradient boosting (Poisson)",
+   "n": 341,
+   "MAE": 2.185827360475394,
+   "Poisson deviance": 1.7250424160551743,
+   "LogLoss O3.5": 0.6461577724033114,
+   "Brier O3.5": 0.22708390839675915,
+   "LogLoss O4.5": 0.7264837898004565,
+   "Brier O4.5": 0.2651899469981338,
+   "LogLoss O5.5": 0.6914209552576894,
+   "Brier O5.5": 0.24609357671477036,
+   "O4.5 rate, top 20% predicted": 0.6323529411764706,
+   "O4.5 rate, bottom 20% predicted": 0.6086956521739131,
+   "Avg cards, top 20%": 5.397058823529412,
+   "Avg cards, bottom 20%": 4.826086956521739,
+   "Prediction spread (sd)": 0.851541112686499
+  },
+  {
+   "season": "2526",
+   "model": "League average (baseline)",
+   "n": 306,
+   "MAE": 2.0959990409598066,
+   "Poisson deviance": 1.491016130444429,
+   "LogLoss O3.5": 0.6420520885452619,
+   "Brier O3.5": 0.2248496401195345,
+   "LogLoss O4.5": 0.6949129765932343,
+   "Brier O4.5": 0.2508820938641786,
+   "LogLoss O5.5": 0.6412186513775512,
+   "Brier O5.5": 0.22439794433053012,
+   "O4.5 rate, top 20% predicted": 0.5081967213114754,
+   "O4.5 rate, bottom 20% predicted": 0.5967741935483871,
+   "Avg cards, top 20%": 4.868852459016393,
+   "Avg cards, bottom 20%": 5.645161290322581,
+   "Prediction spread (sd)": 0.11207675343634022
+  },
+  {
+   "season": "2526",
+   "model": "Negative binomial GLM (core)",
+   "n": 306,
+   "MAE": 2.0222082560806727,
+   "Poisson deviance": 1.4243757156180947,
+   "LogLoss O3.5": 0.6332323594623136,
+   "Brier O3.5": 0.22101418545374774,
+   "LogLoss O4.5": 0.6796847665593113,
+   "Brier O4.5": 0.2435297114872188,
+   "LogLoss O5.5": 0.621457698506771,
+   "Brier O5.5": 0.21502025960693302,
+   "O4.5 rate, top 20% predicted": 0.5901639344262295,
+   "O4.5 rate, bottom 20% predicted": 0.4032258064516129,
+   "Avg cards, top 20%": 5.442622950819672,
+   "Avg cards, bottom 20%": 4.387096774193548,
+   "Prediction spread (sd)": 0.44914521076070996
+  },
+  {
+   "season": "2526",
+   "model": "NB GLM + fouls + odds",
+   "n": 306,
+   "MAE": 2.0557893205062974,
+   "Poisson deviance": 1.4389886694288987,
+   "LogLoss O3.5": 0.6386211102926924,
+   "Brier O3.5": 0.2234889297099844,
+   "LogLoss O4.5": 0.6866822647093744,
+   "Brier O4.5": 0.2469927668328892,
+   "LogLoss O5.5": 0.6278716863969178,
+   "Brier O5.5": 0.21793589379112396,
+   "O4.5 rate, top 20% predicted": 0.5901639344262295,
+   "O4.5 rate, bottom 20% predicted": 0.46774193548387094,
+   "Avg cards, top 20%": 5.524590163934426,
+   "Avg cards, bottom 20%": 4.5,
+   "Prediction spread (sd)": 0.47552420268993656
+  },
+  {
+   "season": "2526",
+   "model": "Gradient boosting (Poisson)",
+   "n": 306,
+   "MAE": 2.10441676737036,
+   "Poisson deviance": 1.5268682525952437,
+   "LogLoss O3.5": 0.655404370608107,
+   "Brier O3.5": 0.2307269258237775,
+   "LogLoss O4.5": 0.701780197661415,
+   "Brier O4.5": 0.2540753709149593,
+   "LogLoss O5.5": 0.6462441672097632,
+   "Brier O5.5": 0.22622000512752383,
+   "O4.5 rate, top 20% predicted": 0.5081967213114754,
+   "O4.5 rate, bottom 20% predicted": 0.46774193548387094,
+   "Avg cards, top 20%": 5.016393442622951,
+   "Avg cards, bottom 20%": 4.758064516129032,
+   "Prediction spread (sd)": 0.5961399589374993
+  },
+  {
+   "season": "2627",
+   "model": "League average (baseline)",
+   "n": 54,
+   "MAE": 1.840283453314603,
+   "Poisson deviance": 1.3692647041757344,
+   "LogLoss O3.5": 0.7040037275154524,
+   "Brier O3.5": 0.25505244892861695,
+   "LogLoss O4.5": 0.6927948933510242,
+   "Brier O4.5": 0.24974240716750146,
+   "LogLoss O5.5": 0.5583468903682383,
+   "Brier O5.5": 0.1846366715467949,
+   "O4.5 rate, top 20% predicted": 0.36363636363636365,
+   "O4.5 rate, bottom 20% predicted": 0.5454545454545454,
+   "Avg cards, top 20%": 3.090909090909091,
+   "Avg cards, bottom 20%": 4.7272727272727275,
+   "Prediction spread (sd)": 0.18189965695040156
+  },
+  {
+   "season": "2627",
+   "model": "Negative binomial GLM (core)",
+   "n": 54,
+   "MAE": 1.7288726067471567,
+   "Poisson deviance": 1.2943428261540613,
+   "LogLoss O3.5": 0.6887453088062035,
+   "Brier O3.5": 0.24850309549481034,
+   "LogLoss O4.5": 0.6671214010732684,
+   "Brier O4.5": 0.23703914730064427,
+   "LogLoss O5.5": 0.5187630964440424,
+   "Brier O5.5": 0.16737192522138178,
+   "O4.5 rate, top 20% predicted": 0.5454545454545454,
+   "O4.5 rate, bottom 20% predicted": 0.45454545454545453,
+   "Avg cards, top 20%": 3.8181818181818183,
+   "Avg cards, bottom 20%": 4.090909090909091,
+   "Prediction spread (sd)": 0.41863579756216
+  }
+ ],
+ "pooled": [
+  {
+   "model": "Gradient boosting (Poisson)",
+   "n": 647.0,
+   "MAE": 2.147324050598825,
+   "Poisson deviance": 1.631315531945841,
+   "LogLoss O3.5": 0.6505461390049038,
+   "Brier O3.5": 0.22880996276484483,
+   "LogLoss O4.5": 0.7148248671214861,
+   "Brier O4.5": 0.25994522991378,
+   "LogLoss O5.5": 0.6700725093545634,
+   "Brier O5.5": 0.23670142328152552,
+   "O4.5 rate, top 20% predicted": 0.5846153846153846,
+   "O4.5 rate, bottom 20% predicted": 0.5692307692307692,
+   "Avg cards, top 20%": 5.292307692307692,
+   "Avg cards, bottom 20%": 4.915384615384616,
+   "Prediction spread (sd)": 0.7437238329443974
+  },
+  {
+   "model": "League average (baseline)",
+   "n": 701.0,
+   "MAE": 2.085095301977252,
+   "Poisson deviance": 1.5590906503343083,
+   "LogLoss O3.5": 0.6402015208522255,
+   "Brier O3.5": 0.22395036350289926,
+   "LogLoss O4.5": 0.6948579746091829,
+   "Brier O4.5": 0.2508427178272096,
+   "LogLoss O5.5": 0.6491546500710226,
+   "Brier O5.5": 0.22827802859276358,
+   "O4.5 rate, top 20% predicted": 0.4714285714285714,
+   "O4.5 rate, bottom 20% predicted": 0.524822695035461,
+   "Avg cards, top 20%": 4.5,
+   "Avg cards, bottom 20%": 4.631205673758865,
+   "Prediction spread (sd)": 0.2309908595242385
+  },
+  {
+   "model": "NB GLM + fouls + odds",
+   "n": 647.0,
+   "MAE": 2.101001297601295,
+   "Poisson deviance": 1.5588187780431326,
+   "LogLoss O3.5": 0.6372366345195758,
+   "Brier O3.5": 0.22252255303617882,
+   "LogLoss O4.5": 0.6979042493493622,
+   "Brier O4.5": 0.2523581390707035,
+   "LogLoss O5.5": 0.6510940114953951,
+   "Brier O5.5": 0.229082364274615,
+   "O4.5 rate, top 20% predicted": 0.5153846153846153,
+   "O4.5 rate, bottom 20% predicted": 0.49230769230769234,
+   "Avg cards, top 20%": 5.030769230769231,
+   "Avg cards, bottom 20%": 4.507692307692308,
+   "Prediction spread (sd)": 0.5227027506288381
+  },
+  {
+   "model": "Negative binomial GLM (core)",
+   "n": 701.0,
+   "MAE": 2.0496721102972137,
+   "Poisson deviance": 1.5281651552844224,
+   "LogLoss O3.5": 0.6369448763015573,
+   "Brier O3.5": 0.2226542231238416,
+   "LogLoss O4.5": 0.6903874636300459,
+   "Brier O4.5": 0.24868130208272216,
+   "LogLoss O5.5": 0.6381989651635865,
+   "Brier O5.5": 0.22297446989894418,
+   "O4.5 rate, top 20% predicted": 0.5857142857142857,
+   "O4.5 rate, bottom 20% predicted": 0.44680851063829785,
+   "Avg cards, top 20%": 5.271428571428571,
+   "Avg cards, bottom 20%": 4.319148936170213,
+   "Prediction spread (sd)": 0.49736593158699
+  }
+ ],
+ "boot": {
+  "deviance_gain_pct": 1.9835597784679506,
+  "p_core_better": 0.9624,
+  "n": 701
+ },
+ "lift": [
+  {
+   "q": 1,
+   "pred": 4.181466709337952,
+   "actual": 4.319148936170213,
+   "p_over45": 0.4005274238914167,
+   "over45": 0.44680851063829785,
+   "n": 141
+  },
+  {
+   "q": 2,
+   "pred": 4.502320175225714,
+   "actual": 4.878571428571429,
+   "p_over45": 0.4536209112862801,
+   "over45": 0.5642857142857143,
+   "n": 140
+  },
+  {
+   "q": 3,
+   "pred": 4.677756475180335,
+   "actual": 4.757142857142857,
+   "p_over45": 0.48166059166556374,
+   "over45": 0.45,
+   "n": 140
+  },
+  {
+   "q": 4,
+   "pred": 4.835069952485468,
+   "actual": 4.928571428571429,
+   "p_over45": 0.5061136419480037,
+   "over45": 0.5214285714285715,
+   "n": 140
+  },
+  {
+   "q": 5,
+   "pred": 5.3951467703873615,
+   "actual": 5.271428571428571,
+   "p_over45": 0.5809521942388234,
+   "over45": 0.5857142857142857,
+   "n": 140
+  }
+ ],
+ "coefs": [
+  {
+   "factor": "Home team's own card rate (per doubling)",
+   "multiplier": 1.1342397424226103,
+   "lo": 0.9078248995999715,
+   "hi": 1.4171232732851886,
+   "p": 0.26753644011587074
+  },
+  {
+   "factor": "Home team provokes cards (per doubling)",
+   "multiplier": 1.3277585544290902,
+   "lo": 1.09682313911935,
+   "hi": 1.607317274756905,
+   "p": 0.0036380587298173264
+  },
+  {
+   "factor": "Away team's own card rate (per doubling)",
+   "multiplier": 1.1731807911972079,
+   "lo": 0.9396033511972295,
+   "hi": 1.464823605705936,
+   "p": 0.15853954141035587
+  },
+  {
+   "factor": "Away team provokes cards (per doubling)",
+   "multiplier": 1.1656297763075858,
+   "lo": 0.9692009466053301,
+   "hi": 1.401869014030326,
+   "p": 0.10358456487338305
+  },
+  {
+   "factor": "Each big-4 club involved",
+   "multiplier": 1.0200210316574254,
+   "lo": 0.9562353973065203,
+   "hi": 1.088061483557448,
+   "p": 0.5473900807856578
+  },
+  {
+   "factor": "Big-4 derby (extra)",
+   "multiplier": 1.353784660442141,
+   "lo": 1.1585469353784648,
+   "hi": 1.5819237450658319,
+   "p": 0.00013781231034145023
+  },
+  {
+   "factor": "Mismatch (Elo, 0→0.3)",
+   "multiplier": 0.9022196169517056,
+   "lo": 0.8343080816700185,
+   "hi": 0.9756590582019936,
+   "p": 0.00996203559968841
+  },
+  {
+   "factor": "Each promoted/new team",
+   "multiplier": 0.8938328202531363,
+   "lo": 0.7554397134198054,
+   "hi": 1.0575789124786164,
+   "p": 0.19097538110417156
+  }
+ ],
+ "referees": [
+  {
+   "referee": "Ali Şansalan",
+   "matches": 3,
+   "cards": 24.0,
+   "expected": 12.351729635369296,
+   "reds": 1.0,
+   "cards_per_match": 8.0,
+   "factor": 1.360050930689528
+  },
+  {
+   "referee": "Oğuzhan Çakır",
+   "matches": 3,
+   "cards": 18.0,
+   "expected": 12.86564671161026,
+   "reds": 1.0,
+   "cards_per_match": 6.0,
+   "factor": 1.1562224937620338
+  },
+  {
+   "referee": "Davut Dakul Çelik",
+   "matches": 2,
+   "cards": 10.0,
+   "expected": 8.357272803087966,
+   "reds": 0.0,
+   "cards_per_match": 5.0,
+   "factor": 1.0579296608781488
+  },
+  {
+   "referee": "Alper Akarsu",
+   "matches": 1,
+   "cards": 5.0,
+   "expected": 3.9141665562833876,
+   "reds": 0.0,
+   "cards_per_match": 5.0,
+   "factor": 1.0454054479030679
+  },
+  {
+   "referee": "Kadir Sağlam",
+   "matches": 3,
+   "cards": 14.0,
+   "expected": 12.770290643992315,
+   "reds": 1.0,
+   "cards_per_match": 4.666666666666667,
+   "factor": 1.0375251281524147
+  },
+  {
+   "referee": "Ümit Öztürk",
+   "matches": 3,
+   "cards": 13.0,
+   "expected": 12.18039179724942,
+   "reds": 1.0,
+   "cards_per_match": 4.333333333333333,
+   "factor": 1.0254691803603408
+  },
+  {
+   "referee": "Atilla Karaoğlan",
+   "matches": 4,
+   "cards": 17.0,
+   "expected": 16.12911134742519,
+   "reds": 0.0,
+   "cards_per_match": 4.25,
+   "factor": 1.0241049010090548
+  },
+  {
+   "referee": "Mehmet Türkmen",
+   "matches": 3,
+   "cards": 13.0,
+   "expected": 12.634681981732367,
+   "reds": 0.0,
+   "cards_per_match": 4.333333333333333,
+   "factor": 1.0111941651054581
+  },
+  {
+   "referee": "Yasin Kol",
+   "matches": 4,
+   "cards": 17.0,
+   "expected": 17.64287266158721,
+   "reds": 0.0,
+   "cards_per_match": 4.25,
+   "factor": 0.9829217959169405
+  },
+  {
+   "referee": "Abdullah Buğra Taşkınsoy",
+   "matches": 2,
+   "cards": 7.0,
+   "expected": 7.883599474652865,
+   "reds": 0.0,
+   "cards_per_match": 3.5,
+   "factor": 0.9683111401935003
+  },
+  {
+   "referee": "Cihan Aydın",
+   "matches": 3,
+   "cards": 12.0,
+   "expected": 13.05376037194986,
+   "reds": 0.0,
+   "cards_per_match": 4.0,
+   "factor": 0.9681198036141114
+  },
+  {
+   "referee": "Fatih Tokacı",
+   "matches": 1,
+   "cards": 3.0,
+   "expected": 4.408640100634875,
+   "reds": 0.0,
+   "cards_per_match": 3.0,
+   "factor": 0.9422892838426408
+  },
+  {
+   "referee": "Çağdaş Altay",
+   "matches": 3,
+   "cards": 10.0,
+   "expected": 12.362275316871031,
+   "reds": 0.0,
+   "cards_per_match": 3.3333333333333335,
+   "factor": 0.9270052771709925
+  },
+  {
+   "referee": "Halil Umut Meler",
+   "matches": 4,
+   "cards": 15.0,
+   "expected": 17.948944881596123,
+   "reds": 0.0,
+   "cards_per_match": 3.75,
+   "factor": 0.922291782003503
+  },
+  {
+   "referee": "Ozan Ergün",
+   "matches": 1,
+   "cards": 2.0,
+   "expected": 4.166922396096518,
+   "reds": 0.0,
+   "cards_per_match": 2.0,
+   "factor": 0.9103351945034374
+  },
+  {
+   "referee": "Ömer Faruk Turtay",
+   "matches": 1,
+   "cards": 2.0,
+   "expected": 4.35540246558239,
+   "reds": 0.0,
+   "cards_per_match": 2.0,
+   "factor": 0.903290349280374
+  },
+  {
+   "referee": "Reşat Onur Coşkunses",
+   "matches": 3,
+   "cards": 9.0,
+   "expected": 12.709249364466858,
+   "reds": 1.0,
+   "cards_per_match": 3.0,
+   "factor": 0.886599373677577
+  },
+  {
+   "referee": "Gürcan Hasova",
+   "matches": 3,
+   "cards": 9.0,
+   "expected": 12.914435320537141,
+   "reds": 1.0,
+   "cards_per_match": 3.0,
+   "factor": 0.8810723841251894
+  },
+  {
+   "referee": "Batuhan Kolak",
+   "matches": 4,
+   "cards": 14.0,
+   "expected": 18.62797446431624,
+   "reds": 2.0,
+   "cards_per_match": 3.5,
+   "factor": 0.8801911172279698
+  },
+  {
+   "referee": "Oğuzhan Aksu",
+   "matches": 2,
+   "cards": 5.0,
+   "expected": 8.804448699669017,
+   "reds": 1.0,
+   "cards_per_match": 2.5,
+   "factor": 0.8679214888180543
+  },
+  {
+   "referee": "Adnan Deniz Kayatepe",
+   "matches": 1,
+   "cards": 0.0,
+   "expected": 4.481488121513202,
+   "reds": 0.0,
+   "cards_per_match": 0.0,
+   "factor": 0.8169438026287676
+  }
+ ],
+ "teams": [
+  {
+   "team": "Amed SK",
+   "discipline": 1.11814453935768,
+   "provocation": 1.0037653581015094,
+   "elo": 1525.4910171222693,
+   "new": true
+  },
+  {
+   "team": "Kasımpaşa SK",
+   "discipline": 1.1097274514575632,
+   "provocation": 0.99032755233089,
+   "elo": 1503.379353751384,
+   "new": false
+  },
+  {
+   "team": "Konyaspor",
+   "discipline": 1.0949707456177993,
+   "provocation": 0.9979342113665999,
+   "elo": 1450.6637687557643,
+   "new": false
+  },
+  {
+   "team": "Göztepe",
+   "discipline": 1.0915741686043496,
+   "provocation": 0.960185739359834,
+   "elo": 1488.6821113485953,
+   "new": false
+  },
+  {
+   "team": "Gaziantep FK",
+   "discipline": 1.0591873622793961,
+   "provocation": 1.0498296831142684,
+   "elo": 1449.9420731253747,
+   "new": false
+  },
+  {
+   "team": "İstanbul Başakşehir",
+   "discipline": 1.0322317638051315,
+   "provocation": 0.9736777063386649,
+   "elo": 1563.872929947012,
+   "new": false
+  },
+  {
+   "team": "Çaykur Rizespor",
+   "discipline": 1.0122196882310368,
+   "provocation": 0.8829931940840704,
+   "elo": 1505.917078760544,
+   "new": false
+  },
+  {
+   "team": "Beşiktaş",
+   "discipline": 0.9860581185773207,
+   "provocation": 1.1564338436389192,
+   "elo": 1606.4296310160273,
+   "new": false
+  },
+  {
+   "team": "Çorum FK",
+   "discipline": 0.9795060170480753,
+   "provocation": 0.8569529064638644,
+   "elo": 1463.8963407999772,
+   "new": true
+  },
+  {
+   "team": "Fenerbahçe",
+   "discipline": 0.9747763619864653,
+   "provocation": 1.1125881342509858,
+   "elo": 1677.730845299337,
+   "new": false
+  },
+  {
+   "team": "Eyüpspor",
+   "discipline": 0.9695112235635749,
+   "provocation": 0.9236526831909441,
+   "elo": 1397.2049165250082,
+   "new": false
+  },
+  {
+   "team": "Galatasaray",
+   "discipline": 0.954552867342922,
+   "provocation": 1.009142098303097,
+   "elo": 1691.648295260081,
+   "new": false
+  },
+  {
+   "team": "Trabzonspor",
+   "discipline": 0.9396282507595866,
+   "provocation": 1.0970919351572739,
+   "elo": 1626.5685549409563,
+   "new": false
+  },
+  {
+   "team": "Gençlerbirliği",
+   "discipline": 0.9353464708333762,
+   "provocation": 0.9690311566340003,
+   "elo": 1450.274885077086,
+   "new": false
+  },
+  {
+   "team": "Alanyaspor",
+   "discipline": 0.9306267863819672,
+   "provocation": 0.968998617711282,
+   "elo": 1510.156211429676,
+   "new": false
+  },
+  {
+   "team": "Kocaelispor",
+   "discipline": 0.9261244227221503,
+   "provocation": 0.9402220274369447,
+   "elo": 1493.2841880662559,
+   "new": false
+  },
+  {
+   "team": "Samsunspor",
+   "discipline": 0.8784643893759772,
+   "provocation": 0.962558467183737,
+   "elo": 1484.9989216008137,
+   "new": false
+  },
+  {
+   "team": "Erzurumspor FK",
+   "discipline": 0.8383725638773827,
+   "provocation": 0.953750160949698,
+   "elo": 1444.3508997517492,
+   "new": true
+  }
+ ],
+ "fixtures": [
+  {
+   "date": "2026-10-09",
+   "home": "Galatasaray",
+   "away": "Kasımpaşa SK",
+   "referee": "Halil Umut Meler",
+   "lam_model": 4.160734428375508,
+   "ref_factor": 0.922291782003503,
+   "lam": 3.8374111703897738,
+   "p_over_3.5": 0.5111535424306181,
+   "fair_over_3.5": 1.9563593264850279,
+   "fair_under_3.5": 2.04563208859516,
+   "min_over_3.5": 2.5089914746902053,
+   "min_under_3.5": 2.585753491799595,
+   "p_over_4.5": 0.3422113593917115,
+   "fair_over_4.5": 2.9221706777282987,
+   "fair_under_4.5": 1.5202451642753398,
+   "min_over_4.5": 4.084895434380517,
+   "min_under_4.5": 1.830034282436714,
+   "p_over_5.5": 0.21124250687603746,
+   "fair_over_5.5": 4.73389572386975,
+   "fair_under_5.5": 1.2678167988482594,
+   "min_over_5.5": 7.256165321858507,
+   "min_under_5.5": 1.4659250095121674
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Gençlerbirliği",
+   "away": "Amed SK",
+   "referee": "Ümit Öztürk",
+   "lam_model": 4.428321042388045,
+   "ref_factor": 1.0254691803603408,
+   "lam": 4.541106749710118,
+   "p_over_3.5": 0.6245025882744463,
+   "fair_over_3.5": 1.6012743882504714,
+   "fair_under_3.5": 2.6631342021896205,
+   "min_over_3.5": 1.922476840401801,
+   "min_under_3.5": 3.40622878903823,
+   "p_over_4.5": 0.45927277592621846,
+   "fair_over_4.5": 2.1773552721109874,
+   "fair_under_4.5": 1.8493612961931272,
+   "min_over_4.5": 2.7864856223410244,
+   "min_under_4.5": 2.2628471038983733,
+   "p_over_5.5": 0.31403751819686154,
+   "fair_over_5.5": 3.184332896724548,
+   "fair_under_5.5": 1.4578056767352268,
+   "min_over_5.5": 4.36971962342083,
+   "min_under_5.5": 1.716774318426046
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Alanyaspor",
+   "away": "Erzurumspor FK",
+   "referee": "Davut Dakul Çelik",
+   "lam_model": 3.8861497725820406,
+   "ref_factor": 1.0579296608781488,
+   "lam": 4.111273111029413,
+   "p_over_3.5": 0.5578265494353233,
+   "fair_over_3.5": 1.7926719354112495,
+   "fair_under_3.5": 2.2615559543951633,
+   "min_over_3.5": 2.232444879186394,
+   "min_under_3.5": 2.8736003116409155,
+   "p_over_4.5": 0.388641232276944,
+   "fair_over_4.5": 2.5730671811152668,
+   "fair_under_4.5": 1.635700758368771,
+   "min_over_4.5": 3.458937662139713,
+   "min_under_4.5": 1.9827577329822552,
+   "p_over_5.5": 0.2504727324567312,
+   "fair_over_5.5": 3.992450556160833,
+   "fair_under_5.5": 1.3341742766446745,
+   "min_over_5.5": 5.8281778197059655,
+   "min_under_5.5": 1.5544272476065495
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Samsunspor",
+   "away": "Trabzonspor",
+   "referee": "Oğuzhan Çakır",
+   "lam_model": 4.225952788960077,
+   "ref_factor": 1.1562224937620338,
+   "lam": 4.886141672172042,
+   "p_over_3.5": 0.6720733436039065,
+   "fair_over_3.5": 1.4879328417306796,
+   "fair_under_3.5": 3.049462373659943,
+   "min_over_3.5": 1.745892058813946,
+   "min_under_3.5": 3.9164337848799673,
+   "p_over_4.5": 0.512944062231772,
+   "fair_over_4.5": 1.9495303165204658,
+   "fair_under_4.5": 2.053152261282693,
+   "min_over_4.5": 2.4181156369273102,
+   "min_under_4.5": 2.5280779343841226,
+   "p_over_5.5": 0.365470150998905,
+   "fair_over_5.5": 2.7362015673969395,
+   "fair_under_5.5": 1.575969990338901,
+   "min_over_5.5": 3.608754234792767,
+   "min_under_5.5": 1.870027462076404
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Çaykur Rizespor",
+   "away": "Fenerbahçe",
+   "referee": "Ozan Ergün",
+   "lam_model": 4.176417026708238,
+   "ref_factor": 0.9103351945034374,
+   "lam": 3.8019394063359115,
+   "p_over_3.5": 0.5048817827063901,
+   "fair_over_3.5": 1.9806616801255077,
+   "fair_under_3.5": 2.019719665065344,
+   "min_over_3.5": 2.550935384711864,
+   "min_under_3.5": 2.5511153382595158,
+   "p_over_4.5": 0.33615525603339846,
+   "fair_over_4.5": 2.9748158984628392,
+   "fair_under_4.5": 1.5063763162826378,
+   "min_over_4.5": 4.181857850765229,
+   "min_under_4.5": 1.8115970032760709,
+   "p_over_5.5": 0.2062766696526754,
+   "fair_over_5.5": 4.847857984539795,
+   "fair_under_5.5": 1.2598848512647487,
+   "min_over_5.5": 7.482841544476347,
+   "min_under_5.5": 1.4552551120169241
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Konyaspor",
+   "away": "İstanbul Başakşehir",
+   "referee": "Batuhan Kolak",
+   "lam_model": 4.414828339005147,
+   "ref_factor": 0.8801911172279698,
+   "lam": 3.885892688078642,
+   "p_over_3.5": 0.5196436037406618,
+   "fair_over_3.5": 1.924395860550358,
+   "fair_under_3.5": 2.08178762224728,
+   "min_over_3.5": 2.4541718826086627,
+   "min_under_3.5": 2.634046545894806,
+   "p_over_4.5": 0.35047797159834,
+   "fair_over_4.5": 2.853246369349669,
+   "fair_under_4.5": 1.5395936646841586,
+   "min_over_4.5": 3.9589554811953995,
+   "min_under_4.5": 1.8557195611729584,
+   "p_over_5.5": 0.21807754785935934,
+   "fair_over_5.5": 4.585524781509884,
+   "fair_under_5.5": 1.2788992019123333,
+   "min_over_5.5": 6.963865859594652,
+   "min_under_5.5": 1.4807964967426779
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Gaziantep FK",
+   "away": "Çorum FK",
+   "referee": "Gürcan Hasova",
+   "lam_model": 4.318091401166517,
+   "ref_factor": 0.8810723841251894,
+   "lam": 3.8045510856962625,
+   "p_over_3.5": 0.505345263079783,
+   "fair_over_3.5": 1.978845104643084,
+   "fair_under_3.5": 2.021612097007554,
+   "min_over_3.5": 2.547792261317935,
+   "min_under_3.5": 2.5536458143117073,
+   "p_over_4.5": 0.33660133258079333,
+   "fair_over_4.5": 2.970873562302292,
+   "fair_under_4.5": 1.5073892202561394,
+   "min_over_4.5": 4.174573889037456,
+   "min_under_4.5": 1.812944333408485,
+   "p_over_5.5": 0.2066412396811919,
+   "fair_over_5.5": 4.839305075515466,
+   "fair_under_5.5": 1.2604638027796577,
+   "min_over_5.5": 7.4657646501335115,
+   "min_under_5.5": 1.456034670711353
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Beşiktaş",
+   "away": "Kocaelispor",
+   "referee": "Abdullah Buğra Taşkınsoy",
+   "lam_model": 4.307464341476444,
+   "ref_factor": 0.9683111401935003,
+   "lam": 4.1709657078379,
+   "p_over_3.5": 0.5675747839123103,
+   "fair_over_3.5": 1.7618823604300555,
+   "fair_under_3.5": 2.3125385911750675,
+   "min_over_3.5": 2.1815977944300133,
+   "min_under_3.5": 2.9413907983529803,
+   "p_over_4.5": 0.39864642891431623,
+   "fair_over_4.5": 2.508488543904495,
+   "fair_under_4.5": 1.6629152100894653,
+   "min_over_4.5": 3.3464532746971063,
+   "min_under_4.5": 2.018590365885314,
+   "p_over_5.5": 0.25919286353168275,
+   "fair_over_5.5": 3.8581309160071213,
+   "fair_under_5.5": 1.3498790046318185,
+   "min_over_5.5": 5.578451330236305,
+   "min_under_5.5": 1.5752068263857155
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Eyüpspor",
+   "away": "Göztepe",
+   "referee": "Atilla Karaoğlan",
+   "lam_model": 4.269852908650932,
+   "ref_factor": 1.0241049010090548,
+   "lam": 4.372777290337187,
+   "p_over_3.5": 0.5993700897825058,
+   "fair_over_3.5": 1.6684182561777001,
+   "fair_under_3.5": 2.4960692511877594,
+   "min_over_3.5": 2.0295492153633385,
+   "min_under_3.5": 3.1849884522845273,
+   "p_over_4.5": 0.4320380125177897,
+   "fair_over_4.5": 2.314611147691139,
+   "fair_under_4.5": 1.7606812111370782,
+   "min_over_4.5": 3.015135461988224,
+   "min_under_4.5": 2.146908705723645,
+   "p_over_5.5": 0.28897452993509853,
+   "fair_over_5.5": 3.4605125933575955,
+   "fair_under_5.5": 1.4064193789129964,
+   "min_over_5.5": 4.856092434095577,
+   "min_under_5.5": 1.6496092637610702
+  }
+ ]
+}</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s);
+const fmt = (x, d=2) => (x==null||isNaN(x)) ? '–' : Number(x).toFixed(d);
+const pct = (x, d=0) => (x==null||isNaN(x)) ? '–' : (x*100).toFixed(d)+'%';
+const seasonLbl = s => '20'+s.slice(0,2)+'/'+s.slice(2);
+const store = { get(k,d){try{const v=localStorage.getItem('slcl:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}}, set(k,v){try{localStorage.setItem('slcl:'+k,JSON.stringify(v))}catch(e){}} };
+
+// ---------- negative binomial tail ----------
+function lgamma(z){const g=7,c=[0.99999999999980993,676.5203681218851,-1259.1392167224028,771.32342877765313,-176.61502916214059,12.507343278686905,-0.13857109526572012,9.9843695780195716e-6,1.5056327351493116e-7];
+  if(z<0.5) return Math.log(Math.PI/Math.sin(Math.PI*z))-lgamma(1-z); z-=1; let x=c[0]; for(let i=1;i<g+2;i++) x+=c[i]/(z+i); const t=z+g+0.5; return 0.5*Math.log(2*Math.PI)+(z+0.5)*Math.log(t)-t+Math.log(x);}
+function nbSf(line, lam, alpha){ // P(X > line), X ~ NB2(mean lam, var lam + alpha lam^2)
+  lam=Math.max(lam,0.05); const r=1/alpha, p=r/(r+lam), k=Math.floor(line); let cdf=0;
+  for(let x=0;x<=k;x++) cdf+=Math.exp(lgamma(x+r)-lgamma(r)-lgamma(x+1)+r*Math.log(p)+x*Math.log(1-p));
+  return Math.min(Math.max(1-cdf,1e-6),1-1e-6);}
+
+// ---------- header ----------
+const cur = D.seasons.find(s=>s.season==='2627'), hist = D.seasons.filter(s=>s.season!=='2627');
+const histAvg = hist.reduce((a,s)=>a+s.cards*s.n,0)/hist.reduce((a,s)=>a+s.n,0);
+const lift = D.lift, topQ = lift[lift.length-1], botQ = lift[0];
+$('#meta').textContent = `Updated ${D.generated} · ${D.n_matches.toLocaleString('en')} matches`;
+$('#lede').textContent = `Five seasons of Süper Lig data plus this season's ${D.n_current} matches. The model beats the plain league average out of sample by a small but consistent margin, and derbies are the one factor that moves the count by a lot.`;
+$('#facts').innerHTML = [
+  [fmt(cur.cards,2), `cards per match this season, vs ${fmt(histAvg,2)} across 2021/22–2025/26`],
+  [fmt(D.derby.derby,1), `cards per big-4 derby (${D.derby.n_derby} matches), vs ${fmt(D.derby.none,1)} with no big-4 club`],
+  [`${pct(topQ.over45)} / ${pct(botQ.over45)}`, 'Over 4.5 hit rate in the model\'s top vs bottom fifth, out of sample'],
+  [pct(D.boot.p_core_better), `chance the model beats the league average (${fmt(D.boot.deviance_gain_pct,1)}% lower deviance, ${D.boot.n} test matches)`],
+].map(([b,s])=>`<div class="fact"><b class="num">${b}</b><span>${s}</span></div>`).join('');
+
+// ---------- pricing table ----------
+const LINES=[3.5,4.5,5.5]; let line = store.get('line',4.5);
+const refs = D.referees.slice().sort((a,b)=>a.referee.localeCompare(b.referee,'tr'));
+const refFactor = Object.fromEntries(D.referees.map(r=>[r.referee,r.factor]));
+const seg=$('#lineSeg'); seg.innerHTML=LINES.map(l=>`<button type="button" data-l="${l}" aria-pressed="${l===line}">${l}</button>`).join('');
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;line=+b.dataset.l;store.set('line',line);seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.l===line));renderFx();});
+$('#bankroll').value=store.get('bankroll',1000); $('#maxMargin').value=store.get('maxMargin',8);
+['bankroll','maxMargin'].forEach(id=>$('#'+id).addEventListener('input',e=>{store.set(id,+e.target.value);renderFx();}));
+const inputs = store.get('fx',{});
+const key = f => f.date+'|'+f.home+'|'+f.away;
+
+function renderFx(){
+  const bank=+$('#bankroll').value||0, maxM=(+$('#maxMargin').value||0)/100, a=D.alpha;
+  const tb=$('#fxTable tbody'); const focus=document.activeElement?.id;
+  tb.innerHTML = D.fixtures.map((f,i)=>{
+    const st=inputs[key(f)]||{}; const ref=st.ref ?? (f.referee!=='TBA'?f.referee:'');
+    const rf=ref? (refFactor[ref]??1):1; const lam=f.lam_model*rf;
+    const p=nbSf(line,lam,a), pLo=nbSf(line,lam-0.5,a), pHi=nbSf(line,lam+0.5,a);
+    const fo=1/p, fu=1/(1-p), mo=1.05/pLo, mu=1.05/(1-pHi);
+    const bo=+st.o||0, bu=+st.u||0; let chip='<span class="chip wait">Enter odds</span>', stake='';
+    if(bo>1||bu>1){
+      const margin=(bo>1&&bu>1)?(1/bo+1/bu-1):null;
+      if(margin!=null && margin>maxM) chip=`<span class="chip warn">Margin ${pct(margin,1)}</span>`;
+      else { let pick=null;
+        if(bo>1 && bo>=mo) pick={side:'Over',o:bo,p};
+        if(bu>1 && bu>=mu && (!pick || bu*(1-p)>bo*p)) pick={side:'Under',o:bu,p:1-p};
+        if(pick){const k=(pick.p*pick.o-1)/(pick.o-1), s=Math.min(0.25*k,0.01)*bank, ev=pick.p*pick.o-1;
+          chip=`<span class="chip bet">${pick.side} ${line} · EV ${ev>=0?'+':''}${pct(ev)}</span>`; stake=`<div class="note num" style="margin-top:4px">stake ${s.toFixed(0)} TL</div>`;}
+        else chip='<span class="chip no">No bet</span>'; }
+    }
+    const refOpts = `<option value="">TBA (×1.00)</option>`+refs.map(r=>`<option value="${r.referee}" ${r.referee===ref?'selected':''}>${r.referee} (×${fmt(r.factor)})</option>`).join('');
+    const d=new Date(f.date+'T12:00:00');
+    return `<tr><td class="match">${f.home} – ${f.away}<small>${d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</small></td>
+      <td><select id="ref${i}" data-i="${i}" data-k="ref" aria-label="Referee for ${f.home} – ${f.away}">${refOpts}</select></td>
+      <td class="r num">${fmt(lam)}</td><td class="r num">${pct(p)}</td>
+      <td class="r num">${fmt(fo)} / ${fmt(fu)}</td><td class="r num"><b>${fmt(mo)}</b> / <b>${fmt(mu)}</b></td>
+      <td class="r"><input type="number" id="o${i}" data-i="${i}" data-k="o" step="0.01" min="1" placeholder="–" value="${st.o??''}" aria-label="Bookmaker Over odds"></td>
+      <td class="r"><input type="number" id="u${i}" data-i="${i}" data-k="u" step="0.01" min="1" placeholder="–" value="${st.u??''}" aria-label="Bookmaker Under odds"></td>
+      <td>${chip}${stake}</td></tr>`;}).join('');
+  if(focus){const el=document.getElementById(focus); if(el){el.focus(); if(el.type==='number'){const v=el.value; el.value=''; el.value=v;}}}
+  $('#fxNote').textContent = `Dispersion α = ${fmt(D.alpha,3)}. Expected cards already include each team's discipline, derby and mismatch effects; the referee factor multiplies on top.`;
+}
+$('#fxTable').addEventListener('change',onFx); $('#fxTable').addEventListener('input',e=>{if(e.target.type==='number')onFx(e)});
+function onFx(e){const t=e.target; if(!t.dataset.k) return; const f=D.fixtures[+t.dataset.i]; const k=key(f);
+  inputs[k]={...(inputs[k]||{}),[t.dataset.k]:t.value}; store.set('fx',inputs); if(e.type==='change'||t.type!=='number') renderFx(); else debounce();}
+let tmo; function debounce(){clearTimeout(tmo); tmo=setTimeout(renderFx,500);}
+renderFx();
+
+// ---------- tooltip ----------
+const tip=$('#tip');
+document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]'); if(!t){tip.hidden=true;return;} tip.textContent=t.dataset.tip; tip.hidden=false;
+  tip.style.left=Math.min(e.clientX+12,innerWidth-270)+'px'; tip.style.top=(e.clientY+14)+'px';});
+
+// ---------- forest plot ----------
+(function(){
+  const C=D.coefs, W=520, rowH=42, padL=10, padR=20, top=26, H=top+C.length*rowH+30;
+  const lo=0.7, hi=1.7, x=v=>padL+(Math.log(v)-Math.log(lo))/(Math.log(hi)-Math.log(lo))*(W-padL-padR);
+  const ticks=[0.8,1,1.2,1.4,1.6];
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Effect multipliers with confidence intervals">`;
+  ticks.forEach(t=>{s+=`<line x1="${x(t)}" x2="${x(t)}" y1="${top-6}" y2="${H-24}" stroke="var(--line)" ${t===1?'stroke-width="2" stroke="var(--faint)"':''}/><text x="${x(t)}" y="${H-8}" text-anchor="middle">×${t.toFixed(1)}</text>`;});
+  C.forEach((c,i)=>{const y=top+i*rowH+rowH/2+6; const sig=c.lo>1||c.hi<1; const col=sig?'var(--pitch)':'var(--faint)';
+    s+=`<text class="lbl" x="${padL}" y="${y-12}">${c.factor}</text>`;
+    s+=`<g data-tip="${c.factor}: ×${c.multiplier.toFixed(2)} (95% CI ${c.lo.toFixed(2)}–${c.hi.toFixed(2)}, p=${c.p.toFixed(3)})">
+      <rect x="${padL}" y="${y-18}" width="${W-padL-padR}" height="${rowH-4}" fill="transparent"/>
+      <line x1="${x(Math.max(c.lo,lo))}" x2="${x(Math.min(c.hi,hi))}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="${x(c.multiplier)}" cy="${y}" r="5" fill="${col}" stroke="var(--surface)" stroke-width="2"/>
+      <text class="val" x="${Math.min(x(c.hi)+8,W-padR-30)}" y="${y+4}">×${c.multiplier.toFixed(2)}</text></g>`;});
+  $('#forest').innerHTML=s+'</svg>';
+  const sig=C.filter(c=>c.lo>1||c.hi<1);
+  $('#drivers').innerHTML = `<h3>Reading it</h3>
+    <p><b>Derbies are the big one.</b> A big-4 derby carries ×${fmt(C.find(c=>c.factor.startsWith('Big-4 derby')).multiplier)} on top of everything else: ${fmt(D.derby.derby,1)} cards on average against ${fmt(D.derby.none,1)} in matches without a big-4 club.</p>
+    <p><b>One-sided matches are calmer.</b> A clear mismatch (Elo gap worth 30 points of win probability) trims about ${pct(1-C.find(c=>c.factor.startsWith('Mismatch')).multiplier)} off the count. Blowouts leave less to fight over.</p>
+    <p><b>Team history matters, a little.</b> A home side whose opponents get booked twice as often adds ×${fmt(C.find(c=>c.factor.startsWith('Home team provokes')).multiplier)}. Individual team terms are noisy, but together they sort matches usefully.</p>
+    <p><b>Home and away barely differ:</b> ${fmt(D.home_away.home)} home cards vs ${fmt(D.home_away.away)} away per match.</p>
+    <p class="note">Solid green: the 95% interval excludes ×1.00 (${sig.length} of ${C.length} factors). Grey: could be no effect.</p>`;
+})();
+
+// ---------- bar helpers ----------
+function bars(el, rows, {labels, series, colors, names, fmtv, yMax, aria}){
+  const W=520,H=240,pl=34,pr=8,pt=18,pb=34, n=rows.length, k=series.length, gw=(W-pl-pr)/n, bw=Math.min(28,(gw-14)/k);
+  const y=v=>pt+(1-v/yMax)*(H-pt-pb); const ticks=[0,.25,.5,.75,1].map(t=>t*yMax);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${aria}">`;
+  ticks.forEach(t=>{s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${pl-6}" y="${y(t)+4}" text-anchor="end">${fmtv(t,true)}</text>`;});
+  rows.forEach((r,i)=>{const gx=pl+i*gw+(gw-k*bw-(k-1)*2)/2;
+    series.forEach((sk,j)=>{const v=r[sk], bx=gx+j*(bw+2), by=y(v), bh=y(0)-by;
+      s+=`<g data-tip="${labels(r)} · ${names[j]}: ${fmtv(v)}"><rect x="${bx}" y="${pt}" width="${bw}" height="${H-pt-pb}" fill="transparent"/>
+        <path d="M${bx},${y(0)} v${-(bh-4)} q0,-4 4,-4 h${bw-8} q4,0 4,4 v${bh-4} z" fill="${colors[j]}"/></g>`;
+      if(k===1||i===rows.length-1) s+=`<text class="val" x="${bx+bw/2}" y="${by-6}" text-anchor="middle">${fmtv(v)}</text>`;});
+    s+=`<text x="${pl+i*gw+gw/2}" y="${H-12}" text-anchor="middle">${labels(r)}</text>`;});
+  el.innerHTML=s+'</svg>';
+}
+const legend=(el,names,colors)=>{el.innerHTML=names.map((n,i)=>`<span><i class="sw" style="background:${colors[i]}"></i>${n}</span>`).join('');};
+const cs=getComputedStyle(document.documentElement); const col=v=>`var(${v})`;
+const qLbl=r=>['Lowest','2nd','Middle','4th','Highest'][r.q-1];
+legend($('#liftLegend'),['Predicted','Actual'],[col('--card'),col('--pitch')]);
+bars($('#lift'),lift,{labels:qLbl,series:['pred','actual'],colors:[col('--card'),col('--pitch')],names:['Predicted','Actual'],fmtv:(v,ax)=>ax?v.toFixed(0):v.toFixed(2),yMax:6,aria:'Predicted and actual average cards by prediction fifth'});
+legend($('#calLegend'),['Model probability','Actual share'],[col('--card'),col('--pitch')]);
+bars($('#cal'),lift,{labels:qLbl,series:['p_over45','over45'],colors:[col('--card'),col('--pitch')],names:['Model probability','Actual share'],fmtv:(v,ax)=>ax?(v*100).toFixed(0)+'%':pct(v),yMax:0.8,aria:'Model probability vs actual share of matches over 4.5 cards'});
+bars($('#seasons'),D.seasons,{labels:r=>seasonLbl(r.season)+(r.season==='2627'?'*':''),series:['cards'],colors:[col('--pitch')],names:['Cards per match'],fmtv:(v,ax)=>ax?v.toFixed(0):v.toFixed(2),yMax:6,aria:'Cards per match by season'});
+bars($('#rounds'),D.by_round,{labels:r=>r.round,series:['cards'],colors:[col('--pitch')],names:['Cards per match'],fmtv:(v,ax)=>ax?v.toFixed(0):v.toFixed(2),yMax:6,aria:'Cards per match by round'});
+$('#seasons').insertAdjacentHTML('beforeend',`<p class="note" style="margin-top:6px">* ${D.n_current} matches so far. Early rounds usually run near 4.7–5.1, so this season's low start is likely to rise.</p>`);
+
+// ---------- evaluation table ----------
+(function(){
+  const models=['League average (baseline)','Negative binomial GLM (core)','NB GLM + fouls + odds','Gradient boosting (Poisson)'];
+  const seasons=['2425','2526','2627']; const ev=D.eval;
+  const cell=(s,m,k)=>{const r=ev.find(e=>e.season===s&&e.model===m); return r?r[k]:null;};
+  let h=`<thead><tr><th>Model</th>${seasons.map(s=>`<th class="r">${seasonLbl(s)} deviance</th>`).join('')}<th class="r">Pooled deviance</th><th class="r">Pooled log-loss O4.5</th><th class="r">Top-fifth avg cards</th></tr></thead><tbody>`;
+  models.forEach(m=>{const p=D.pooled.find(x=>x.model===m); const best=m.includes('core');
+    h+=`<tr${best?' style="font-weight:600"':''}><td>${m}</td>${seasons.map(s=>{const v=cell(s,m,'Poisson deviance'); const b=cell(s,'League average (baseline)','Poisson deviance');
+      return `<td class="r num">${v==null?'<span class="muted" title="Needs odds and fouls, not available this season">n/a</span>':fmt(v,3)+(m!=='League average (baseline)'&&v!=null?`<span class="muted" style="font-weight:400"> ${v<b?'▼':'▲'}</span>`:'')}</td>`;}).join('')}
+      <td class="r num">${fmt(p['Poisson deviance'],3)}</td><td class="r num">${fmt(p['LogLoss O4.5'],3)}</td><td class="r num">${fmt(p['Avg cards, top 20%'],2)}</td></tr>`;});
+  $('#evalTable').innerHTML=h+'</tbody>';
+})();
+
+// ---------- teams & referees ----------
+(function(){
+  const T=D.teams; const mx=Math.max(...T.map(t=>t.discipline),...T.map(t=>t.provocation));
+  const barCell=v=>`<td><div style="display:flex;align-items:center;gap:8px"><span class="num" style="width:36px">${fmt(v)}</span><div class="bar" style="width:${Math.max(4,(v-0.6)/(mx-0.6)*90)}px;background:${v>1.05?'var(--card)':v<0.95?'var(--pitch)':'var(--faint)'}"></div></div></td>`;
+  $('#teamTable').innerHTML=`<thead><tr><th>Team</th><th>Own cards</th><th>Opponents booked</th><th class="r">Elo</th></tr></thead><tbody>`+
+    T.map(t=>`<tr><td class="match" style="font-weight:500">${t.team}${t.new?' <span class="chip wait" style="padding:3px 6px">new</span>':''}</td>${barCell(t.discipline)}${barCell(t.provocation)}<td class="r num">${t.elo.toFixed(0)}</td></tr>`).join('')+'</tbody>';
+  $('#refTable').innerHTML=`<thead><tr><th>Referee (2026/27)</th><th class="r">Matches</th><th class="r">Cards / match</th><th class="r">Reds</th><th class="r">Factor</th></tr></thead><tbody>`+
+    D.referees.map(r=>`<tr><td>${r.referee}</td><td class="r num">${r.matches}</td><td class="r num">${fmt(r.cards_per_match)}</td><td class="r num">${r.reds}</td><td class="r num"><b>×${fmt(r.factor)}</b></td></tr>`).join('')+'</tbody>';
+})();
+</script>

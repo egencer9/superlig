@@ -1,0 +1,307 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\title{S\"uper Lig Engine --- Mathematical Formulation}
+\author{Generated from the \texttt{engine/} codebase (read-only analysis)}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent This document summarizes the mathematics implemented by the forecasting engine in
+\texttt{features.py}, \texttt{models.py}, \texttt{markets.py}, \texttt{predict.py}, and
+\texttt{evaluate.py}. It describes the model as coded; empirical performance and betting-gate
+status are reported separately in \texttt{README.md} and \texttt{output/eval.json}.
+
+\section{Pre-match state and features (\texttt{features.py})}
+
+\subsection{Elo rating}
+For a home team $h$ and away team $a$ with pre-match ratings $E_h,E_a$,
+\begin{equation}
+  p_{\mathrm{Elo}} = \Pr(h\text{ beats }a)
+  = \frac{1}{1 + 10^{-(E_h + \mathrm{HFA} - E_a)/400}},
+  \qquad \mathrm{HFA}=65.
+\end{equation}
+Let the realized home result be $s\in\{1,0.5,0\}$ (win/draw/loss) and goals be $g_h,g_a$.
+The goal-difference multiplier and update are
+\begin{align}
+  m &= \log\!\left(|g_h-g_a| + 1\right) + 1, \qquad K=22,\\
+  E_h' &= E_h + K m (s-p_{\mathrm{Elo}}),\\
+  E_a' &= E_a - K m (s-p_{\mathrm{Elo}}).
+\end{align}
+Initialization uses $E=1500$ by default and $E=1440$ for promoted/unseen teams. At each season
+boundary ratings regress 20\% to the mean: $E \leftarrow 0.8E + 0.2\cdot 1500$.
+
+\subsection{Exponentially weighted team rates}
+For a team/stat stream with observation $x_t$ (missing values are skipped), half-life
+$H\in\{8,40\}$ matches, and decay $w=0.5^{1/H}$,
+\begin{equation}
+  S_t = w S_{t-1} + x_t, \qquad N_t = w N_{t-1} + \mathbf{1}[x_t\ \text{observed}].
+\end{equation}
+With league baseline $\bar{x}_{\mathrm{lg}}$ (rolling per-team league mean) and shrinkage
+$\lambda=\mathrm{SHRINK}=6$ pseudo-matches, the league-relative rate is
+\begin{equation}
+  r = \frac{S + \lambda \bar{x}_{\mathrm{lg}}}{N+\lambda}\,\frac{1}{\bar{x}_{\mathrm{lg}}}.
+\end{equation}
+Thus $r\approx 1$ is league average. Sparse streams (e.g. xG/ESPN-only fields) return missing
+when there is no history.
+
+Season carryover uses carry $c=0.7$, previous mean $\mu=S/N$, and prior $\pi$ (league mean,
+or $\mu$ if unavailable):
+\begin{equation}
+  \mu' = c\mu + (1-c)\pi,\qquad N' = 0.5N,\qquad S'=\mu' N'.
+\end{equation}
+
+\subsection{Referee factor}
+For referee card total $c$, expected card total $e$, and pseudo-count $p=25$,
+\begin{equation}
+  \mathrm{rf} = \frac{c+p}{e+p}.
+\end{equation}
+
+\subsection{Leak-free construction}
+All features for a match are computed from matches with earlier dates only. Sequence inputs use
+the last $\mathrm{SEQ\_LEN}=10$ team matches (oldest-first, zero-padded), with a gap feature
+(days since match, capped) and a missing-stats indicator.
+
+\section{Goal model: Dixon--Coles Poisson ratings (\texttt{models.py})}
+
+Training rows are weighted by recency with half-life $h_\ell=300$ days (window 1500 days):
+\begin{equation}
+  w_i = 0.5^{(T-t_i)/h_\ell}, \qquad t_i < T.
+\end{equation}
+The model is a Poisson log-linear GLM. For home goals $y_h$ and away goals $y_a$,
+\begin{align}
+  \log \mathbb{E}[y_h] &= \mu + \gamma + \alpha_h + \delta_a,\\
+  \log \mathbb{E}[y_a] &= \mu + \alpha_a + \delta_h,
+\end{align}
+where $\mu$ is an intercept, $\gamma$ is home-field advantage, $\alpha$ is attack strength, and
+$\delta$ is defence strength. It is fit as a weighted Poisson GLM with L2 regularization
+(\texttt{alpha}=0.002). Predicted rates are
+\begin{equation}
+  \hat\lambda_h = \exp(\mu+\gamma+\alpha_h+\delta_a),\qquad
+  \hat\lambda_a = \exp(\mu+\alpha_a+\delta_h).
+\end{equation}
+Unseen (e.g. promoted) teams use conservative defaults: the 25th percentile of fitted attacks and
+75th percentile of fitted defences. In walk-forward evaluation/prediction the model is refit every
+28 days.
+
+\section{Gradient-boosted count models (\texttt{models.py})}
+
+For each target
+$y\in\{g_h,g_a,\mathrm{cards}_h,\mathrm{cards}_a,\mathrm{corners}_h,\mathrm{corners}_a\}$,
+a separate Poisson-loss histogram gradient boosting regressor is fit:
+\begin{equation}
+  \hat\lambda_y(x)=f_y(x),\qquad
+  f_y = \arg\min_{f\in\mathcal{F}} \sum_{i:y_i\text{ observed}}
+  \left(e^{f(x_i)} - y_i f(x_i)\right).
+\end{equation}
+(Implementation: \texttt{HistGradientBoostingRegressor(loss="poisson")}, with early stopping and
+regularization; features with insufficient training coverage are dropped.)
+
+\section{Deep multi-task sequence model (\texttt{models.py})}
+
+\subsection{Architecture}
+For each team, the last 10 matches form a sequence with mask $m_t\in\{0,1\}$ and per-match
+feature vector $s_t$ (including a gap feature); the network consumes $[s_t,m_t]$ via a GRU:
+\begin{equation}
+  h = \mathrm{GRU}\!\left(( [s_1,m_1],\ldots,[s_{10},m_{10}] )\right) \in \mathbb{R}^{32}.
+\end{equation}
+The model combines home/away sequence encodings, team embeddings, a referee embedding, and
+normalized tabular features through an MLP trunk and a linear Poisson head for six targets:
+\begin{equation}
+  \eta = W\phi(x,h_h,h_a,e_h,e_a,e_r) + b \in \mathbb{R}^6,
+  \qquad \hat\lambda = \exp(\eta).
+\end{equation}
+The head bias is initialized to $\log \bar{y}$ (training means).
+
+\subsection{Training objective}
+With target mask $M_{ik}$ (missing targets ignored), the loss is the mean masked Poisson NLL:
+\begin{equation}
+  \mathcal{L}
+  = \frac{\sum_{i,k} M_{ik}\left(\exp(\eta_{ik}) - y_{ik}\eta_{ik}\right)}
+         {\sum_{i,k} M_{ik}}.
+\end{equation}
+Training uses AdamW, gradient clipping, chronological early stopping, a brief low-LR refit on the
+full training set, and an average over 5 random seeds:
+\begin{equation}
+  \hat\lambda = \frac{1}{5}\sum_{s=1}^{5}\hat\lambda^{(s)}.
+\end{equation}
+
+\section{Ensemble (\texttt{predict.py}, \texttt{evaluate.py})}
+
+Let superscripts $G,D,DC,CR$ denote GBM, DeepNet, Dixon--Coles goal ratings, and corner ratings:
+\begin{align}
+  \hat\lambda_{\mathrm{goals}} &=
+    \frac{\hat\lambda^{G}_{\mathrm{goals}} + \hat\lambda^{D}_{\mathrm{goals}} + \hat\lambda^{DC}_{\mathrm{goals}}}{3},\\
+  \hat\lambda_{\mathrm{cards}} &=
+    \frac{\hat\lambda^{G}_{\mathrm{cards}} + \hat\lambda^{D}_{\mathrm{cards}}}{2},\\
+  \hat\lambda_{\mathrm{corners}} &=
+    \frac{\hat\lambda^{D}_{\mathrm{corners}} + \hat\lambda^{CR}_{\mathrm{corners}}}{2}.
+\end{align}
+Corner ratings are the same Dixon--Coles Poisson rating model fit on corner counts
+($y_h=\mathrm{hc}, y_a=\mathrm{ac}$), refit walk-forward.
+
+\section{Score distribution and goal markets (\texttt{markets.py})}
+
+\subsection{Dixon--Coles-corrected score matrix}
+For $i,j\in\{0,\ldots,\mathrm{MAXG}\}$, $\mathrm{MAXG}=10$,
+\begin{equation}
+  P_0(i,j)=\mathrm{Pois}(i;\lambda_h)\,\mathrm{Pois}(j;\lambda_a).
+\end{equation}
+The low-score dependence correction $\tau_\rho$ is
+\begin{equation}
+  \tau_\rho(0,0)=1-\lambda_h\lambda_a\rho,\quad
+  \tau_\rho(0,1)=1+\lambda_h\rho,\quad
+  \tau_\rho(1,0)=1+\lambda_a\rho,\quad
+  \tau_\rho(1,1)=1-\rho,
+\end{equation}
+and $\tau_\rho(i,j)=1$ otherwise. The normalized score matrix is
+\begin{equation}
+  P(i,j)=\frac{P_0(i,j)\,\max(\tau_\rho(i,j),0\ \text{for }(0,0))}{\sum_{u=0}^{\mathrm{MAXG}}\sum_{v=0}^{\mathrm{MAXG}} P_0(u,v)\,\tau_\rho(u,v)}.
+\end{equation}
+The parameter $\rho$ is selected by maximum likelihood on out-of-sample expected goals/actual
+scores:
+\begin{equation}
+  \hat\rho = \arg\max_{\rho\in\mathcal{G}} \sum_{n} \log P_\rho(g_{h,n},g_{a,n}).
+\end{equation}
+
+\subsection{Derived goal markets}
+\begin{align}
+  P(H) &= \sum_{i>j} P(i,j), & P(D)&=\sum_{i=j}P(i,j), & P(A)&=\sum_{i<j}P(i,j),\\
+  P(\mathrm{BTTS}) &= \sum_{i\ge 1,\,j\ge 1} P(i,j), &
+  P(\text{Over }L) &= \sum_{i+j>L} P(i,j).
+\end{align}
+
+\section{Calibration (\texttt{markets.py}, \texttt{evaluate.py}, \texttt{predict.py})}
+
+\subsection{Temperature scaling}
+For a probability vector $p$ (e.g. 1X2),
+\begin{equation}
+  q_k(T)=\frac{p_k^T}{\sum_j p_j^T}.
+\end{equation}
+For a binary probability $p$,
+\begin{equation}
+  q(T)=\sigma\!\left(T\,\operatorname{logit}(p)\right)=\frac{1}{1+\exp(-T\log\frac{p}{1-p})}.
+\end{equation}
+The temperature $T$ is fit by minimizing negative log-likelihood on past out-of-sample
+predictions (grid search in code).
+
+\subsection{Goal-total spread stretch}
+To calibrate all goal lines consistently, the expected total is stretched around center $\mu$
+while preserving each side's share:
+\begin{equation}
+  t=\lambda_h+\lambda_a,\qquad
+  f=\left(\frac{t}{\mu}\right)^k \frac{\mu}{t},\qquad
+  \lambda_h' = f\lambda_h,\qquad \lambda_a'=f\lambda_a.
+\end{equation}
+The exponent $k$ (and $\mu$, the mean total) is fit by Poisson maximum likelihood on observed
+totals $y=g_h+g_a$:
+\begin{equation}
+  k = \arg\min_{k} -\frac{1}{n}\sum_{i=1}^{n}\log \mathrm{Pois}(y_i;\lambda_{h,i}'+\lambda_{a,i}').
+\end{equation}
+Calibrated over/under probabilities are then computed from $P_{\rho}(\cdot,\cdot;\lambda_h',\lambda_a')$.
+
+\section{Cards and corners distributions (\texttt{markets.py})}
+
+\subsection{Negative binomial tail (cards / simple totals)}
+Counts are modeled with mean $\mu$ and variance $\mu+\alpha\mu^2$. For $\alpha>0$, let
+$n=1/\alpha$ and $p=n/(n+\mu)$; then
+\begin{equation}
+  P(X>L)=\operatorname{SF}_{\mathrm{NB}}(\lfloor L\rfloor; n,p),
+\end{equation}
+and as $\alpha\to 0$ this falls back to the Poisson tail. The dispersion $\alpha$ is fit by MLE
+on out-of-sample forecasts.
+
+\subsection{Joint corner model}
+Home and away corners are modeled jointly to capture negative dependence. Total corners follow a
+negative binomial:
+\begin{equation}
+  T \sim \mathrm{NegBin}(\mu_T=\lambda_h+\lambda_a,\; \alpha_T).
+\end{equation}
+Conditional on the total, home corners are split by a beta-binomial:
+\begin{equation}
+  H \mid T=t \sim \mathrm{BetaBinomial}\!\left(t,\; c\pi,\; c(1-\pi)\right),
+  \qquad \pi=\frac{\lambda_h}{\lambda_h+\lambda_a},\qquad A=t-H.
+\end{equation}
+Thus the joint distribution is
+\begin{equation}
+  P(H=h,A=a)=P_{\mathrm{NB}}(T=h+a;\mu_T,\alpha_T)\,
+             P_{\mathrm{BetaBin}}(H=h\mid T=h+a; c\pi,c(1-\pi)).
+\end{equation}
+Corner markets (team totals, match total, most corners, handicaps) are computed by summing this
+joint mass. Parameters $(\alpha_T,c)$ are fit by MLE on out-of-sample forecasts.
+
+\section{Odds de-vigging, value, and staking (\texttt{markets.py})}
+
+\subsection{Shin de-vigging}
+For decimal odds $O_i$, implied probabilities $q_i=1/O_i$, and $S=\sum_i q_i$, Shin's model gives
+\begin{equation}
+  p_i(z)=\frac{\sqrt{z^2 + 4(1-z)q_i^2/S}-z}{2(1-z)}, \qquad z\in[0,0.5),
+\end{equation}
+with $z$ chosen (by bisection in code) such that $\sum_i p_i(z)=1$; probabilities are then
+normalized.
+
+\subsection{Expected value and Kelly staking}
+For model probability $p$ and decimal odds $o$,
+\begin{equation}
+  \mathrm{EV}=p o - 1,\qquad f^*=\frac{p o - 1}{o-1}.
+\end{equation}
+The staked fraction of bankroll is fractional Kelly:
+\begin{equation}
+  s = \operatorname{clip}(\phi f^*,\,0,\,s_{\max}),\qquad \phi=0.25,\; s_{\max}=0.05,
+\end{equation}
+and is set to zero when there is no positive edge or when the betting gate is closed.
+
+\section{Evaluation metrics (\texttt{markets.py}, \texttt{evaluate.py})}
+
+\subsection{Binary log loss}
+For binary outcomes $y_i\in\{0,1\}$ and probabilities $p_i$,
+\begin{equation}
+  \mathrm{LogLoss}=-\frac{1}{n}\sum_{i=1}^{n}\left[y_i\log p_i + (1-y_i)\log(1-p_i)\right].
+\end{equation}
+
+\subsection{Ranked probability score (1X2)}
+For ordered outcomes (home, draw, away), probability vector $p_i$, and one-hot outcome $o_i$,
+\begin{equation}
+  \mathrm{RPS}=\frac{1}{n}\sum_{i=1}^{n}\frac{1}{2}\sum_{k=1}^{2}
+  \left(\sum_{j=1}^{k}p_{ij}-\sum_{j=1}^{k}o_{ij}\right)^2.
+\end{equation}
+
+\subsection{Poisson deviance}
+For counts $y_i$ and means $\mu_i$,
+\begin{equation}
+  D=\frac{1}{n}\sum_{i=1}^{n}2\left[y_i\log\!\left(\frac{y_i}{\mu_i}\right)-(y_i-\mu_i)\right],
+  \qquad \text{with } y_i\log(y_i/\mu_i):=0 \text{ when } y_i=0.
+\end{equation}
+
+\subsection{Market/value diagnostics}
+Evaluation also includes paired per-match loss differences (mean/SE/$t$), encompassing logistic
+tests against market probabilities, edge-slope regressions on model-market disagreement, and
+walk-forward backtests (ROI, drawdown, CLV) under a betting gate.
+
+\section{Season simulation (\texttt{predict.py})}
+
+For remaining fixtures with baseline rates $(\lambda_h,\lambda_a)$, each simulated season draws
+independent team attack/defence shocks
+\begin{equation}
+  \epsilon^{\mathrm{att}}_t,\epsilon^{\mathrm{def}}_t \sim \mathcal{N}(0,0.08^2),
+\end{equation}
+and sets match rates
+\begin{equation}
+  \Lambda_h=\lambda_h\exp(\epsilon^{\mathrm{att}}_h+\epsilon^{\mathrm{def}}_a),\qquad
+  \Lambda_a=\lambda_a\exp(\epsilon^{\mathrm{att}}_a+\epsilon^{\mathrm{def}}_h).
+\end{equation}
+Scores are sampled from the Dixon--Coles-adjusted distribution by rejection sampling: propose
+$(x,y)\sim \mathrm{Pois}(\Lambda_h)\times\mathrm{Pois}(\Lambda_a)$ and accept with probability
+\begin{equation}
+  \Pr(\mathrm{accept}\mid x,y)=\frac{\max(\tau_\rho(x,y),0)}{\max_{u,v}\max(\tau_\rho(u,v),0)}.
+\end{equation}
+Final tables are ranked by points, then S\"uper Lig tie-breakers (head-to-head points, head-to-head
+goal difference, head-to-head goals among tied teams; then overall goal difference and goals
+scored), with random residual tie-breaking.
+
+\end{document}

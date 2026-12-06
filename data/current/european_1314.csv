@@ -1,0 +1,31 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+1314,2013-07-18,2013-07-18T18:30Z,Trabzonspor,UEL,uefa.europa,Second Qualifying Round,H,Derry City,4,2,W,played,373750
+1314,2013-07-25,2013-07-25T18:45Z,Trabzonspor,UEL,uefa.europa,Second Qualifying Round,A,Derry City,3,0,W,played,373808
+1314,2013-07-31,2013-07-31T18:30Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,A,RB Salzburg,1,1,D,played,375955
+1314,2013-08-01,2013-08-01T18:00Z,Bursaspor,UEL,uefa.europa,Third Qualifying Round,A,Vojvodina,2,2,D,played,376049
+1314,2013-08-01,2013-08-01T16:00Z,Trabzonspor,UEL,uefa.europa,Third Qualifying Round,A,Dinamo Minsk,1,0,W,played,376028
+1314,2013-08-06,2013-08-06T18:45Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,H,RB Salzburg,3,1,W,played,374736
+1314,2013-08-08,2013-08-08T17:30Z,Bursaspor,UEL,uefa.europa,Third Qualifying Round,H,Vojvodina,0,3,L,played,376070
+1314,2013-08-08,2013-08-08T18:00Z,Trabzonspor,UEL,uefa.europa,Third Qualifying Round,H,Dinamo Minsk,0,0,D,played,376056
+1314,2013-08-21,2013-08-21T18:45Z,Fenerbahce,UCL,uefa.champions,Playoff Round,H,Arsenal,0,3,L,played,378345
+1314,2013-08-22,2013-08-22T18:00Z,Besiktas,UEL,uefa.europa,Play-off Round,A,Tromso,1,2,L,played,378269
+1314,2013-08-22,2013-08-22T17:30Z,Trabzonspor,UEL,uefa.europa,Play-off Round,A,FK Kukesi,2,0,W,played,378287
+1314,2013-08-27,2013-08-27T18:45Z,Fenerbahce,UCL,uefa.champions,Playoff Round,A,Arsenal,0,2,L,played,378256
+1314,2013-08-29,2013-08-29T17:30Z,Besiktas,UEL,uefa.europa,Play-off Round,H,Tromso,2,0,W,played,378300
+1314,2013-08-29,2013-08-29T16:30Z,Trabzonspor,UEL,uefa.europa,Play-off Round,H,FK Kukesi,3,1,W,played,378318
+1314,2013-09-17,2013-09-17T18:45Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Real Madrid,1,6,L,played,380789
+1314,2013-09-19,2013-09-19T19:05Z,Trabzonspor,UEL,uefa.europa,2013 First Round,A,Apollon Limassol,2,1,W,played,380843
+1314,2013-10-02,2013-10-02T18:45Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Juventus,2,2,D,played,380762
+1314,2013-10-03,2013-10-03T17:00Z,Trabzonspor,UEL,uefa.europa,2013 First Round,H,Lazio,3,3,D,played,380868
+1314,2013-10-23,2013-10-23T18:45Z,Galatasaray,UCL,uefa.champions,Group Stage,H,F.C. København,3,1,W,played,380743
+1314,2013-10-24,2013-10-24T17:00Z,Trabzonspor,UEL,uefa.europa,2013 First Round,H,Legia Warsaw,2,0,W,played,380891
+1314,2013-11-05,2013-11-05T19:45Z,Galatasaray,UCL,uefa.champions,Group Stage,A,F.C. København,0,1,L,played,380740
+1314,2013-11-07,2013-11-07T20:05Z,Trabzonspor,UEL,uefa.europa,2013 First Round,A,Legia Warsaw,2,0,W,played,380915
+1314,2013-11-27,2013-11-27T19:45Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Real Madrid,1,4,L,played,380713
+1314,2013-11-28,2013-11-28T18:00Z,Trabzonspor,UEL,uefa.europa,2013 First Round,H,Apollon Limassol,4,2,W,played,380939
+1314,2013-12-11,2013-12-11T13:00Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Juventus,1,0,W,played,380706
+1314,2013-12-12,2013-12-12T20:05Z,Trabzonspor,UEL,uefa.europa,2013 First Round,A,Lazio,0,0,D,played,380964
+1314,2014-02-20,2014-02-20T18:00Z,Trabzonspor,UEL,uefa.europa,Second Round,A,Juventus,0,2,L,played,383651
+1314,2014-02-26,2014-02-26T19:45Z,Galatasaray,UCL,uefa.champions,Round of 16,H,Chelsea,1,1,D,played,383637
+1314,2014-02-27,2014-02-27T20:05Z,Trabzonspor,UEL,uefa.europa,Second Round,H,Juventus,0,2,L,played,383676
+1314,2014-03-18,2014-03-18T19:45Z,Galatasaray,UCL,uefa.champions,Round of 16,A,Chelsea,0,2,L,played,383631

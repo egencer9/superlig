@@ -1,0 +1,39 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+0910,2009-07-16,2009-07-16T17:30Z,Galatasaray,UEL,uefa.europa,Qualifying Round,A,Tobol Kostanay,1,1,D,played,276189
+0910,2009-07-23,2009-07-23T18:00Z,Galatasaray,UEL,uefa.europa,Qualifying Round,H,Tobol Kostanay,2,0,W,played,276229
+0910,2009-07-28,2009-07-28T18:45Z,Sivasspor,UCL,uefa.champions,Qualifying Third Round,A,Anderlecht,0,5,L,played,278626
+0910,2009-07-30,2009-07-30T18:45Z,Fenerbahce,UEL,uefa.europa,Qualifying Round,H,Kispest Honved,5,1,W,played,276378
+0910,2009-07-30,2009-07-30T16:40Z,Galatasaray,UEL,uefa.europa,Qualifying Round,A,Maccabi Netanya,3,1,W,played,278217
+0910,2009-08-04,2009-08-04T18:00Z,Sivasspor,UCL,uefa.champions,Qualifying Third Round,H,Anderlecht,3,1,W,played,278639
+0910,2009-08-06,2009-08-06T18:00Z,Fenerbahce,UEL,uefa.europa,Qualifying Round,A,Kispest Honved,1,1,D,played,276863
+0910,2009-08-06,2009-08-06T18:00Z,Galatasaray,UEL,uefa.europa,Qualifying Round,H,Maccabi Netanya,6,0,W,played,278222
+0910,2009-08-20,2009-08-20T18:30Z,Fenerbahce,UEL,uefa.europa,Qualifying Round,A,FC Sion,2,0,W,played,280994
+0910,2009-08-20,2009-08-20T18:45Z,Galatasaray,UEL,uefa.europa,Qualifying Round,H,FC Levadia Tallinn,5,0,W,played,280970
+0910,2009-08-20,2009-08-20T18:00Z,Sivasspor,UEL,uefa.europa,Qualifying Round,H,Shakhtar Donetsk,0,3,L,played,281213
+0910,2009-08-20,2009-08-20T16:45Z,Trabzonspor,UEL,uefa.europa,Qualifying Round,H,Toulouse,1,3,L,played,280979
+0910,2009-08-25,2009-08-25T16:00Z,Sivasspor,UEL,uefa.europa,Qualifying Round,A,Shakhtar Donetsk,0,2,L,played,281558
+0910,2009-08-27,2009-08-27T18:30Z,Fenerbahce,UEL,uefa.europa,Qualifying Round,H,FC Sion,2,2,D,played,281034
+0910,2009-08-27,2009-08-27T18:00Z,Galatasaray,UEL,uefa.europa,Qualifying Round,A,FC Levadia Tallinn,1,1,D,played,281010
+0910,2009-08-27,2009-08-27T19:00Z,Trabzonspor,UEL,uefa.europa,Qualifying Round,A,Toulouse,1,0,W,played,281019
+0910,2009-09-15,2009-09-15T18:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,Manchester United,0,1,L,played,283228
+0910,2009-09-17,2009-09-17T19:05Z,Fenerbahce,UEL,uefa.europa,2009 First Round,H,FC Twente,1,2,L,played,283495
+0910,2009-09-17,2009-09-17T17:00Z,Galatasaray,UEL,uefa.europa,2009 First Round,A,Panathinaikos,3,1,W,played,283490
+0910,2009-09-30,2009-09-30T16:30Z,Besiktas,UCL,uefa.champions,Group Stage,A,CSKA Moscow,1,2,L,played,283201
+0910,2009-10-01,2009-10-01T17:00Z,Fenerbahce,UEL,uefa.europa,2009 First Round,A,Sheriff Tiraspol,1,0,W,played,283519
+0910,2009-10-01,2009-10-01T19:05Z,Galatasaray,UEL,uefa.europa,2009 First Round,H,SK Sturm Graz,1,1,D,played,283515
+0910,2009-10-21,2009-10-21T18:45Z,Besiktas,UCL,uefa.champions,Group Stage,A,VfL Wolfsburg,0,0,D,played,283229
+0910,2009-10-22,2009-10-22T17:00Z,Fenerbahce,UEL,uefa.europa,2009 First Round,A,FCSB,1,0,W,played,283272
+0910,2009-10-22,2009-10-22T19:05Z,Galatasaray,UEL,uefa.europa,2009 First Round,H,Dinamo Bucuresti,4,1,W,played,283267
+0910,2009-11-03,2009-11-03T19:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,VfL Wolfsburg,0,3,L,played,283209
+0910,2009-11-05,2009-11-05T20:05Z,Fenerbahce,UEL,uefa.europa,2009 First Round,H,FCSB,3,1,W,played,283988
+0910,2009-11-05,2009-11-05T18:00Z,Galatasaray,UEL,uefa.europa,2009 First Round,A,Dinamo Bucuresti,3,0,W,played,283290
+0910,2009-11-25,2009-11-25T19:45Z,Besiktas,UCL,uefa.champions,Group Stage,A,Manchester United,1,0,W,played,283197
+0910,2009-12-02,2009-12-02T18:00Z,Fenerbahce,UEL,uefa.europa,2009 First Round,A,FC Twente,1,0,W,played,285095
+0910,2009-12-03,2009-12-03T20:05Z,Galatasaray,UEL,uefa.europa,2009 First Round,H,Panathinaikos,1,0,W,played,283314
+0910,2009-12-08,2009-12-08T19:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,CSKA Moscow,1,2,L,played,283188
+0910,2009-12-16,2009-12-16T18:00Z,Galatasaray,UEL,uefa.europa,2009 First Round,A,SK Sturm Graz,0,1,L,played,285417
+0910,2009-12-17,2009-12-17T20:05Z,Fenerbahce,UEL,uefa.europa,2009 First Round,H,Sheriff Tiraspol,1,0,W,played,283354
+0910,2010-02-18,2010-02-18T18:00Z,Fenerbahce,UEL,uefa.europa,Second Round,A,Lille,1,2,L,played,285546
+0910,2010-02-18,2010-02-18T20:05Z,Galatasaray,UEL,uefa.europa,Second Round,A,Atlético Madrid,1,1,D,played,285537
+0910,2010-02-25,2010-02-25T20:05Z,Fenerbahce,UEL,uefa.europa,Second Round,H,Lille,1,1,D,played,285562
+0910,2010-02-25,2010-02-25T18:00Z,Galatasaray,UEL,uefa.europa,Second Round,H,Atlético Madrid,1,2,L,played,287689

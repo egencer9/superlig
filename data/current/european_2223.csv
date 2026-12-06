@@ -1,0 +1,53 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+2223,2022-07-20,2022-07-20T18:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Second Round,A,Dynamo Kyiv,0,0,D,played,648804
+2223,2022-07-21,2022-07-21T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,H,Maccabi Netanya,1,1,D,played,648996
+2223,2022-07-21,2022-07-21T19:00Z,Konyaspor,UECL qual,uefa.europa.conf_qual,Second Round,A,BATE Borisov,3,0,W,played,649026
+2223,2022-07-27,2022-07-27T17:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Second Round,H,Dynamo Kyiv,1,2,L,played,648813
+2223,2022-07-28,2022-07-28T16:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,A,Maccabi Netanya,1,0,W,played,649012
+2223,2022-07-28,2022-07-28T18:00Z,Konyaspor,UECL qual,uefa.europa.conf_qual,Second Round,H,BATE Borisov,2,0,W,played,649039
+2223,2022-08-04,2022-08-04T18:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Third Round,A,Breidablik,3,1,W,played,650643
+2223,2022-08-04,2022-08-04T17:00Z,Fenerbahce,UEL qual,uefa.europa_qual,Third Round,H,Slovacko,3,0,W,played,650021
+2223,2022-08-04,2022-08-04T18:00Z,Konyaspor,UECL qual,uefa.europa.conf_qual,Third Round,A,FC Vaduz,1,1,D,played,650662
+2223,2022-08-11,2022-08-11T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Third Round,H,Breidablik,3,0,W,played,650653
+2223,2022-08-11,2022-08-11T17:00Z,Fenerbahce,UEL qual,uefa.europa_qual,Third Round,A,Slovacko,1,1,D,played,650024
+2223,2022-08-11,2022-08-11T17:00Z,Konyaspor,UECL qual,uefa.europa.conf_qual,Third Round,H,FC Vaduz,2,4,L,played,650676
+2223,2022-08-16,2022-08-16T19:00Z,Trabzonspor,UCL qual,uefa.champions_qual,Playoff Round,A,F.C. København,1,2,L,played,651333
+2223,2022-08-18,2022-08-18T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Playoff Round,H,Antwerp,1,1,D,played,651558
+2223,2022-08-18,2022-08-18T19:00Z,Fenerbahce,UEL qual,uefa.europa_qual,Playoff Round,A,Austria Vienna,2,0,W,played,651369
+2223,2022-08-18,2022-08-18T17:00Z,Sivasspor,UEL qual,uefa.europa_qual,Playoff Round,A,Malmö FF,1,3,L,played,651371
+2223,2022-08-24,2022-08-24T19:00Z,Trabzonspor,UCL qual,uefa.champions_qual,Playoff Round,H,F.C. København,0,0,D,played,651344
+2223,2022-08-25,2022-08-25T18:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Playoff Round,A,Antwerp,3,1,W,played,651580
+2223,2022-08-25,2022-08-25T17:00Z,Fenerbahce,UEL qual,uefa.europa_qual,Playoff Round,H,Austria Vienna,4,1,W,played,651376
+2223,2022-08-25,2022-08-25T17:00Z,Sivasspor,UEL qual,uefa.europa_qual,Playoff Round,H,Malmö FF,0,2,L,played,651378
+2223,2022-09-08,2022-09-08T16:45Z,Buyuksehyr,UECL,uefa.europa.conf,Group Stage,A,Heart of Midlothian,4,0,W,played,652778
+2223,2022-09-08,2022-09-08T16:45Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Dynamo Kyiv,2,1,W,played,652685
+2223,2022-09-08,2022-09-08T19:00Z,Sivasspor,UECL,uefa.europa.conf,Group Stage,H,Slavia Prague,1,1,D,played,652786
+2223,2022-09-08,2022-09-08T19:00Z,Trabzonspor,UEL,uefa.europa,Group Stage,A,Ferencvaros,2,3,L,played,652693
+2223,2022-09-15,2022-09-15T19:00Z,Buyuksehyr,UECL,uefa.europa.conf,Group Stage,H,Fiorentina,3,0,W,played,652806
+2223,2022-09-15,2022-09-15T19:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Stade Rennais,2,2,D,played,652707
+2223,2022-09-15,2022-09-15T16:45Z,Sivasspor,UECL,uefa.europa.conf,Group Stage,A,CFR Cluj-Napoca,1,0,W,played,652801
+2223,2022-09-15,2022-09-15T16:45Z,Trabzonspor,UEL,uefa.europa,Group Stage,H,Red Star Belgrade,2,1,W,played,652699
+2223,2022-10-06,2022-10-06T19:00Z,Buyuksehyr,UECL,uefa.europa.conf,Group Stage,A,Rigas Futbola Skola,0,0,D,played,652820
+2223,2022-10-06,2022-10-06T19:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,AEK Larnaca,2,0,W,played,652727
+2223,2022-10-06,2022-10-06T16:45Z,Sivasspor,UECL,uefa.europa.conf,Group Stage,H,Ballkani,3,4,L,played,652815
+2223,2022-10-06,2022-10-06T16:45Z,Trabzonspor,UEL,uefa.europa,Group Stage,A,AS Monaco,1,3,L,played,652716
+2223,2022-10-13,2022-10-13T16:45Z,Buyuksehyr,UECL,uefa.europa.conf,Group Stage,H,Rigas Futbola Skola,3,0,W,played,652832
+2223,2022-10-13,2022-10-13T16:45Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,AEK Larnaca,2,1,W,played,652730
+2223,2022-10-13,2022-10-13T19:00Z,Sivasspor,UECL,uefa.europa.conf,Group Stage,A,Ballkani,2,1,W,played,652836
+2223,2022-10-13,2022-10-13T19:00Z,Trabzonspor,UEL,uefa.europa,Group Stage,H,AS Monaco,4,0,W,played,652740
+2223,2022-10-27,2022-10-27T16:45Z,Buyuksehyr,UECL,uefa.europa.conf,Group Stage,A,Fiorentina,1,2,L,played,652844
+2223,2022-10-27,2022-10-27T16:45Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Stade Rennais,3,3,D,played,652753
+2223,2022-10-27,2022-10-27T19:00Z,Sivasspor,UECL,uefa.europa.conf,Group Stage,H,CFR Cluj-Napoca,3,0,W,played,652853
+2223,2022-10-27,2022-10-27T19:00Z,Trabzonspor,UEL,uefa.europa,Group Stage,A,Red Star Belgrade,1,2,L,played,652755
+2223,2022-11-03,2022-11-03T15:30Z,Buyuksehyr,UECL,uefa.europa.conf,Group Stage,H,Heart of Midlothian,3,1,W,played,652858
+2223,2022-11-03,2022-11-03T20:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Dynamo Kyiv,2,0,W,played,652773
+2223,2022-11-03,2022-11-03T17:45Z,Sivasspor,UECL,uefa.europa.conf,Group Stage,A,Slavia Prague,1,1,D,played,652865
+2223,2022-11-03,2022-11-03T17:45Z,Trabzonspor,UEL,uefa.europa,Group Stage,H,Ferencvaros,1,0,W,played,652765
+2223,2023-02-16,2023-02-16T17:45Z,Trabzonspor,UECL,uefa.europa.conf,Knockout Round Playoffs,H,FC Basel,1,0,W,played,656902
+2223,2023-02-23,2023-02-23T20:00Z,Trabzonspor,UECL,uefa.europa.conf,Knockout Round Playoffs,A,FC Basel,0,2,L,played,656907
+2223,2023-03-09,2023-03-09T20:00Z,Buyuksehyr,UECL,uefa.europa.conf,Round of 16,A,KAA Gent,1,1,D,played,666745
+2223,2023-03-09,2023-03-09T20:00Z,Fenerbahce,UEL,uefa.europa,Round of 16,A,Sevilla,0,2,L,played,666732
+2223,2023-03-09,2023-03-09T20:00Z,Sivasspor,UECL,uefa.europa.conf,Round of 16,A,Fiorentina,0,1,L,played,666744
+2223,2023-03-15,2023-03-15T17:00Z,Buyuksehyr,UECL,uefa.europa.conf,Round of 16,H,KAA Gent,1,4,L,played,666749
+2223,2023-03-16,2023-03-16T17:45Z,Fenerbahce,UEL,uefa.europa,Round of 16,H,Sevilla,1,0,W,played,666736
+2223,2023-03-16,2023-03-16T17:45Z,Sivasspor,UECL,uefa.europa.conf,Round of 16,H,Fiorentina,1,4,L,played,666754

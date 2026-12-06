@@ -1,0 +1,39 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+1819,2018-07-26,2018-07-26T18:00Z,Besiktas,UEL,uefa.europa,Qualifying Second Round,A,B36 Torshavn,2,0,W,played,521489
+1819,2018-08-02,2018-08-02T18:00Z,Besiktas,UEL,uefa.europa,Qualifying Second Round,H,B36 Torshavn,6,0,W,played,521448
+1819,2018-08-07,2018-08-07T19:00Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,A,Benfica,0,1,L,played,523408
+1819,2018-08-09,2018-08-09T18:00Z,Besiktas,UEL,uefa.europa,Qualifying Third Round,H,LASK Linz,1,0,W,played,523747
+1819,2018-08-09,2018-08-09T18:00Z,Buyuksehyr,UEL,uefa.europa,Qualifying Third Round,H,Burnley,0,0,D,played,523744
+1819,2018-08-14,2018-08-14T18:00Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,H,Benfica,1,1,D,played,523406
+1819,2018-08-16,2018-08-16T17:45Z,Besiktas,UEL,uefa.europa,Qualifying Third Round,A,LASK Linz,1,2,L,played,523713
+1819,2018-08-16,2018-08-16T18:45Z,Buyuksehyr,UEL,uefa.europa,Qualifying Third Round,A,Burnley,0,1,L,played,523699
+1819,2018-08-23,2018-08-23T18:30Z,Besiktas,UEL,uefa.europa,Playoffs,A,Partizan Belgrade,1,1,D,played,525174
+1819,2018-08-30,2018-08-30T18:00Z,Besiktas,UEL,uefa.europa,Playoffs,H,Partizan Belgrade,3,0,W,played,525158
+1819,2018-09-18,2018-09-18T19:00Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Lokomotiv Moscow,3,0,W,played,526504
+1819,2018-09-20,2018-09-20T16:55Z,Akhisar Belediyespor,UEL,uefa.europa,Group Stage,H,Krasnodar,0,1,L,played,526699
+1819,2018-09-20,2018-09-20T16:55Z,Besiktas,UEL,uefa.europa,Group Stage,H,Sarpsborg FK,3,1,W,played,526703
+1819,2018-09-20,2018-09-20T19:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Dinamo Zagreb,1,4,L,played,526687
+1819,2018-10-03,2018-10-03T19:00Z,Galatasaray,UCL,uefa.champions,Group Stage,A,FC Porto,0,1,L,played,526480
+1819,2018-10-04,2018-10-04T19:00Z,Akhisar Belediyespor,UEL,uefa.europa,Group Stage,A,Standard Liege,1,2,L,played,526658
+1819,2018-10-04,2018-10-04T19:00Z,Besiktas,UEL,uefa.europa,Group Stage,A,Malmö FF,0,2,L,played,526659
+1819,2018-10-04,2018-10-04T16:55Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,FC Spartak Trnava,2,0,W,played,526675
+1819,2018-10-24,2018-10-24T19:00Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Schalke 04,0,0,D,played,526466
+1819,2018-10-25,2018-10-25T19:00Z,Akhisar Belediyespor,UEL,uefa.europa,Group Stage,A,Sevilla,0,6,L,played,526634
+1819,2018-10-25,2018-10-25T19:00Z,Besiktas,UEL,uefa.europa,Group Stage,H,Racing Genk,2,4,L,played,526640
+1819,2018-10-25,2018-10-25T16:55Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Anderlecht,2,2,D,played,526651
+1819,2018-11-06,2018-11-06T20:00Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Schalke 04,0,2,L,played,526455
+1819,2018-11-08,2018-11-08T17:55Z,Akhisar Belediyespor,UEL,uefa.europa,Group Stage,H,Sevilla,2,3,L,played,526628
+1819,2018-11-08,2018-11-08T17:55Z,Besiktas,UEL,uefa.europa,Group Stage,A,Racing Genk,1,1,D,played,526621
+1819,2018-11-08,2018-11-08T15:50Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Anderlecht,2,0,W,played,526632
+1819,2018-11-28,2018-11-28T17:55Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Lokomotiv Moscow,0,2,L,played,526436
+1819,2018-11-29,2018-11-29T17:55Z,Akhisar Belediyespor,UEL,uefa.europa,Group Stage,A,Krasnodar,1,2,L,played,526595
+1819,2018-11-29,2018-11-29T20:00Z,Besiktas,UEL,uefa.europa,Group Stage,A,Sarpsborg FK,3,2,W,played,526586
+1819,2018-11-29,2018-11-29T17:55Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Dinamo Zagreb,0,0,D,played,526598
+1819,2018-12-11,2018-12-11T17:55Z,Galatasaray,UCL,uefa.champions,Group Stage,H,FC Porto,2,3,L,played,526427
+1819,2018-12-13,2018-12-13T17:55Z,Akhisar Belediyespor,UEL,uefa.europa,Group Stage,H,Standard Liege,0,0,D,played,526585
+1819,2018-12-13,2018-12-13T17:55Z,Besiktas,UEL,uefa.europa,Group Stage,H,Malmö FF,0,1,L,played,526581
+1819,2018-12-13,2018-12-13T20:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,FC Spartak Trnava,0,1,L,played,526567
+1819,2019-02-12,2019-02-12T17:55Z,Fenerbahce,UEL,uefa.europa,Round of 32,H,Zenit St Petersburg,1,0,W,played,530670
+1819,2019-02-14,2019-02-14T17:55Z,Galatasaray,UEL,uefa.europa,Round of 32,H,Benfica,1,2,L,played,530666
+1819,2019-02-21,2019-02-21T17:55Z,Fenerbahce,UEL,uefa.europa,Round of 32,A,Zenit St Petersburg,1,3,L,played,530659
+1819,2019-02-21,2019-02-21T20:00Z,Galatasaray,UEL,uefa.europa,Round of 32,A,Benfica,0,0,D,played,530660

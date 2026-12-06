@@ -1,0 +1,31 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+1415,2014-07-30,2014-07-30T18:00Z,Besiktas,UCL,uefa.champions,Qualifying Third Round,A,Feyenoord Rotterdam,2,1,W,played,402227
+1415,2014-08-06,2014-08-06T17:30Z,Besiktas,UCL,uefa.champions,Qualifying Third Round,H,Feyenoord Rotterdam,3,1,W,played,402221
+1415,2014-08-19,2014-08-19T18:45Z,Besiktas,UCL,uefa.champions,Playoff Round,H,Arsenal,0,0,D,played,404581
+1415,2014-08-21,2014-08-21T18:00Z,Trabzonspor,UEL,uefa.europa,Play-off Round,H,Rostov,2,0,W,played,404573
+1415,2014-08-27,2014-08-27T18:45Z,Besiktas,UCL,uefa.champions,Playoff Round,A,Arsenal,0,1,L,played,404596
+1415,2014-08-28,2014-08-28T17:00Z,Trabzonspor,UEL,uefa.europa,Play-off Round,A,Rostov,0,0,D,played,404545
+1415,2014-09-16,2014-09-16T18:45Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Anderlecht,1,1,D,played,405762
+1415,2014-09-18,2014-09-18T17:00Z,Besiktas,UEL,uefa.europa,2014 First Round,H,Asteras Tripoli,1,1,D,played,405925
+1415,2014-09-18,2014-09-18T19:05Z,Trabzonspor,UEL,uefa.europa,2014 First Round,A,FC Metalist Kharkiv,2,1,W,played,405923
+1415,2014-10-01,2014-10-01T18:45Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Arsenal,1,4,L,played,405740
+1415,2014-10-02,2014-10-02T19:05Z,Besiktas,UEL,uefa.europa,2014 First Round,A,Tottenham Hotspur,1,1,D,played,405890
+1415,2014-10-02,2014-10-02T17:00Z,Trabzonspor,UEL,uefa.europa,2014 First Round,H,Legia Warsaw,0,1,L,played,405902
+1415,2014-10-22,2014-10-22T18:45Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Borussia Dortmund,0,4,L,played,405725
+1415,2014-10-23,2014-10-23T19:05Z,Besiktas,UEL,uefa.europa,2014 First Round,A,Partizan Belgrade,4,0,W,played,405867
+1415,2014-10-23,2014-10-23T17:00Z,Trabzonspor,UEL,uefa.europa,2014 First Round,H,KSC Lokeren,2,0,W,played,405882
+1415,2014-11-04,2014-11-04T19:45Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Borussia Dortmund,1,4,L,played,405716
+1415,2014-11-06,2014-11-06T18:00Z,Besiktas,UEL,uefa.europa,2014 First Round,H,Partizan Belgrade,2,1,W,played,405857
+1415,2014-11-06,2014-11-06T20:05Z,Trabzonspor,UEL,uefa.europa,2014 First Round,A,KSC Lokeren,1,1,D,played,405851
+1415,2014-11-26,2014-11-26T19:45Z,Galatasaray,UCL,uefa.champions,Group Stage,A,Anderlecht,0,2,L,played,405691
+1415,2014-11-27,2014-11-27T20:05Z,Besiktas,UEL,uefa.europa,2014 First Round,A,Asteras Tripoli,2,2,D,played,405818
+1415,2014-11-27,2014-11-27T18:00Z,Trabzonspor,UEL,uefa.europa,2014 First Round,H,FC Metalist Kharkiv,3,1,W,played,405829
+1415,2014-12-09,2014-12-09T19:45Z,Galatasaray,UCL,uefa.champions,Group Stage,H,Arsenal,1,4,L,played,405683
+1415,2014-12-11,2014-12-11T18:00Z,Besiktas,UEL,uefa.europa,2014 First Round,H,Tottenham Hotspur,1,0,W,played,405815
+1415,2014-12-11,2014-12-11T20:05Z,Trabzonspor,UEL,uefa.europa,2014 First Round,A,Legia Warsaw,0,2,L,played,405803
+1415,2015-02-19,2015-02-19T20:05Z,Besiktas,UEL,uefa.europa,Second Round,A,Liverpool,0,1,L,played,410571
+1415,2015-02-19,2015-02-19T18:00Z,Trabzonspor,UEL,uefa.europa,Second Round,H,Napoli,0,4,L,played,410581
+1415,2015-02-26,2015-02-26T18:00Z,Besiktas,UEL,uefa.europa,Second Round,H,Liverpool,1,0,W,played,410560
+1415,2015-02-26,2015-02-26T20:05Z,Trabzonspor,UEL,uefa.europa,Second Round,A,Napoli,0,1,L,played,410566
+1415,2015-03-12,2015-03-12T18:00Z,Besiktas,UEL,uefa.europa,Third Round,A,Club Brugge,1,2,L,played,416645
+1415,2015-03-19,2015-03-19T20:05Z,Besiktas,UEL,uefa.europa,Third Round,H,Club Brugge,1,3,L,played,416636

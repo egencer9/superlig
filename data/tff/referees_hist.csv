@@ -1,0 +1,1020 @@
+date,home,away,referee,macId,match_score,fd_cards,tff_cards
+2023-08-11,Trabzonspor,Antalyaspor,Zorbay Küçük,249162,4.23,1.0,1
+2023-08-12,Kayserispor,Galatasaray,Halil Umut Meler,249156,4.19,4.0,4
+2023-08-12,Kasimpasa,Ankaragucu,Bahattin Şimşek,249158,4.33,1.0,1
+2023-08-12,Konyaspor,Istanbulspor,Burak Pakkan,249165,4.19,11.0,10
+2023-08-12,Pendikspor,Hatayspor,Çağdaş Altay,249157,3.96,1.0,1
+2023-08-13,Sivasspor,Samsunspor,Murat Erdoğan,249164,3.88,3.0,3
+2023-08-13,Ad. Demirspor,Rizespor,Ümit Öztürk,249160,2.86,12.0,12
+2023-08-13,Fenerbahce,Gaziantep,Abdulkadir Bitigen,249163,4.5,7.0,6
+2023-08-14,Alanyaspor,Buyuksehyr,Tugay Kaan Numanoğlu,249159,2.67,10.0,9
+2023-08-14,Karagumruk,Besiktas,Erkan Özdamar,249161,4.07,5.0,5
+2023-08-18,Istanbulspor,Kayserispor,Sarper Barış Saka,249167,4.19,1.0,1
+2023-08-18,Antalyaspor,Konyaspor,Ali Şansalan,249172,3.93,4.0,4
+2023-08-19,Galatasaray,Trabzonspor,Atilla Karaoğlan,249168,4.5,7.0,7
+2023-08-19,Rizespor,Alanyaspor,Yiğit Arslan,249175,3.89,7.0,6
+2023-08-19,Hatayspor,Kasimpasa,Mert Güzenge,249166,4.22,0.0,0
+2023-08-20,Besiktas,Pendikspor,Kadir Sağlam,249173,4.24,6.0,8
+2023-08-20,Buyuksehyr,Karagumruk,Burak Şeker,249171,2.55,7.0,7
+2023-08-20,Gaziantep,Sivasspor,Arda Kardeşler,249170,4.17,10.0,9
+2023-08-21,Ankaragucu,Ad. Demirspor,Cihan Aydın,249174,3.0,2.0,2
+2023-08-21,Samsunspor,Fenerbahce,Volkan Bayarslan,249169,4.21,2.0,2
+2023-08-25,Konyaspor,Gaziantep,Mete Kalkavan,249185,4.19,3.0,3
+2023-08-26,Kasimpasa,Pendikspor,Yaşar Kemal Uğurlu,249178,4.24,6.0,5
+2023-08-26,Trabzonspor,Rizespor,Halil Umut Meler,249182,4.2,3.0,3
+2023-08-26,Sivasspor,Antalyaspor,Ümit Öztürk,249184,3.9,6.0,6
+2023-08-27,Karagumruk,Ankaragucu,Turgut Doman,249181,3.9,2.0,2
+2023-08-27,Alanyaspor,Hatayspor,Direnç Tonusluoğlu,249179,3.91,7.0,7
+2023-08-27,Kayserispor,Samsunspor,Bahattin Şimşek,249176,3.9,0.0,0
+2023-09-01,Rizespor,Karagumruk,Murat Erdoğan,249195,3.77,5.0,5
+2023-09-01,Kasimpasa,Trabzonspor,Erkan Özdamar,249188,4.5,6.0,6
+2023-09-02,Gaziantep,Galatasaray,Ali Şansalan,249190,4.5,2.0,2
+2023-09-02,Antalyaspor,Kayserispor,Yasin Kol,249192,3.92,5.0,5
+2023-09-02,Buyuksehyr,Konyaspor,Atilla Karaoğlan,249191,2.67,7.0,6
+2023-09-02,Pendikspor,Alanyaspor,Abdulkadir Bitigen,249187,3.93,4.0,5
+2023-09-03,Hatayspor,Ad. Demirspor,Sarper Barış Saka,249186,2.89,8.0,8
+2023-09-03,Ankaragucu,Fenerbahce,Arda Kardeşler,249194,4.33,6.0,5
+2023-09-03,Besiktas,Sivasspor,Zorbay Küçük,249193,4.17,6.0,6
+2023-09-16,Galatasaray,Samsunspor,Cihan Aydın,249198,4.21,4.0,4
+2023-09-16,Ad. Demirspor,Pendikspor,Mert Güzenge,249200,2.91,3.0,3
+2023-09-16,Konyaspor,Rizespor,Bahattin Şimşek,249205,3.89,3.0,3
+2023-09-16,Kayserispor,Gaziantep,Ümit Öztürk,249196,4.19,1.0,1
+2023-09-17,Istanbulspor,Buyuksehyr,Direnç Tonusluoğlu,249197,2.98,4.0,4
+2023-09-17,Trabzonspor,Besiktas,Volkan Bayarslan,249202,4.5,5.0,5
+2023-09-17,Fenerbahce,Antalyaspor,Halil Umut Meler,249203,4.23,7.0,7
+2023-09-17,Alanyaspor,Kasimpasa,Turgut Doman,249199,4.19,0.0,0
+2023-09-18,Karagumruk,Hatayspor,Yaşar Kemal Uğurlu,249201,3.79,5.0,5
+2023-09-18,Sivasspor,Ankaragucu,Çağdaş Altay,249204,4.0,6.0,5
+2023-09-22,Gaziantep,Istanbulspor,Murat Erdoğan,249210,4.5,6.0,6
+2023-09-23,Rizespor,Sivasspor,Burak Pakkan,249215,3.86,10.0,9
+2023-09-23,Buyuksehyr,Galatasaray,Kadir Sağlam,249211,2.98,5.0,5
+2023-09-23,Pendikspor,Karagumruk,Tugay Kaan Numanoğlu,249207,3.81,1.0,1
+2023-09-23,Antalyaspor,Samsunspor,Arda Kardeşler,249212,3.95,3.0,3
+2023-09-24,Kasimpasa,Ad. Demirspor,Yasin Kol,249208,3.17,9.0,9
+2023-09-24,Alanyaspor,Fenerbahce,Atilla Karaoğlan,249209,4.19,8.0,8
+2023-09-24,Ankaragucu,Konyaspor,Erkan Özdamar,249214,4.03,2.0,2
+2023-09-24,Besiktas,Kayserispor,Ali Şansalan,249213,4.19,1.0,1
+2023-09-25,Hatayspor,Trabzonspor,Burak Şeker,249206,4.22,8.0,8
+2023-09-26,Istanbulspor,Galatasaray,Abdulkadir Bitigen,249177,4.5,3.0,3
+2023-09-27,Ad. Demirspor,Besiktas,Ümit Öztürk,249180,3.17,3.0,3
+2023-09-28,Fenerbahce,Buyuksehyr,Zorbay Küçük,249183,2.98,5.0,5
+2023-09-29,Samsunspor,Gaziantep,Burak Pakkan,249219,4.21,5.0,5
+2023-09-30,Galatasaray,Ankaragucu,Volkan Bayarslan,249218,4.33,3.0,3
+2023-09-30,Istanbulspor,Antalyaspor,Çağdaş Altay,249217,4.23,5.0,5
+2023-09-30,Sivasspor,Hatayspor,Murat Erdoğan,249224,3.89,6.0,6
+2023-09-30,Trabzonspor,Pendikspor,Bahattin Şimşek,249222,4.01,4.0,3
+2023-10-01,Karagumruk,Kasimpasa,Atilla Karaoğlan,249221,4.07,6.0,6
+2023-10-01,Ad. Demirspor,Alanyaspor,Ali Şansalan,249220,2.86,5.0,5
+2023-10-01,Konyaspor,Besiktas,Arda Kardeşler,249225,4.19,6.0,5
+2023-10-01,Fenerbahce,Rizespor,Cihan Aydın,249223,4.2,4.0,4
+2023-10-02,Kayserispor,Buyuksehyr,Halil Umut Meler,249216,2.67,4.0,4
+2023-10-06,Alanyaspor,Karagumruk,Direnç Tonusluoğlu,249229,3.76,5.0,5
+2023-10-06,Ad. Demirspor,Trabzonspor,Kadir Sağlam,249230,3.17,8.0,8
+2023-10-07,Pendikspor,Sivasspor,Turgut Doman,249227,3.68,7.0,6
+2023-10-07,Ankaragucu,Kayserispor,Mert Güzenge,249234,4.02,0.0,0
+2023-10-07,Buyuksehyr,Gaziantep,Sarper Barış Saka,249231,2.98,0.0,0
+2023-10-07,Antalyaspor,Galatasaray,Zorbay Küçük,249232,4.23,4.0,4
+2023-10-08,Rizespor,Samsunspor,Abdulkadir Bitigen,249235,3.91,7.0,7
+2023-10-08,Hatayspor,Konyaspor,Ümit Öztürk,249226,3.91,2.0,2
+2023-10-08,Besiktas,Istanbulspor,Tugay Kaan Numanoğlu,249233,4.5,4.0,4
+2023-10-08,Kasimpasa,Fenerbahce,Mete Kalkavan,249228,4.5,5.0,3
+2023-10-21,Kayserispor,Rizespor,Burak Şeker,249236,3.88,7.0,7
+2023-10-21,Konyaspor,Pendikspor,Çağdaş Altay,249245,3.71,4.0,5
+2023-10-21,Galatasaray,Besiktas,Halil Umut Meler,249238,4.5,9.0,10
+2023-10-21,Gaziantep,Antalyaspor,Atilla Karaoğlan,249240,4.23,3.0,3
+2023-10-22,Sivasspor,Kasimpasa,Yaşar Kemal Uğurlu,249244,4.17,2.0,2
+2023-10-22,Istanbulspor,Ankaragucu,Yiğit Arslan,249237,4.33,3.0,3
+2023-10-22,Samsunspor,Buyuksehyr,Murat Erdoğan,249239,2.69,4.0,4
+2023-10-22,Fenerbahce,Hatayspor,Volkan Bayarslan,249243,4.22,5.0,5
+2023-10-23,Trabzonspor,Alanyaspor,Arda Kardeşler,249242,4.19,3.0,3
+2023-10-23,Karagumruk,Ad. Demirspor,Bahattin Şimşek,249241,2.74,1.0,1
+2023-10-27,Hatayspor,Kayserispor,Sarper Barış Saka,249246,3.91,5.0,5
+2023-10-27,Kasimpasa,Istanbulspor,Erkan Özdamar,249248,4.5,4.0,4
+2023-10-28,Ad. Demirspor,Konyaspor,Turgut Doman,249250,2.86,2.0,2
+2023-10-28,Rizespor,Galatasaray,Kadir Sağlam,249255,4.2,4.0,6
+2023-10-28,Alanyaspor,Sivasspor,Mert Güzenge,249249,3.86,4.0,4
+2023-10-29,Antalyaspor,Buyuksehyr,Ümit Öztürk,249252,2.71,8.0,8
+2023-10-29,Ankaragucu,Samsunspor,Cihan Aydın,249254,4.05,2.0,2
+2023-10-29,Karagumruk,Trabzonspor,Ali Şansalan,249251,4.07,3.0,3
+2023-10-29,Pendikspor,Fenerbahce,Abdulkadir Bitigen,249247,4.01,3.0,3
+2023-10-30,Besiktas,Gaziantep,Mete Kalkavan,249253,4.5,9.0,7
+2023-11-03,Galatasaray,Kasimpasa,Arda Kardeşler,249258,4.5,5.0,5
+2023-11-04,Istanbulspor,Pendikspor,Murat Erdoğan,249257,4.01,5.0,5
+2023-11-04,Fenerbahce,Trabzonspor,Zorbay Küçük,249263,4.5,10.0,10
+2023-11-04,Samsunspor,Hatayspor,Halil Umut Meler,249259,3.93,11.0,10
+2023-11-05,Konyaspor,Karagumruk,Mert Güzenge,249265,3.76,6.0,7
+2023-11-05,Sivasspor,Ad. Demirspor,Burak Pakkan,249264,2.83,4.0,4
+2023-11-05,Antalyaspor,Besiktas,Yaşar Kemal Uğurlu,249262,4.23,4.0,4
+2023-11-05,Buyuksehyr,Ankaragucu,Çağdaş Altay,249261,2.81,2.0,2
+2023-11-06,Gaziantep,Rizespor,Ali Şansalan,249260,4.2,4.0,4
+2023-11-06,Kayserispor,Alanyaspor,Tugay Kaan Numanoğlu,249256,3.88,4.0,4
+2023-11-10,Trabzonspor,Konyaspor,Cihan Aydın,249272,4.19,4.0,4
+2023-11-10,Ankaragucu,Antalyaspor,Direnç Tonusluoğlu,249274,4.07,3.0,3
+2023-11-11,Hatayspor,Galatasaray,Bahattin Şimşek,249266,4.22,3.0,3
+2023-11-11,Kasimpasa,Kayserispor,Çağdaş Altay,249268,4.19,1.0,1
+2023-11-11,Alanyaspor,Gaziantep,Turgut Doman,249269,4.19,4.0,4
+2023-11-11,Karagumruk,Sivasspor,Murat Erdoğan,249271,3.74,4.0,4
+2023-11-12,Ad. Demirspor,Fenerbahce,Halil Umut Meler,249270,3.17,6.0,6
+2023-11-12,Pendikspor,Samsunspor,Burak Pakkan,249267,3.73,4.0,4
+2023-11-12,Rizespor,Istanbulspor,Sarper Barış Saka,249275,4.2,1.0,1
+2023-11-12,Besiktas,Buyuksehyr,Arda Kardeşler,249273,2.98,5.0,5
+2023-11-25,Konyaspor,Kasimpasa,Direnç Tonusluoğlu,249285,4.19,1.0,1
+2023-11-25,Gaziantep,Ankaragucu,Ümit Öztürk,249280,4.33,9.0,9
+2023-11-25,Galatasaray,Alanyaspor,Ali Şansalan,249278,4.19,2.0,2
+2023-11-25,Istanbulspor,Hatayspor,Tugay Kaan Numanoğlu,249277,4.22,5.0,5
+2023-11-26,Samsunspor,Besiktas,Abdulkadir Bitigen,249279,4.21,3.0,3
+2023-11-26,Kayserispor,Ad. Demirspor,Kadir Sağlam,249276,2.85,6.0,6
+2023-11-26,Antalyaspor,Rizespor,Turgut Doman,249282,3.93,6.0,6
+2023-11-26,Fenerbahce,Karagumruk,Arda Kardeşler,249283,4.07,9.0,9
+2023-11-27,Sivasspor,Trabzonspor,Volkan Bayarslan,249284,4.17,2.0,2
+2023-11-27,Buyuksehyr,Pendikspor,Cihan Aydın,249281,2.49,3.0,3
+2023-12-01,Hatayspor,Antalyaspor,Yiğit Arslan,249286,3.95,4.0,4
+2023-12-01,Karagumruk,Istanbulspor,Kadir Sağlam,249291,4.07,4.0,4
+2023-12-02,Rizespor,Buyuksehyr,Mert Güzenge,249295,2.68,5.0,5
+2023-12-02,Ad. Demirspor,Samsunspor,Sarper Barış Saka,249290,2.88,4.0,4
+2023-12-02,Alanyaspor,Konyaspor,Burak Pakkan,249289,3.88,4.0,4
+2023-12-02,Pendikspor,Galatasaray,Volkan Bayarslan,249287,4.01,5.0,5
+2023-12-03,Trabzonspor,Kayserispor,Ümit Öztürk,249292,4.19,5.0,5
+2023-12-03,Ankaragucu,Besiktas,Zorbay Küçük,249294,4.33,2.0,3
+2023-12-03,Kasimpasa,Gaziantep,Burak Şeker,249288,4.5,11.0,11
+2023-12-04,Fenerbahce,Sivasspor,Bahattin Şimşek,249293,4.17,2.0,2
+2023-12-08,Galatasaray,Ad. Demirspor,Abdulkadir Bitigen,249298,3.17,2.0,2
+2023-12-09,Besiktas,Fenerbahce,Atilla Karaoğlan,249303,4.5,9.0,9
+2023-12-09,Samsunspor,Kasimpasa,Zorbay Küçük,249299,4.21,1.0,1
+2023-12-09,Antalyaspor,Karagumruk,Çağdaş Altay,249302,3.8,12.0,12
+2023-12-10,Gaziantep,Trabzonspor,Arda Kardeşler,249300,4.5,3.0,3
+2023-12-10,Buyuksehyr,Hatayspor,Burak Şeker,249301,2.7,7.0,6
+2023-12-10,Kayserispor,Pendikspor,Turgut Doman,249296,3.7,1.0,1
+2023-12-10,Istanbulspor,Alanyaspor,Cihan Aydın,249297,4.19,3.0,3
+2023-12-11,Ankaragucu,Rizespor,Halil Umut Meler,249304,4.03,12.0,10
+2023-12-11,Konyaspor,Sivasspor,Tugay Kaan Numanoğlu,249305,3.86,7.0,7
+2023-12-19,Buyuksehyr,Sivasspor,Mete Kalkavan,249321,2.65,3.0,3
+2023-12-19,Gaziantep,Ad. Demirspor,Bahattin Şimşek,249320,3.17,1.0,1
+2023-12-19,Istanbulspor,Trabzonspor,Ali Şansalan,249317,4.5,,3
+2023-12-20,Kayserispor,Fenerbahce,Zorbay Küçük,249316,4.19,9.0,7
+2023-12-20,Galatasaray,Karagumruk,Tugay Kaan Numanoğlu,249318,4.07,6.0,6
+2023-12-20,Antalyaspor,Kasimpasa,Kadir Sağlam,249322,4.23,4.0,4
+2023-12-21,Rizespor,Pendikspor,Direnç Tonusluoğlu,249325,3.71,6.0,5
+2023-12-21,Ankaragucu,Hatayspor,Abdulkadir Bitigen,249324,4.05,2.0,2
+2023-12-21,Samsunspor,Konyaspor,Murat Erdoğan,249319,3.91,3.0,3
+2023-12-21,Besiktas,Alanyaspor,Ümit Öztürk,249323,4.19,5.0,5
+2023-12-23,Karagumruk,Gaziantep,Ali Şansalan,249331,4.07,4.0,4
+2023-12-23,Trabzonspor,Buyuksehyr,Volkan Bayarslan,249332,2.98,2.0,2
+2023-12-23,Sivasspor,Istanbulspor,Mert Güzenge,249334,4.17,2.0,2
+2023-12-24,Fenerbahce,Galatasaray,Arda Kardeşler,249333,4.5,7.0,7
+2023-12-24,Konyaspor,Kayserispor,Bahattin Şimşek,249335,3.88,5.0,5
+2023-12-24,Ad. Demirspor,Antalyaspor,Burak Pakkan,249330,2.9,6.0,7
+2023-12-25,Pendikspor,Ankaragucu,Ümit Öztürk,249327,3.85,3.0,3
+2023-12-25,Alanyaspor,Samsunspor,Tugay Kaan Numanoğlu,249329,3.9,5.0,5
+2023-12-25,Kasimpasa,Rizespor,Turgut Doman,249328,4.2,1.0,1
+2023-12-25,Hatayspor,Besiktas,Kadir Sağlam,249326,4.22,2.0,2
+2024-01-05,Besiktas,Kasimpasa,Arda Kardeşler,249343,4.5,4.0,4
+2024-01-05,Antalyaspor,Alanyaspor,Mert Güzenge,249342,3.92,2.0,2
+2024-01-05,Gaziantep,Pendikspor,Çağdaş Altay,249340,4.01,8.0,7
+2024-01-06,Samsunspor,Karagumruk,Emre Kargın,249339,3.79,5.0,5
+2024-01-06,Rizespor,Hatayspor,Cihan Aydın,249345,3.92,2.0,2
+2024-01-06,Ankaragucu,Trabzonspor,Burak Şeker,249344,4.33,2.0,2
+2024-01-07,Kayserispor,Sivasspor,Alper Akarsu,249336,3.85,7.0,7
+2024-01-07,Istanbulspor,Fenerbahce,Volkan Bayarslan,249337,4.5,4.0,4
+2024-01-07,Galatasaray,Konyaspor,Ali Şansalan,249338,4.19,6.0,6
+2024-01-09,Pendikspor,Antalyaspor,Oğuzhan Çakır,249307,3.75,6.0,6
+2024-01-09,Alanyaspor,Ankaragucu,Direnç Tonusluoğlu,249309,4.02,7.0,7
+2024-01-09,Rizespor,Besiktas,Abdulkadir Bitigen,249315,4.2,4.0,4
+2024-01-09,Kasimpasa,Buyuksehyr,Burak Pakkan,249308,2.98,3.0,3
+2024-01-10,Hatayspor,Gaziantep,Ümit Öztürk,249306,4.22,3.0,3
+2024-01-10,Fenerbahce,Konyaspor,Kadir Sağlam,249313,4.19,3.0,3
+2024-01-10,Ad. Demirspor,Istanbulspor,Murat Erdoğan,249310,3.17,3.0,3
+2024-01-10,Karagumruk,Kayserispor,Burak Şeker,249311,3.76,2.0,2
+2024-01-11,Sivasspor,Galatasaray,Zorbay Küçük,249314,4.17,4.0,3
+2024-01-11,Trabzonspor,Samsunspor,Cihan Aydın,249312,4.21,4.0,4
+2024-01-13,Ankaragucu,Kasimpasa,Ömer Faruk Turtay,249348,4.33,2.0,2
+2024-01-13,Hatayspor,Pendikspor,Muhammet Ali Metoğlu,249347,3.73,5.0,5
+2024-01-13,Rizespor,Ad. Demirspor,Volkan Bayarslan,249350,2.86,1.0,1
+2024-01-13,Buyuksehyr,Alanyaspor,Arda Kardeşler,249349,2.67,2.0,2
+2024-01-13,Besiktas,Karagumruk,Mert Güzenge,249351,4.07,3.0,3
+2024-01-14,Istanbulspor,Konyaspor,Halil Umut Meler,249355,4.19,3.0,3
+2024-01-14,Samsunspor,Sivasspor,Burak Şeker,249354,3.88,7.0,6
+2024-01-14,Antalyaspor,Trabzonspor,Bahattin Şimşek,249352,4.23,1.0,1
+2024-01-14,Gaziantep,Fenerbahce,Tugay Kaan Numanoğlu,249353,4.5,5.0,5
+2024-01-15,Galatasaray,Kayserispor,Atilla Karaoğlan,249346,4.19,7.0,7
+2024-01-20,Alanyaspor,Rizespor,Ali Şansalan,249365,3.89,4.0,4
+2024-01-20,Ad. Demirspor,Ankaragucu,Arda Kardeşler,249364,3.0,1.0,2
+2024-01-20,Pendikspor,Besiktas,Tugay Kaan Numanoğlu,249363,4.01,3.0,3
+2024-01-20,Kasimpasa,Hatayspor,Abdullah Buğra Taşkınsoy,249356,4.22,3.0,3
+2024-01-20,Karagumruk,Buyuksehyr,Ümit Öztürk,249361,2.55,6.0,5
+2024-01-21,Fenerbahce,Samsunspor,Bahattin Şimşek,249359,4.21,4.0,4
+2024-01-21,Konyaspor,Antalyaspor,Zorbay Küçük,249362,3.93,5.0,5
+2024-01-21,Trabzonspor,Galatasaray,Abdulkadir Bitigen,249358,4.5,5.0,5
+2024-01-21,Sivasspor,Gaziantep,Kadir Sağlam,249360,4.17,9.0,8
+2024-01-22,Kayserispor,Istanbulspor,Cihan Aydın,249357,4.19,5.0,5
+2024-01-23,Hatayspor,Alanyaspor,Emre Kargın,249369,3.91,6.0,6
+2024-01-23,Besiktas,Ad. Demirspor,Atilla Karaoğlan,249370,3.17,9.0,8
+2024-01-23,Pendikspor,Kasimpasa,Burak Şeker,249368,4.01,4.0,4
+2024-01-24,Gaziantep,Konyaspor,Volkan Bayarslan,249375,4.19,4.0,4
+2024-01-24,Antalyaspor,Sivasspor,Turgut Doman,249374,3.9,3.0,3
+2024-01-24,Ankaragucu,Karagumruk,Muhammet Ali Metoğlu,249371,3.9,4.0,4
+2024-01-24,Buyuksehyr,Fenerbahce,Abdulkadir Bitigen,249373,2.98,15.0,13
+2024-01-25,Samsunspor,Kayserispor,Çağdaş Altay,249366,3.9,0.0,0
+2024-01-25,Galatasaray,Istanbulspor,Bahattin Şimşek,249367,4.5,8.0,8
+2024-01-25,Rizespor,Trabzonspor,Ümit Öztürk,249372,4.2,4.0,4
+2024-01-27,Alanyaspor,Pendikspor,Volkan Bayarslan,249377,3.7,3.0,3
+2024-01-27,Ad. Demirspor,Hatayspor,Mert Güzenge,249376,2.89,10.0,9
+2024-01-28,Konyaspor,Buyuksehyr,Alper Akarsu,249381,2.67,5.0,5
+2024-01-28,Karagumruk,Rizespor,Turgut Doman,249385,3.77,4.0,4
+2024-01-28,Fenerbahce,Ankaragucu,Cihan Aydın,249384,4.33,0.0,0
+2024-01-28,Sivasspor,Besiktas,Ali Şansalan,249383,4.17,10.0,10
+2024-01-29,Trabzonspor,Kasimpasa,Tugay Kaan Numanoğlu,249378,4.5,3.0,3
+2024-01-29,Galatasaray,Gaziantep,Arda Kardeşler,249380,4.5,6.0,6
+2024-01-29,Kayserispor,Antalyaspor,Direnç Tonusluoğlu,249382,3.92,3.0,3
+2024-01-29,Istanbulspor,Samsunspor,Ömer Faruk Turtay,249379,4.21,4.0,4
+2024-02-02,Samsunspor,Galatasaray,Tugay Kaan Numanoğlu,249388,4.21,3.0,3
+2024-02-02,Hatayspor,Karagumruk,Ömer Faruk Turtay,249391,3.79,2.0,2
+2024-02-02,Ankaragucu,Sivasspor,Abdulkadir Bitigen,249394,4.0,4.0,4
+2024-02-03,Rizespor,Konyaspor,Cihan Aydın,249395,3.89,2.0,2
+2024-02-03,Antalyaspor,Fenerbahce,Volkan Bayarslan,249393,4.23,1.0,1
+2024-02-03,Gaziantep,Kayserispor,Murat Erdoğan,249386,4.19,6.0,6
+2024-02-03,Buyuksehyr,Istanbulspor,Emre Kargın,249387,2.98,2.0,2
+2024-02-04,Kasimpasa,Alanyaspor,Oğuzhan Çakır,249389,4.19,4.0,4
+2024-02-04,Pendikspor,Ad. Demirspor,Direnç Tonusluoğlu,249390,2.68,5.0,4
+2024-02-04,Besiktas,Trabzonspor,Arda Kardeşler,249392,4.5,3.0,3
+2024-02-09,Ad. Demirspor,Kasimpasa,Burak Pakkan,249398,3.17,8.0,8
+2024-02-10,Karagumruk,Pendikspor,Zorbay Küçük,249397,3.58,1.0,1
+2024-02-10,Galatasaray,Buyuksehyr,Cihan Aydın,249401,2.98,4.0,4
+2024-02-11,Istanbulspor,Gaziantep,Abdulkadir Bitigen,249400,4.5,7.0,6
+2024-02-11,Konyaspor,Ankaragucu,Direnç Tonusluoğlu,249404,4.03,4.0,4
+2024-02-11,Sivasspor,Rizespor,Emre Kargın,249405,3.86,2.0,2
+2024-02-11,Fenerbahce,Alanyaspor,Çağdaş Altay,249399,4.19,8.0,8
+2024-02-12,Samsunspor,Antalyaspor,Atilla Karaoğlan,249402,3.95,4.0,4
+2024-02-12,Kayserispor,Besiktas,Kadir Sağlam,249403,4.19,3.0,3
+2024-02-12,Trabzonspor,Hatayspor,Ali Şansalan,249396,4.22,3.0,3
+2024-02-16,Kasimpasa,Karagumruk,Kadir Sağlam,249411,4.07,3.0,4
+2024-02-17,Antalyaspor,Istanbulspor,Mehmet Türkmen,249407,4.23,4.0,4
+2024-02-17,Rizespor,Fenerbahce,Arda Kardeşler,249413,4.2,6.0,6
+2024-02-17,Hatayspor,Sivasspor,Ümit Öztürk,249414,3.89,2.0,2
+2024-02-18,Alanyaspor,Ad. Demirspor,Bahattin Şimşek,249410,2.86,5.0,5
+2024-02-18,Ankaragucu,Galatasaray,Ali Şansalan,249408,4.33,2.0,2
+2024-02-18,Pendikspor,Trabzonspor,Halil Umut Meler,249412,4.01,1.0,1
+2024-02-18,Gaziantep,Samsunspor,Zorbay Küçük,249409,4.21,6.0,7
+2024-02-19,Buyuksehyr,Kayserispor,Oğuzhan Çakır,249406,2.67,6.0,6
+2024-02-19,Besiktas,Konyaspor,Tugay Kaan Numanoğlu,249415,4.19,2.0,2
+2024-02-23,Samsunspor,Rizespor,Murat Erdoğan,249425,3.91,3.0,3
+2024-02-24,Kayserispor,Ankaragucu,Turgut Doman,249424,4.02,7.0,7
+2024-02-24,Gaziantep,Buyuksehyr,Ali Şansalan,249421,2.98,4.0,4
+2024-02-24,Konyaspor,Hatayspor,Zorbay Küçük,249416,3.91,9.0,9
+2024-02-24,Fenerbahce,Kasimpasa,Cihan Aydın,249418,4.5,5.0,5
+2024-02-25,Karagumruk,Alanyaspor,Tugay Kaan Numanoğlu,249419,3.76,6.0,6
+2024-02-25,Istanbulspor,Besiktas,Atilla Karaoğlan,249423,4.5,4.0,4
+2024-02-25,Trabzonspor,Ad. Demirspor,Burak Şeker,249420,3.17,6.0,6
+2024-02-25,Sivasspor,Pendikspor,Burak Pakkan,249417,3.68,6.0,6
+2024-02-26,Galatasaray,Antalyaspor,Abdulkadir Bitigen,249422,4.23,6.0,6
+2024-03-01,Kasimpasa,Sivasspor,Burak Şeker,249434,4.17,3.0,3
+2024-03-02,Rizespor,Kayserispor,Burak Pakkan,249426,3.88,4.0,5
+2024-03-02,Ankaragucu,Istanbulspor,Muhammet Ali Metoğlu,249427,4.33,9.0,7
+2024-03-02,Hatayspor,Fenerbahce,Atilla Karaoğlan,249433,4.22,6.0,6
+2024-03-03,Buyuksehyr,Samsunspor,Abdullah Buğra Taşkınsoy,249429,2.69,4.0,4
+2024-03-03,Besiktas,Galatasaray,Halil Umut Meler,249428,4.5,3.0,3
+2024-03-03,Pendikspor,Konyaspor,Ümit Öztürk,249435,3.71,10.0,10
+2024-03-04,Ad. Demirspor,Karagumruk,Murat Erdoğan,249431,2.74,9.0,9
+2024-03-04,Antalyaspor,Gaziantep,Direnç Tonusluoğlu,249430,4.23,3.0,3
+2024-03-04,Alanyaspor,Trabzonspor,Volkan Bayarslan,249432,4.19,3.0,3
+2024-03-08,Galatasaray,Rizespor,Bahattin Şimşek,249445,4.2,2.0,2
+2024-03-09,Sivasspor,Alanyaspor,Ali Şansalan,249439,3.86,5.0,5
+2024-03-09,Konyaspor,Ad. Demirspor,Volkan Bayarslan,249440,2.86,3.0,3
+2024-03-09,Trabzonspor,Karagumruk,Zorbay Küçük,249441,4.07,3.0,3
+2024-03-09,Buyuksehyr,Antalyaspor,Mert Güzenge,249442,2.71,2.0,2
+2024-03-10,Samsunspor,Ankaragucu,Ümit Öztürk,249444,4.05,4.0,4
+2024-03-10,Istanbulspor,Kasimpasa,Çağdaş Altay,249438,4.5,2.0,3
+2024-03-10,Fenerbahce,Pendikspor,Kadir Sağlam,249437,4.01,17.0,14
+2024-03-10,Kayserispor,Hatayspor,Halil Umut Meler,249436,3.91,7.0,7
+2024-03-11,Gaziantep,Besiktas,Arda Kardeşler,249443,4.5,6.0,6
+2024-03-15,Karagumruk,Konyaspor,Bahattin Şimşek,249455,3.76,2.0,2
+2024-03-15,Pendikspor,Istanbulspor,Oğuzhan Çakır,249447,4.01,8.0,7
+2024-03-16,Besiktas,Antalyaspor,Burak Pakkan,249452,4.23,5.0,5
+2024-03-16,Alanyaspor,Kayserispor,Emre Kargın,249446,3.88,4.0,4
+2024-03-16,Ad. Demirspor,Sivasspor,Tugay Kaan Numanoğlu,249454,2.83,6.0,5
+2024-03-16,Ankaragucu,Buyuksehyr,Cihan Aydın,249451,2.81,2.0,2
+2024-03-17,Hatayspor,Samsunspor,Burak Şeker,249449,3.93,5.0,5
+2024-03-17,Rizespor,Gaziantep,Abdulkadir Bitigen,249450,4.2,3.0,3
+2024-03-17,Kasimpasa,Galatasaray,Atilla Karaoğlan,249448,4.5,6.0,6
+2024-03-17,Trabzonspor,Fenerbahce,Halil Umut Meler,249453,4.5,8.0,9
+2024-04-02,Antalyaspor,Ankaragucu,Çağdaş Altay,249464,4.07,2.0,2
+2024-04-02,Galatasaray,Hatayspor,Ali Şansalan,249456,4.22,4.0,4
+2024-04-02,Istanbulspor,Rizespor,Alper Akarsu,249465,4.2,6.0,6
+2024-04-02,Gaziantep,Alanyaspor,Ümit Öztürk,249459,4.19,2.0,2
+2024-04-03,Kayserispor,Kasimpasa,Ömer Faruk Turtay,249458,4.19,6.0,5
+2024-04-03,Konyaspor,Trabzonspor,Atilla Karaoğlan,249462,4.19,6.0,6
+2024-04-03,Sivasspor,Karagumruk,Turgut Doman,249461,3.74,5.0,5
+2024-04-03,Fenerbahce,Ad. Demirspor,Arda Kardeşler,249460,3.17,3.0,3
+2024-04-04,Buyuksehyr,Besiktas,Zorbay Küçük,249463,2.98,6.0,6
+2024-04-04,Samsunspor,Pendikspor,Bahattin Şimşek,249457,3.73,3.0,3
+2024-04-12,Trabzonspor,Sivasspor,Ümit Öztürk,249474,4.17,6.0,6
+2024-04-13,Ad. Demirspor,Kayserispor,Mehmet Türkmen,249466,2.85,1.0,1
+2024-04-13,Ankaragucu,Gaziantep,Ali Şansalan,249470,4.33,2.0,2
+2024-04-13,Kasimpasa,Konyaspor,Zorbay Küçük,249475,4.19,7.0,7
+2024-04-13,Besiktas,Samsunspor,Direnç Tonusluoğlu,249469,4.21,3.0,3
+2024-04-14,Rizespor,Antalyaspor,Emre Kargın,249472,3.93,6.0,6
+2024-04-14,Hatayspor,Istanbulspor,Mert Güzenge,249467,4.22,2.0,2
+2024-04-14,Karagumruk,Fenerbahce,Tugay Kaan Numanoğlu,249473,4.07,10.0,9
+2024-04-14,Pendikspor,Buyuksehyr,Halil Umut Meler,249471,2.49,6.0,5
+2024-04-15,Alanyaspor,Galatasaray,Cihan Aydın,249468,4.19,3.0,2
+2024-04-19,Besiktas,Ankaragucu,Bahattin Şimşek,249484,4.33,4.0,4
+2024-04-20,Konyaspor,Alanyaspor,Oğuzhan Çakır,249479,3.88,5.0,5
+2024-04-20,Kayserispor,Trabzonspor,Çağdaş Altay,249482,4.19,3.0,3
+2024-04-20,Istanbulspor,Karagumruk,Burak Şeker,249481,4.07,6.0,6
+2024-04-20,Samsunspor,Ad. Demirspor,Murat Erdoğan,249480,2.88,5.0,5
+2024-04-21,Buyuksehyr,Rizespor,Arda Kardeşler,249485,2.68,3.0,3
+2024-04-21,Galatasaray,Pendikspor,Direnç Tonusluoğlu,249477,4.01,3.0,3
+2024-04-21,Gaziantep,Kasimpasa,Kadir Sağlam,249478,4.5,1.0,1
+2024-04-21,Antalyaspor,Hatayspor,Abdulkadir Bitigen,249476,3.95,7.0,7
+2024-04-22,Sivasspor,Fenerbahce,Cihan Aydın,249483,4.17,5.0,5
+2024-04-26,Ad. Demirspor,Galatasaray,Bahattin Şimşek,249488,3.17,2.0,2
+2024-04-27,Kasimpasa,Samsunspor,Halil Umut Meler,249489,4.21,5.0,5
+2024-04-27,Fenerbahce,Besiktas,Volkan Bayarslan,249493,4.5,5.0,5
+2024-04-27,Hatayspor,Buyuksehyr,Atilla Karaoğlan,249491,2.7,4.0,4
+2024-04-27,Sivasspor,Konyaspor,Murat Erdoğan,249495,3.86,4.0,4
+2024-04-28,Trabzonspor,Gaziantep,Direnç Tonusluoğlu,249490,4.5,4.0,4
+2024-04-28,Rizespor,Ankaragucu,Turgut Doman,249494,4.03,8.0,8
+2024-04-28,Alanyaspor,Istanbulspor,Muhammet Ali Metoğlu,249487,4.19,5.0,5
+2024-04-28,Pendikspor,Kayserispor,Zorbay Küçük,249486,3.7,7.0,7
+2024-04-29,Karagumruk,Antalyaspor,Kadir Sağlam,249492,3.8,4.0,3
+2024-05-03,Besiktas,Rizespor,Ali Şansalan,249505,4.2,5.0,5
+2024-05-03,Ankaragucu,Alanyaspor,Emre Kargın,249499,4.02,7.0,6
+2024-05-04,Kayserispor,Karagumruk,Atilla Karaoğlan,249501,3.76,5.0,5
+2024-05-04,Istanbulspor,Ad. Demirspor,Abdullah Buğra Taşkınsoy,249500,3.17,5.0,5
+2024-05-04,Samsunspor,Trabzonspor,Abdulkadir Bitigen,249502,4.21,7.0,7
+2024-05-05,Gaziantep,Hatayspor,Halil Umut Meler,249496,4.22,7.0,7
+2024-05-05,Buyuksehyr,Kasimpasa,Mert Güzenge,249498,2.98,2.0,2
+2024-05-05,Galatasaray,Sivasspor,Arda Kardeşler,249504,4.17,3.0,3
+2024-05-06,Antalyaspor,Pendikspor,Tugay Kaan Numanoğlu,249497,3.75,7.0,7
+2024-05-06,Konyaspor,Fenerbahce,Bahattin Şimşek,249503,4.19,5.0,5
+2024-05-12,Hatayspor,Ankaragucu,Ali Şansalan,249514,4.05,8.0,8
+2024-05-12,Karagumruk,Galatasaray,Volkan Bayarslan,249508,4.07,0.0,0
+2024-05-12,Trabzonspor,Istanbulspor,Emre Kargın,249507,4.5,0.0,0
+2024-05-12,Ad. Demirspor,Gaziantep,Abdulkadir Bitigen,249510,3.17,8.0,7
+2024-05-12,Kasimpasa,Antalyaspor,Oğuzhan Çakır,249512,4.23,3.0,3
+2024-05-12,Fenerbahce,Kayserispor,Direnç Tonusluoğlu,249506,4.19,5.0,5
+2024-05-12,Sivasspor,Buyuksehyr,Bahattin Şimşek,249511,2.65,5.0,5
+2024-05-12,Alanyaspor,Besiktas,Tugay Kaan Numanoğlu,249513,4.19,4.0,4
+2024-05-12,Pendikspor,Rizespor,Atilla Karaoğlan,249515,3.71,8.0,8
+2024-05-12,Konyaspor,Samsunspor,Kadir Sağlam,249509,3.91,5.0,5
+2024-05-17,Istanbulspor,Sivasspor,Ömer Faruk Turtay,249524,4.17,5.0,4
+2024-05-17,Antalyaspor,Ad. Demirspor,Turgut Doman,249520,2.9,2.0,2
+2024-05-18,Gaziantep,Karagumruk,Zorbay Küçük,249521,4.07,5.0,6
+2024-05-18,Samsunspor,Alanyaspor,Mert Güzenge,249519,3.9,1.0,1
+2024-05-18,Buyuksehyr,Trabzonspor,Tugay Kaan Numanoğlu,249522,2.98,5.0,5
+2024-05-18,Ankaragucu,Pendikspor,Volkan Bayarslan,249517,3.85,5.0,5
+2024-05-18,Kayserispor,Konyaspor,Halil Umut Meler,249525,3.88,7.0,6
+2024-05-18,Besiktas,Hatayspor,Cihan Aydın,249516,4.22,9.0,9
+2024-05-18,Rizespor,Kasimpasa,Burak Pakkan,249518,4.2,7.0,7
+2024-05-19,Galatasaray,Fenerbahce,Arda Kardeşler,249523,4.5,12.0,11
+2024-05-24,Alanyaspor,Antalyaspor,Halil Umut Meler,249532,3.92,1.0,1
+2024-05-25,Karagumruk,Samsunspor,Mehmet Türkmen,249529,3.79,4.0,4
+2024-05-25,Sivasspor,Kayserispor,Murat Erdoğan,249526,3.85,4.0,4
+2024-05-26,Trabzonspor,Ankaragucu,Atilla Karaoğlan,249534,4.33,5.0,5
+2024-05-26,Pendikspor,Gaziantep,Direnç Tonusluoğlu,249530,4.01,9.0,9
+2024-05-26,Konyaspor,Galatasaray,Tugay Kaan Numanoğlu,249528,4.19,4.0,4
+2024-05-26,Kasimpasa,Besiktas,Bahattin Şimşek,249533,4.5,3.0,3
+2024-05-26,Hatayspor,Rizespor,Abdulkadir Bitigen,249535,3.92,0.0,0
+2024-05-26,Fenerbahce,Istanbulspor,Volkan Bayarslan,249527,4.5,3.0,3
+2024-08-09,Galatasaray,Hatayspor,Turgut Doman,263999,4.22,3.0,3
+2024-08-10,Antalyaspor,Goztep,Zorbay Küçük,264001,4.42,3.0,3
+2024-08-10,Fenerbahce,Ad. Demirspor,Atilla Karaoğlan,263996,3.36,5.0,4
+2024-08-10,Kasimpasa,Konyaspor,Muhammet Ali Metoğlu,263998,4.19,8.0,8
+2024-08-11,Samsunspor,Besiktas,Ali Şansalan,264002,4.5,3.0,3
+2024-08-11,Sivasspor,Trabzonspor,Cihan Aydın,263995,4.12,1.0,1
+2024-08-11,Alanyaspor,Eyupspor,Oğuzhan Çakır,264000,3.95,2.0,2
+2024-08-12,Bodrumspor,Gaziantep,Mehmet Türkmen,264003,3.05,5.0,4
+2024-08-12,Rizespor,Buyuksehyr,Direnç Tonusluoğlu,263997,2.68,2.0,2
+2024-08-16,Konyaspor,Galatasaray,Direnç Tonusluoğlu,264009,4.19,2.0,2
+2024-08-17,Kayserispor,Sivasspor,Turgut Doman,264006,3.85,5.0,4
+2024-08-17,Goztep,Fenerbahce,Kadir Sağlam,264011,4.42,6.0,6
+2024-08-17,Ad. Demirspor,Rizespor,Cihan Aydın,264004,3.05,2.0,2
+2024-08-18,Gaziantep,Samsunspor,Emre Kargın,264010,4.5,6.0,6
+2024-08-18,Besiktas,Antalyaspor,Mehmet Türkmen,264008,4.5,6.0,6
+2024-08-18,Buyuksehyr,Alanyaspor,Arda Kardeşler,264012,2.67,7.0,7
+2024-08-19,Hatayspor,Kasimpasa,Oğuzhan Çakır,264005,4.22,3.0,3
+2024-08-19,Eyupspor,Bodrumspor,Halil Umut Meler,264007,2.81,2.0,2
+2024-08-23,Alanyaspor,Goztep,Muhammet Ali Metoğlu,264018,4.11,5.0,5
+2024-08-24,Sivasspor,Eyupspor,Zorbay Küçük,264013,3.88,5.0,5
+2024-08-24,Bodrumspor,Konyaspor,Çağdaş Altay,264021,2.74,4.0,4
+2024-08-25,Rizespor,Fenerbahce,Turgut Doman,264015,4.2,5.0,5
+2024-08-25,Antalyaspor,Hatayspor,Atilla Karaoğlan,264019,4.22,11.0,11
+2024-08-25,Kasimpasa,Ad. Demirspor,Abdullah Buğra Taşkınsoy,264016,3.36,1.0,1
+2024-08-30,Fenerbahce,Alanyaspor,Mehmet Türkmen,264023,4.19,5.0,5
+2024-08-31,Ad. Demirspor,Galatasaray,Kadir Sağlam,264022,3.36,4.0,4
+2024-08-31,Konyaspor,Kayserispor,Emre Kargın,264027,3.93,2.0,2
+2024-08-31,Goztep,Bodrumspor,Abdullah Buğra Taşkınsoy,264029,2.97,5.0,5
+2024-08-31,Rizespor,Kasimpasa,Ali Şansalan,264024,4.2,0.0,4
+2024-09-01,Hatayspor,Samsunspor,Cihan Aydın,264028,4.22,2.0,2
+2024-09-01,Besiktas,Sivasspor,Direnç Tonusluoğlu,264026,4.12,9.0,9
+2024-09-01,Buyuksehyr,Antalyaspor,Oğuzhan Çakır,264030,2.98,3.0,3
+2024-09-01,Eyupspor,Trabzonspor,Atilla Karaoğlan,264025,4.26,3.0,3
+2024-09-14,Sivasspor,Gaziantep,Muhammet Ali Metoğlu,264031,4.12,12.0,11
+2024-09-14,Samsunspor,Konyaspor,Oğuzhan Çakır,264038,4.19,2.0,2
+2024-09-14,Galatasaray,Rizespor,Arda Kardeşler,264035,4.2,0.0,0
+2024-09-15,Trabzonspor,Besiktas,Ali Şansalan,264032,4.5,6.0,6
+2024-09-15,Kasimpasa,Fenerbahce,Halil Umut Meler,264034,4.5,4.0,4
+2024-09-15,Alanyaspor,Hatayspor,Ozan Ergün,264036,3.91,4.0,4
+2024-09-15,Kayserispor,Eyupspor,Ömer Tolga Güldibi,264033,4.0,6.0,6
+2024-09-16,Antalyaspor,Ad. Demirspor,Yasin Kol,264037,3.36,3.0,3
+2024-09-17,Galatasaray,Gaziantep,Cihan Aydın,264017,4.5,2.0,2
+2024-09-18,Samsunspor,Buyuksehyr,Direnç Tonusluoğlu,264020,2.98,7.0,7
+2024-09-19,Trabzonspor,Kayserispor,Mehmet Türkmen,264014,4.23,7.0,6
+2024-09-20,Hatayspor,Bodrumspor,Ümit Öztürk,264048,2.77,8.0,8
+2024-09-21,Fenerbahce,Galatasaray,Atilla Karaoğlan,264041,4.5,9.0,9
+2024-09-21,Konyaspor,Sivasspor,Yasin Kol,264045,3.81,9.0,9
+2024-09-22,Rizespor,Samsunspor,Kadir Sağlam,264042,4.2,4.0,4
+2024-09-22,Ad. Demirspor,Alanyaspor,Emre Kargın,264040,3.05,4.0,4
+2024-09-22,Kasimpasa,Antalyaspor,Burak Pakkan,264043,4.5,8.0,8
+2024-09-22,Besiktas,Eyupspor,Zorbay Küçük,264044,4.26,5.0,5
+2024-09-23,Gaziantep,Trabzonspor,Volkan Bayarslan,264046,4.5,9.0,9
+2024-09-23,Goztep,Kayserispor,Ozan Ergün,264047,4.16,4.0,4
+2024-09-27,Sivasspor,Buyuksehyr,Çağdaş Altay,264049,2.6,5.0,5
+2024-09-28,Alanyaspor,Rizespor,Abdullah Buğra Taşkınsoy,264054,3.89,6.0,6
+2024-09-28,Galatasaray,Kasimpasa,Oğuzhan Çakır,264053,4.5,5.0,5
+2024-09-28,Samsunspor,Goztep,Mehmet Türkmen,264056,4.42,2.0,2
+2024-09-29,Trabzonspor,Konyaspor,Halil Umut Meler,264050,4.19,5.0,5
+2024-09-29,Eyupspor,Gaziantep,Arda Kardeşler,264052,4.26,5.0,5
+2024-09-29,Antalyaspor,Fenerbahce,Cihan Aydın,264055,4.5,2.0,2
+2024-09-30,Kayserispor,Besiktas,Atilla Karaoğlan,264051,4.23,7.0,7
+2024-10-04,Rizespor,Antalyaspor,Burak Pakkan,264060,4.2,8.0,8
+2024-10-05,Kasimpasa,Bodrumspor,Direnç Tonusluoğlu,264061,3.05,5.0,4
+2024-10-05,Hatayspor,Trabzonspor,Kadir Sağlam,264059,4.22,10.0,10
+2024-10-05,Goztep,Sivasspor,Ali Şansalan,264065,4.04,5.0,5
+2024-10-05,Buyuksehyr,Kayserispor,Yasin Kol,264066,2.71,2.0,2
+2024-10-06,Gaziantep,Besiktas,Muhammet Ali Metoğlu,264064,4.5,6.0,6
+2024-10-06,Ad. Demirspor,Samsunspor,Alper Akarsu,264058,3.36,6.0,6
+2024-10-06,Galatasaray,Alanyaspor,Mehmet Türkmen,264062,4.19,5.0,5
+2024-10-06,Konyaspor,Eyupspor,Erkan Özdamar,264063,3.95,7.0,7
+2024-10-19,Antalyaspor,Galatasaray,Ali Şansalan,264073,4.31,6.0,6
+2024-10-19,Trabzonspor,Buyuksehyr,Zorbay Küçük,264068,2.98,4.0,4
+2024-10-19,Eyupspor,Goztep,Turgut Doman,264070,4.18,2.0,2
+2024-10-19,Kayserispor,Gaziantep,Halil Umut Meler,264069,4.23,4.0,4
+2024-10-20,Alanyaspor,Kasimpasa,Cihan Aydın,264072,4.19,5.0,5
+2024-10-20,Sivasspor,Hatayspor,Mehmet Türkmen,264067,3.84,2.0,2
+2024-10-20,Besiktas,Konyaspor,Kadir Sağlam,264071,4.19,6.0,6
+2024-10-20,Samsunspor,Fenerbahce,Muhammet Ali Metoğlu,264074,4.5,10.0,10
+2024-10-21,Bodrumspor,Rizespor,Oğuzhan Çakır,264075,2.74,4.0,4
+2024-10-25,Ad. Demirspor,Sivasspor,Atilla Karaoğlan,264076,2.98,4.0,4
+2024-10-26,Goztep,Trabzonspor,Cihan Aydın,264083,4.42,5.0,5
+2024-10-26,Kasimpasa,Samsunspor,Çağdaş Altay,264079,4.5,0.0,6
+2024-10-26,Hatayspor,Kayserispor,Zorbay Küçük,264078,3.95,1.0,1
+2024-10-27,Alanyaspor,Antalyaspor,Yasin Kol,264081,4.0,3.0,3
+2024-10-27,Gaziantep,Konyaspor,Burak Pakkan,264082,4.19,4.0,5
+2024-10-27,Fenerbahce,Bodrumspor,Mehmet Türkmen,264077,3.05,3.0,3
+2024-10-28,Buyuksehyr,Eyupspor,Abdullah Buğra Taşkınsoy,264084,2.74,3.0,3
+2024-10-28,Galatasaray,Besiktas,Arda Kardeşler,264080,4.5,7.0,7
+2024-11-01,Gaziantep,Goztep,Kadir Sağlam,264091,4.42,4.0,4
+2024-11-02,Sivasspor,Rizespor,Cihan Aydın,264085,3.82,8.0,7
+2024-11-02,Kayserispor,Ad. Demirspor,Muhammet Ali Metoğlu,264087,3.09,7.0,7
+2024-11-02,Besiktas,Kasimpasa,Zorbay Küçük,264089,4.5,8.0,7
+2024-11-03,Trabzonspor,Fenerbahce,Oğuzhan Çakır,264086,4.5,9.0,9
+2024-11-03,Eyupspor,Hatayspor,Yasin Kol,264088,3.98,7.0,7
+2024-11-03,Bodrumspor,Alanyaspor,Ali Şansalan,264093,2.74,5.0,5
+2024-11-03,Konyaspor,Buyuksehyr,Emre Kargın,264090,2.67,5.0,5
+2024-11-04,Samsunspor,Antalyaspor,Direnç Tonusluoğlu,264092,4.31,4.0,4
+2024-11-08,Kasimpasa,Kayserispor,Mehmet Türkmen,264097,4.23,8.0,7
+2024-11-09,Antalyaspor,Bodrumspor,Alper Akarsu,264100,2.86,4.0,4
+2024-11-09,Hatayspor,Gaziantep,Cihan Aydın,264099,4.22,5.0,5
+2024-11-09,Rizespor,Trabzonspor,Zorbay Küçük,264096,4.2,5.0,5
+2024-11-09,Ad. Demirspor,Eyupspor,Direnç Tonusluoğlu,264094,3.12,5.0,5
+2024-11-10,Goztep,Konyaspor,Muhammet Ali Metoğlu,264101,4.12,6.0,6
+2024-11-10,Fenerbahce,Sivasspor,Kadir Sağlam,264095,4.12,7.0,7
+2024-11-10,Buyuksehyr,Besiktas,Turgut Doman,264102,2.98,6.0,6
+2024-11-10,Galatasaray,Samsunspor,Halil Umut Meler,264098,4.5,7.0,7
+2024-11-23,Eyupspor,Rizespor,Ali Şansalan,264106,3.96,11.0,11
+2024-11-23,Gaziantep,Buyuksehyr,Ozan Ergün,264109,2.98,3.0,3
+2024-11-23,Kayserispor,Fenerbahce,Direnç Tonusluoğlu,264105,4.23,7.0,7
+2024-11-23,Bodrumspor,Galatasaray,Muhammet Ali Metoğlu,264111,3.05,6.0,5
+2024-11-24,Sivasspor,Kasimpasa,Burak Pakkan,264103,4.12,4.0,4
+2024-11-24,Besiktas,Goztep,Alper Akarsu,264107,4.42,2.0,1
+2024-11-24,Samsunspor,Alanyaspor,Zorbay Küçük,264110,3.93,5.0,5
+2024-11-24,Konyaspor,Hatayspor,Oğuzhan Çakır,264108,3.91,7.0,7
+2024-11-25,Trabzonspor,Ad. Demirspor,Mehmet Türkmen,264104,3.36,3.0,3
+2024-11-29,Antalyaspor,Sivasspor,Yasin Kol,264118,3.94,0.0,4
+2024-11-30,Ad. Demirspor,Konyaspor,Atilla Karaoğlan,264112,3.05,5.0,6
+2024-11-30,Samsunspor,Bodrumspor,Ozan Ergün,264119,2.79,0.0,0
+2024-11-30,Buyuksehyr,Goztep,Çağdaş Altay,264120,2.9,5.0,5
+2024-11-30,Alanyaspor,Trabzonspor,Burak Pakkan,264117,4.19,9.0,8
+2024-12-01,Galatasaray,Eyupspor,Oğuzhan Çakır,264116,4.26,7.0,7
+2024-12-01,Rizespor,Kayserispor,Emre Kargın,264114,3.93,9.0,8
+2024-12-02,Fenerbahce,Gaziantep,Alper Akarsu,264113,4.5,7.0,7
+2024-12-02,Hatayspor,Besiktas,Kadir Sağlam,264115,4.22,12.0,12
+2024-12-06,Trabzonspor,Kasimpasa,Zorbay Küçük,264122,4.5,6.0,6
+2024-12-07,Goztep,Ad. Demirspor,Ali Şansalan,264128,3.28,4.0,3
+2024-12-07,Besiktas,Fenerbahce,Mehmet Türkmen,264125,4.5,4.0,3
+2024-12-07,Konyaspor,Antalyaspor,Halil Umut Meler,264126,4.01,4.0,4
+2024-12-08,Eyupspor,Samsunspor,Atilla Karaoğlan,264124,4.0,4.0,4
+2024-12-08,Kayserispor,Alanyaspor,Ozan Ergün,264123,3.92,8.0,8
+2024-12-08,Buyuksehyr,Hatayspor,Emre Kargın,264129,2.7,4.0,4
+2024-12-08,Sivasspor,Galatasaray,Turgut Doman,264121,4.12,11.0,11
+2024-12-09,Gaziantep,Rizespor,Direnç Tonusluoğlu,264127,4.2,4.0,4
+2024-12-13,Bodrumspor,Sivasspor,Cihan Aydın,264138,2.67,5.0,5
+2024-12-13,Kasimpasa,Eyupspor,Halil Umut Meler,264133,4.26,5.0,5
+2024-12-14,Rizespor,Konyaspor,Alper Akarsu,264132,3.89,4.0,4
+2024-12-14,Alanyaspor,Gaziantep,Emre Kargın,264135,4.19,5.0,5
+2024-12-15,Antalyaspor,Kayserispor,Ali Şansalan,264136,4.05,4.0,4
+2024-12-15,Hatayspor,Goztep,Atilla Karaoğlan,264137,4.14,4.0,4
+2024-12-15,Fenerbahce,Buyuksehyr,Ozan Ergün,264131,2.98,7.0,7
+2024-12-16,Galatasaray,Trabzonspor,Kadir Sağlam,264134,4.5,6.0,7
+2024-12-16,Ad. Demirspor,Besiktas,Oğuzhan Çakır,264130,3.36,5.0,5
+2024-12-20,Eyupspor,Fenerbahce,Emre Kargın,264142,4.26,10.0,10
+2024-12-21,Sivasspor,Samsunspor,Ali Şansalan,264139,3.86,8.0,7
+2024-12-21,Besiktas,Alanyaspor,Cihan Aydın,264143,4.19,3.0,3
+2024-12-22,Trabzonspor,Bodrumspor,Ozan Ergün,264140,3.05,6.0,6
+2024-12-22,Gaziantep,Antalyaspor,Oğuzhan Çakır,264145,4.31,6.0,5
+2024-12-22,Goztep,Rizespor,Zorbay Küçük,264146,4.12,0.0,0
+2024-12-22,Kayserispor,Galatasaray,Mehmet Türkmen,264141,4.23,1.0,1
+2024-12-23,Buyuksehyr,Kasimpasa,Alper Akarsu,264147,2.98,6.0,6
+2024-12-23,Hatayspor,Ad. Demirspor,Direnç Tonusluoğlu,264144,3.08,9.0,9
+2025-01-03,Rizespor,Besiktas,Ozan Ergün,264150,4.2,6.0,6
+2025-01-03,Alanyaspor,Konyaspor,Zorbay Küçük,264153,3.88,7.0,7
+2025-01-04,Samsunspor,Trabzonspor,Mehmet Türkmen,264155,4.24,2.0,2
+2025-01-04,Galatasaray,Goztep,Alper Akarsu,264152,4.42,3.0,3
+2025-01-04,Antalyaspor,Eyupspor,Muhammet Ali Metoğlu,264154,4.08,5.0,5
+2025-01-05,Kasimpasa,Gaziantep,Cihan Aydın,264151,4.5,7.0,7
+2025-01-05,Fenerbahce,Hatayspor,Oğuzhan Çakır,264149,4.22,7.0,7
+2025-01-05,Bodrumspor,Kayserispor,Yasin Kol,264156,2.78,6.0,6
+2025-01-11,Hatayspor,Rizespor,Erkan Özdamar,264160,3.92,6.0,6
+2025-01-11,Besiktas,Bodrumspor,Mehmet Türkmen,264161,3.05,2.0,2
+2025-01-11,Kayserispor,Samsunspor,Zorbay Küçük,264159,3.97,3.0,3
+2025-01-12,Buyuksehyr,Galatasaray,Atilla Karaoğlan,264165,2.98,8.0,8
+2025-01-12,Sivasspor,Alanyaspor,Muhammet Ali Metoğlu,264157,3.81,3.0,3
+2025-01-12,Trabzonspor,Antalyaspor,Cihan Aydın,264158,4.31,1.0,1
+2025-01-12,Gaziantep,Ad. Demirspor,Ozan Ergün,264163,3.36,5.0,5
+2025-01-13,Goztep,Kasimpasa,Ümit Öztürk,264164,4.42,6.0,5
+2025-01-13,Konyaspor,Fenerbahce,Direnç Tonusluoğlu,264162,4.19,4.0,4
+2025-01-17,Hatayspor,Galatasaray,Cihan Aydın,264170,4.22,5.0,5
+2025-01-18,Besiktas,Samsunspor,Kadir Sağlam,264173,4.24,5.0,4
+2025-01-18,Gaziantep,Bodrumspor,Muhammet Ali Metoğlu,264174,3.05,5.0,5
+2025-01-18,Buyuksehyr,Rizespor,Oğuzhan Çakır,264168,2.68,6.0,6
+2025-01-19,Konyaspor,Kasimpasa,Burak Pakkan,264169,4.19,0.0,5
+2025-01-19,Ad. Demirspor,Fenerbahce,Halil Umut Meler,264167,3.36,3.0,3
+2025-01-19,Eyupspor,Alanyaspor,Yasin Kol,264171,3.95,3.0,3
+2025-01-19,Goztep,Antalyaspor,Çağdaş Altay,264172,4.24,3.0,3
+2025-01-20,Trabzonspor,Sivasspor,Zorbay Küçük,264166,4.12,2.0,2
+2025-01-24,Samsunspor,Gaziantep,Ümit Öztürk,264181,4.24,0.0,6
+2025-01-25,Alanyaspor,Buyuksehyr,Emre Kargın,264183,2.67,13.0,13
+2025-01-25,Galatasaray,Konyaspor,Halil Umut Meler,264180,4.19,3.0,3
+2025-01-25,Sivasspor,Kayserispor,Burak Pakkan,264177,3.85,7.0,6
+2025-01-26,Fenerbahce,Goztep,Atilla Karaoğlan,264182,4.42,5.0,5
+2025-01-26,Bodrumspor,Eyupspor,Ozan Ergün,264178,2.81,8.0,8
+2025-01-26,Rizespor,Ad. Demirspor,Çağdaş Altay,264175,3.05,7.0,7
+2025-01-26,Antalyaspor,Besiktas,Oğuzhan Çakır,264179,4.31,3.0,3
+2025-01-27,Kasimpasa,Hatayspor,Muhammet Ali Metoğlu,264176,4.22,7.0,7
+2025-01-31,Eyupspor,Sivasspor,Atilla Karaoğlan,264184,3.88,5.0,5
+2025-01-31,Konyaspor,Bodrumspor,Ümit Öztürk,264192,2.74,3.0,3
+2025-02-01,Buyuksehyr,Samsunspor,Çağdaş Altay,264191,2.72,4.0,4
+2025-02-01,Hatayspor,Antalyaspor,Direnç Tonusluoğlu,264190,4.03,2.0,2
+2025-02-01,Kayserispor,Trabzonspor,Ali Şansalan,264185,4.23,8.0,7
+2025-02-02,Ad. Demirspor,Kasimpasa,Yasin Kol,264187,3.36,4.0,4
+2025-02-02,Goztep,Alanyaspor,Arda Kardeşler,264189,4.11,5.0,5
+2025-02-02,Fenerbahce,Rizespor,Burak Pakkan,264186,4.2,12.0,10
+2025-02-03,Gaziantep,Galatasaray,Kadir Sağlam,264188,4.5,9.0,9
+2025-02-07,Samsunspor,Hatayspor,Alper Akarsu,264199,3.96,3.0,3
+2025-02-08,Sivasspor,Besiktas,Ali Şansalan,264197,4.12,0.0,2
+2025-02-08,Kayserispor,Konyaspor,Çağdaş Altay,264198,3.93,7.0,7
+2025-02-09,Antalyaspor,Buyuksehyr,Zorbay Küçük,264201,2.79,7.0,7
+2025-02-09,Kasimpasa,Rizespor,Ozan Ergün,264195,4.2,7.0,7
+2025-02-09,Galatasaray,Ad. Demirspor,Oğuzhan Çakır,264193,3.36,,1
+2025-02-09,Alanyaspor,Fenerbahce,Cihan Aydın,264194,4.19,8.0,8
+2025-02-10,Trabzonspor,Eyupspor,Mehmet Türkmen,264196,4.26,1.0,1
+2025-02-10,Bodrumspor,Goztep,Yasin Kol,264200,2.97,1.0,1
+2025-02-14,Ad. Demirspor,Antalyaspor,Kadir Sağlam,264208,3.17,9.0,10
+2025-02-15,Gaziantep,Sivasspor,Ozan Ergün,264202,4.12,9.0,10
+2025-02-15,Besiktas,Trabzonspor,Cihan Aydın,264203,4.5,3.0,5
+2025-02-16,Hatayspor,Alanyaspor,Adnan Deniz Kayatepe,264207,3.91,9.0,8
+2025-02-16,Eyupspor,Kayserispor,Direnç Tonusluoğlu,264204,4.0,6.0,6
+2025-02-16,Fenerbahce,Kasimpasa,Ali Şansalan,264205,4.5,2.0,2
+2025-02-16,Konyaspor,Samsunspor,Yasin Kol,264209,3.93,10.0,10
+2025-02-17,Rizespor,Galatasaray,Zorbay Küçük,264206,4.2,5.0,5
+2025-02-21,Eyupspor,Besiktas,Muhammet Ali Metoğlu,264215,4.26,3.0,3
+2025-02-21,Bodrumspor,Hatayspor,Ali Şansalan,264219,2.77,3.0,3
+2025-02-22,Samsunspor,Rizespor,Halil Umut Meler,264213,3.94,3.0,3
+2025-02-22,Antalyaspor,Kasimpasa,Adnan Deniz Kayatepe,264214,4.31,3.0,3
+2025-02-22,Sivasspor,Konyaspor,Zorbay Küçük,264216,3.81,7.0,7
+2025-02-23,Trabzonspor,Gaziantep,Atilla Karaoğlan,264217,4.5,2.0,2
+2025-02-23,Alanyaspor,Ad. Demirspor,Ozan Ergün,264211,3.05,7.0,7
+2025-02-23,Kayserispor,Goztep,Cihan Aydın,264218,4.16,3.0,3
+2025-02-24,Galatasaray,Fenerbahce,Slavko Vıncıc,264212,4.5,7.0,7
+2025-03-01,Besiktas,Kayserispor,Halil Umut Meler,264222,4.23,2.0,2
+2025-03-02,Fenerbahce,Antalyaspor,Mehmet Türkmen,264226,4.31,0.0,0
+2025-03-02,Kasimpasa,Galatasaray,Cihan Aydın,264224,4.5,5.0,5
+2025-03-02,Rizespor,Alanyaspor,Ali Şansalan,264225,3.89,3.0,3
+2025-03-03,Gaziantep,Eyupspor,Alper Akarsu,264223,4.26,7.0,6
+2025-03-03,Goztep,Samsunspor,Oğuzhan Çakır,264227,4.16,5.0,5
+2025-03-03,Buyuksehyr,Sivasspor,Muhammet Ali Metoğlu,264220,2.6,4.0,4
+2025-03-03,Konyaspor,Trabzonspor,Ozan Ergün,264221,4.19,8.0,8
+2025-03-07,Bodrumspor,Kasimpasa,Mehmet Türkmen,264232,3.05,1.0,1
+2025-03-08,Antalyaspor,Rizespor,Cihan Aydın,264231,4.01,3.0,3
+2025-03-08,Trabzonspor,Hatayspor,Alper Akarsu,264230,4.22,7.0,7
+2025-03-08,Kayserispor,Buyuksehyr,Ali Şansalan,264237,2.71,4.0,4
+2025-03-09,Sivasspor,Goztep,Burak Pakkan,264236,4.04,10.0,9
+2025-03-09,Eyupspor,Konyaspor,Atilla Karaoğlan,264234,3.95,9.0,9
+2025-03-09,Samsunspor,Ad. Demirspor,Arda Kardeşler,264229,3.1,3.0,3
+2025-03-09,Alanyaspor,Galatasaray,Yasin Kol,264233,4.19,10.0,10
+2025-03-10,Besiktas,Gaziantep,Zorbay Küçük,264235,4.5,11.0,11
+2025-03-14,Galatasaray,Antalyaspor,Ozan Ergün,264244,4.31,3.0,3
+2025-03-15,Buyuksehyr,Trabzonspor,Mehmet Türkmen,264239,2.98,7.0,5
+2025-03-15,Gaziantep,Kayserispor,Arda Kardeşler,264240,4.23,3.0,3
+2025-03-15,Kasimpasa,Alanyaspor,Halil Umut Meler,264243,4.19,2.0,2
+2025-03-15,Konyaspor,Besiktas,Ali Şansalan,264242,4.19,7.0,6
+2025-03-16,Rizespor,Bodrumspor,Kadir Sağlam,264246,2.74,8.0,8
+2025-03-16,Hatayspor,Sivasspor,Çağdaş Altay,264238,3.84,6.0,6
+2025-03-16,Fenerbahce,Samsunspor,Cihan Aydın,264245,4.24,8.0,7
+2025-03-16,Goztep,Eyupspor,Yasin Kol,264241,4.18,11.0,10
+2025-03-28,Kayserispor,Hatayspor,Batuhan Kolak,264249,3.95,3.0,3
+2025-03-28,Konyaspor,Gaziantep,Oğuzhan Çakır,264253,4.19,8.0,8
+2025-03-28,Antalyaspor,Alanyaspor,Burak Pakkan,264252,4.0,5.0,5
+2025-03-28,Bodrumspor,Fenerbahce,Atilla Karaoğlan,264248,3.05,3.0,3
+2025-03-29,Sivasspor,Ad. Demirspor,Ozan Ergün,264247,2.98,4.0,4
+2025-03-29,Samsunspor,Kasimpasa,Zorbay Küçük,264250,4.24,4.0,4
+2025-03-29,Trabzonspor,Goztep,Ali Şansalan,264254,4.42,3.0,3
+2025-03-29,Besiktas,Galatasaray,Yasin Kol,264251,4.5,8.0,8
+2025-03-31,Eyupspor,Buyuksehyr,Arda Kardeşler,264255,2.74,2.0,2
+2025-04-04,Ad. Demirspor,Kayserispor,Direnç Tonusluoğlu,264258,3.09,7.0,7
+2025-04-05,Buyuksehyr,Konyaspor,Çağdaş Altay,264261,2.67,3.0,3
+2025-04-05,Antalyaspor,Samsunspor,Ümit Öztürk,264263,4.06,3.0,3
+2025-04-05,Rizespor,Sivasspor,Oğuzhan Çakır,264256,3.82,0.0,0
+2025-04-06,Hatayspor,Eyupspor,Burak Pakkan,264259,3.98,8.0,8
+2025-04-06,Alanyaspor,Bodrumspor,Arda Kardeşler,264264,2.74,0.0,4
+2025-04-06,Fenerbahce,Trabzonspor,Mehmet Türkmen,264257,4.5,5.0,5
+2025-04-07,Goztep,Gaziantep,Adnan Deniz Kayatepe,264262,4.42,5.0,5
+2025-04-07,Kasimpasa,Besiktas,Kadir Sağlam,264260,4.5,7.0,7
+2025-04-11,Samsunspor,Galatasaray,Ozan Ergün,264269,4.24,6.0,6
+2025-04-12,Konyaspor,Goztep,Ümit Öztürk,264272,4.12,5.0,5
+2025-04-12,Besiktas,Buyuksehyr,Cihan Aydın,264273,2.98,1.0,1
+2025-04-12,Bodrumspor,Antalyaspor,Direnç Tonusluoğlu,264271,2.86,4.0,4
+2025-04-13,Kayserispor,Kasimpasa,Abdullah Buğra Taşkınsoy,264268,4.23,6.0,6
+2025-04-13,Sivasspor,Fenerbahce,Yasin Kol,264266,4.12,5.0,5
+2025-04-13,Trabzonspor,Rizespor,Çağdaş Altay,264267,4.2,8.0,7
+2025-04-13,Gaziantep,Hatayspor,Ali Şansalan,264270,4.22,5.0,5
+2025-04-14,Eyupspor,Ad. Demirspor,Alper Akarsu,264265,3.12,5.0,5
+2025-04-18,Hatayspor,Konyaspor,Halil Umut Meler,264279,3.91,2.0,2
+2025-04-18,Galatasaray,Bodrumspor,Mehmet Türkmen,264282,3.05,1.0,1
+2025-04-19,Ad. Demirspor,Trabzonspor,Abdullah Buğra Taşkınsoy,264275,3.36,1.0,1
+2025-04-19,Kasimpasa,Sivasspor,Ali Şansalan,264274,4.12,5.0,5
+2025-04-19,Goztep,Besiktas,Ozan Ergün,264278,4.42,4.0,4
+2025-04-20,Fenerbahce,Kayserispor,Oğuzhan Çakır,264276,4.23,3.0,3
+2025-04-20,Buyuksehyr,Gaziantep,Zorbay Küçük,264280,2.98,9.0,8
+2025-04-20,Rizespor,Eyupspor,Ümit Öztürk,264277,3.96,0.0,0
+2025-04-21,Alanyaspor,Samsunspor,Atilla Karaoğlan,264281,3.93,9.0,9
+2025-04-25,Besiktas,Hatayspor,Adnan Deniz Kayatepe,264286,4.22,1.0,1
+2025-04-26,Sivasspor,Antalyaspor,Burak Pakkan,264289,3.94,7.0,7
+2025-04-26,Gaziantep,Fenerbahce,Direnç Tonusluoğlu,264284,4.5,6.0,6
+2025-04-26,Bodrumspor,Samsunspor,Yasin Kol,264290,2.79,7.0,7
+2025-04-27,Eyupspor,Galatasaray,Çağdaş Altay,264287,4.26,4.0,4
+2025-04-27,Kayserispor,Rizespor,Atilla Karaoğlan,264285,3.93,6.0,6
+2025-04-27,Trabzonspor,Alanyaspor,Ali Şansalan,264288,4.19,6.0,6
+2025-04-27,Konyaspor,Ad. Demirspor,Arda Kardeşler,264283,3.05,6.0,6
+2025-04-28,Goztep,Buyuksehyr,Kadir Sağlam,264291,2.9,4.0,4
+2025-05-02,Antalyaspor,Konyaspor,Cihan Aydın,264297,4.01,9.0,8
+2025-05-03,Rizespor,Gaziantep,Mehmet Türkmen,264298,4.2,3.0,3
+2025-05-03,Galatasaray,Sivasspor,Ozan Ergün,264292,4.12,3.0,3
+2025-05-03,Hatayspor,Buyuksehyr,Ali Yılmaz,264300,2.7,5.0,5
+2025-05-03,Alanyaspor,Kayserispor,Ümit Öztürk,264294,3.92,4.0,4
+2025-05-04,Ad. Demirspor,Goztep,Batuhan Kolak,264299,3.28,6.0,6
+2025-05-04,Fenerbahce,Besiktas,Yasin Kol,264296,4.5,7.0,7
+2025-05-04,Samsunspor,Eyupspor,Muhammet Ali Metoğlu,264295,4.0,5.0,5
+2025-05-05,Kasimpasa,Trabzonspor,Halil Umut Meler,264293,4.5,7.0,7
+2025-05-09,Gaziantep,Alanyaspor,Kadir Sağlam,264306,4.19,5.0,5
+2025-05-09,Buyuksehyr,Fenerbahce,Burak Pakkan,264302,2.98,5.0,5
+2025-05-10,Konyaspor,Rizespor,Ozan Ergün,264303,3.89,4.0,4
+2025-05-10,Trabzonspor,Galatasaray,Atilla Karaoğlan,264305,4.5,3.0,3
+2025-05-10,Eyupspor,Kasimpasa,Adnan Deniz Kayatepe,264304,4.26,6.0,6
+2025-05-11,Goztep,Hatayspor,Abdullah Buğra Taşkınsoy,264308,4.14,5.0,5
+2025-05-11,Sivasspor,Bodrumspor,Ümit Öztürk,264309,2.67,6.0,6
+2025-05-11,Besiktas,Ad. Demirspor,Çağdaş Altay,264301,3.36,7.0,7
+2025-05-12,Kayserispor,Antalyaspor,Arda Kardeşler,264307,4.05,4.0,4
+2025-05-17,Ad. Demirspor,Hatayspor,Ömer Faruk Turtay,264315,3.08,5.0,5
+2025-05-18,Rizespor,Goztep,Oğuzhan Çakır,264317,4.12,1.0,1
+2025-05-18,Samsunspor,Sivasspor,Halil Umut Meler,264310,3.86,5.0,5
+2025-05-18,Bodrumspor,Trabzonspor,Çağdaş Altay,264311,3.05,2.0,2
+2025-05-18,Kasimpasa,Buyuksehyr,Atilla Karaoğlan,264318,2.98,7.0,7
+2025-05-18,Galatasaray,Kayserispor,Ali Şansalan,264312,4.23,6.0,6
+2025-05-18,Fenerbahce,Eyupspor,Ozan Ergün,264313,4.26,3.0,3
+2025-05-18,Alanyaspor,Besiktas,Mehmet Türkmen,264314,4.19,2.0,2
+2025-05-18,Antalyaspor,Gaziantep,Alper Akarsu,264316,4.31,4.0,4
+2025-05-24,Goztep,Galatasaray,Batuhan Kolak,264323,4.42,3.0,3
+2025-05-24,Eyupspor,Antalyaspor,Oğuzhan Aksu,264325,4.08,1.0,1
+2025-05-24,Gaziantep,Kasimpasa,Fatih Tokail,264322,4.5,7.0,7
+2025-05-25,Konyaspor,Alanyaspor,Atilla Karaoğlan,264324,3.88,10.0,10
+2025-05-25,Kayserispor,Bodrumspor,Kadir Sağlam,264327,2.78,5.0,5
+2025-05-25,Besiktas,Rizespor,Halil Umut Meler,264321,4.2,5.0,5
+2025-05-25,Trabzonspor,Samsunspor,Ozan Ergün,264326,4.24,7.0,7
+2025-05-26,Hatayspor,Fenerbahce,Yiğit Arslan,264320,4.22,4.0,4
+2025-05-30,Galatasaray,Buyuksehyr,Abdullah Buğra Taşkınsoy,264336,2.98,3.0,3
+2025-05-30,Antalyaspor,Trabzonspor,Ali Yılmaz,264329,4.31,0.0,0
+2025-05-30,Kasimpasa,Goztep,Sarper Barış Saka,264335,4.42,2.0,2
+2025-05-31,Alanyaspor,Sivasspor,Kadir Sağlam,264328,3.81,0.0,0
+2025-05-31,Ad. Demirspor,Gaziantep,Alpaslan Şen,264334,3.36,3.0,3
+2025-05-31,Rizespor,Hatayspor,Alper Akarsu,264331,3.92,2.0,2
+2025-05-31,Fenerbahce,Konyaspor,Oğuzhan Çakır,264333,4.19,4.0,4
+2025-06-01,Samsunspor,Kayserispor,Atilla Karaoğlan,264330,3.97,8.0,8
+2025-06-01,Bodrumspor,Besiktas,Cihan Aydın,264332,3.05,1.0,1
+2025-08-08,Gaziantep,Galatasaray,Ali Şansalan,283559,4.5,7.0,7
+2025-08-09,Samsunspor,Genclerbirligi,Ali Yılmaz,283557,4.5,1.0,1
+2025-08-09,Antalyaspor,Kasimpasa,Alper Akarsu,283555,4.19,7.0,7
+2025-08-10,Eyupspor,Konyaspor,Batuhan Kolak,283554,3.95,3.0,3
+2025-08-10,Rizespor,Goztep,Mehmet Türkmen,283561,4.12,3.0,3
+2025-08-11,Trabzonspor,Kocaelispor,Çağdaş Altay,283556,4.5,2.0,2
+2025-08-15,Galatasaray,Karagumruk,Ozan Ergün,283569,4.27,2.0,2
+2025-08-16,Goztep,Fenerbahce,Yasin Kol,283568,4.42,12.0,12
+2025-08-16,Kocaelispor,Samsunspor,Zorbay Küçük,283571,4.5,5.0,5
+2025-08-16,Alanyaspor,Rizespor,Atilla Karaoğlan,283566,3.89,3.0,3
+2025-08-17,Buyuksehyr,Kayserispor,Kadir Sağlam,283567,2.69,2.0,2
+2025-08-17,Besiktas,Eyupspor,Halil Umut Meler,283565,4.26,4.0,4
+2025-08-17,Genclerbirligi,Antalyaspor,Oğuzhan Aksu,283570,4.19,2.0,2
+2025-08-17,Konyaspor,Gaziantep,Adnan Deniz Kayatepe,283564,4.19,6.0,6
+2025-08-18,Kasimpasa,Trabzonspor,Cihan Aydın,283563,4.5,4.0,4
+2025-08-22,Karagumruk,Goztep,Batuhan Kolak,283576,3.91,4.0,4
+2025-08-23,Gaziantep,Genclerbirligi,Atilla Karaoğlan,283577,4.5,10.0,9
+2025-08-23,Fenerbahce,Kocaelispor,Mehmet Türkmen,283578,4.5,4.0,4
+2025-08-24,Kayserispor,Galatasaray,Alper Akarsu,283580,4.21,4.0,4
+2025-08-24,Trabzonspor,Antalyaspor,Ali Yılmaz,283574,4.19,3.0,3
+2025-08-25,Eyupspor,Alanyaspor,Arda Kardeşler,283572,3.95,6.0,6
+2025-08-29,Goztep,Konyaspor,Ali Şansalan,283586,4.12,4.0,4
+2025-08-30,Antalyaspor,Karagumruk,Cihan Aydın,283582,3.68,2.0,2
+2025-08-30,Kasimpasa,Gaziantep,Ozan Ergün,283581,4.5,8.0,8
+2025-08-30,Kocaelispor,Kayserispor,Yasin Kol,283589,4.21,5.0,5
+2025-08-30,Galatasaray,Rizespor,Ali Yılmaz,283587,4.2,5.0,5
+2025-08-31,Buyuksehyr,Eyupspor,Zorbay Küçük,283585,2.74,9.0,9
+2025-08-31,Trabzonspor,Samsunspor,Adnan Deniz Kayatepe,283583,4.5,5.0,5
+2025-08-31,Genclerbirligi,Fenerbahce,Çağdaş Altay,283588,4.5,1.0,1
+2025-08-31,Alanyaspor,Besiktas,Kadir Sağlam,283584,4.19,4.0,4
+2025-09-13,Konyaspor,Alanyaspor,Halil Umut Meler,283591,3.88,8.0,8
+2025-09-13,Eyupspor,Galatasaray,Batuhan Kolak,283590,4.26,3.0,4
+2025-09-13,Karagumruk,Kasimpasa,Oğuzhan Aksu,283594,3.99,5.0,4
+2025-09-13,Samsunspor,Antalyaspor,Arda Kardeşler,283593,4.19,6.0,5
+2025-09-13,Besiktas,Buyuksehyr,Alper Akarsu,283592,2.98,9.0,8
+2025-09-14,Kayserispor,Goztep,Atilla Karaoğlan,283598,4.13,5.0,5
+2025-09-14,Fenerbahce,Trabzonspor,Ozan Ergün,283596,4.5,8.0,8
+2025-09-14,Gaziantep,Kocaelispor,Yiğit Arslan,283595,4.5,9.0,9
+2025-09-15,Rizespor,Genclerbirligi,Zorbay Küçük,283597,4.2,6.0,6
+2025-09-17,Karagumruk,Buyuksehyr,Ali Yılmaz,283558,2.47,4.0,4
+2025-09-17,Samsunspor,Kasimpasa,Ali Şansalan,283575,4.5,7.0,7
+2025-09-17,Fenerbahce,Alanyaspor,Cihan Aydın,283560,4.19,3.0,3
+2025-09-19,Goztep,Besiktas,Mehmet Türkmen,283604,4.42,3.0,3
+2025-09-20,Genclerbirligi,Eyupspor,Ömer Tolga Güldibi,283606,4.26,5.0,5
+2025-09-20,Trabzonspor,Gaziantep,Arda Kardeşler,283601,4.5,6.0,6
+2025-09-20,Antalyaspor,Kayserispor,Kadir Sağlam,283600,3.9,6.0,6
+2025-09-21,Kocaelispor,Rizespor,Ümit Öztürk,283607,4.2,8.0,8
+2025-09-21,Buyuksehyr,Alanyaspor,Adnan Deniz Kayatepe,283603,2.67,6.0,6
+2025-09-21,Kasimpasa,Fenerbahce,Oğuzhan Çakır,283599,4.5,5.0,5
+2025-09-21,Samsunspor,Karagumruk,Çağdaş Altay,283602,3.99,4.0,4
+2025-09-22,Galatasaray,Konyaspor,Yasin Kol,283605,4.19,1.0,1
+2025-09-24,Kayserispor,Besiktas,Adnan Deniz Kayatepe,283562,4.21,6.0,6
+2025-09-26,Alanyaspor,Galatasaray,Zorbay Küçük,283611,4.19,3.0,3
+2025-09-27,Eyupspor,Goztep,Kadir Sağlam,283608,4.18,3.0,3
+2025-09-27,Karagumruk,Trabzonspor,Mehmet Türkmen,283612,3.99,5.0,5
+2025-09-27,Gaziantep,Samsunspor,Batuhan Kolak,283613,4.5,10.0,9
+2025-09-28,Fenerbahce,Antalyaspor,Ali Yılmaz,283614,4.19,10.0,10
+2025-09-28,Konyaspor,Buyuksehyr,Oğuzhan Çakır,283609,2.67,5.0,4
+2025-09-28,Kayserispor,Genclerbirligi,Yiğit Arslan,283616,4.21,9.0,10
+2025-09-28,Rizespor,Kasimpasa,Çağdaş Altay,283615,4.2,3.0,3
+2025-09-29,Besiktas,Kocaelispor,Ali Şansalan,283610,4.5,5.0,5
+2025-10-03,Antalyaspor,Rizespor,Ozan Ergün,283618,3.88,8.0,6
+2025-10-03,Trabzonspor,Kayserispor,Ali Şansalan,283619,4.21,2.0,3
+2025-10-04,Kocaelispor,Eyupspor,Adnan Deniz Kayatepe,283625,4.26,6.0,6
+2025-10-04,Genclerbirligi,Alanyaspor,Atilla Karaoğlan,283624,4.19,5.0,5
+2025-10-04,Galatasaray,Besiktas,Yasin Kol,283623,4.5,8.0,8
+2025-10-05,Karagumruk,Gaziantep,Oğuzhan Çakır,283621,3.99,5.0,5
+2025-10-05,Samsunspor,Fenerbahce,Halil Umut Meler,283620,4.5,3.0,3
+2025-10-05,Kasimpasa,Konyaspor,Alper Akarsu,283617,4.19,5.0,5
+2025-10-05,Goztep,Buyuksehyr,Cihan Aydın,283622,2.9,5.0,5
+2025-10-18,Konyaspor,Kocaelispor,Kadir Sağlam,283627,4.19,9.0,9
+2025-10-18,Rizespor,Trabzonspor,Halil Umut Meler,283633,4.2,3.0,3
+2025-10-18,Buyuksehyr,Galatasaray,Atilla Karaoğlan,283630,2.98,7.0,8
+2025-10-18,Besiktas,Genclerbirligi,Oğuzhan Çakır,283628,4.5,6.0,6
+2025-10-19,Fenerbahce,Karagumruk,Ali Şansalan,283632,3.99,8.0,7
+2025-10-19,Kayserispor,Samsunspor,Ümit Öztürk,283634,4.21,5.0,5
+2025-10-19,Gaziantep,Antalyaspor,Erdem Mertoğlu,283631,4.19,11.0,11
+2025-10-19,Alanyaspor,Goztep,Ali Yılmaz,283629,4.11,8.0,8
+2025-10-20,Eyupspor,Kasimpasa,Cihan Aydın,283626,4.26,2.0,2
+2025-10-22,Rizespor,Buyuksehyr,Ali Yılmaz,283579,2.68,5.0,5
+2025-10-22,Konyaspor,Besiktas,Ozan Ergün,283573,4.19,4.0,4
+2025-10-24,Karagumruk,Kayserispor,Yasin Kol,283639,3.7,7.0,7
+2025-10-25,Trabzonspor,Eyupspor,Zorbay Küçük,283637,4.26,5.0,5
+2025-10-25,Kocaelispor,Alanyaspor,Mehmet Türkmen,283643,4.19,0.0,0
+2025-10-26,Galatasaray,Goztep,Oğuzhan Çakır,283641,4.42,4.0,3
+2025-10-26,Antalyaspor,Buyuksehyr,Ümit Öztürk,283636,2.67,6.0,5
+2025-10-26,Kasimpasa,Besiktas,Adnan Deniz Kayatepe,283635,4.5,3.0,3
+2025-10-26,Genclerbirligi,Konyaspor,Halil Umut Meler,283642,4.19,8.0,7
+2025-10-27,Gaziantep,Fenerbahce,Atilla Karaoğlan,283640,4.5,8.0,8
+2025-10-27,Samsunspor,Rizespor,Cihan Aydın,283638,4.2,2.0,2
+2025-10-31,Buyuksehyr,Kocaelispor,Batuhan Kolak,283648,2.98,4.0,4
+2025-11-01,Galatasaray,Trabzonspor,Cihan Aydın,283650,4.5,2.0,2
+2025-11-01,Goztep,Genclerbirligi,Yasin Kol,283649,4.42,1.0,1
+2025-11-02,Konyaspor,Samsunspor,Ali Şansalan,283645,4.19,3.0,3
+2025-11-02,Besiktas,Fenerbahce,Ali Yılmaz,283646,4.5,7.0,7
+2025-11-02,Kayserispor,Kasimpasa,Kadir Sağlam,283652,4.21,4.0,4
+2025-11-03,Eyupspor,Antalyaspor,Alper Akarsu,283644,3.95,4.0,4
+2025-11-03,Rizespor,Karagumruk,Ömer Tolga Güldibi,283651,3.68,6.0,6
+2025-11-03,Alanyaspor,Gaziantep,Oğuzhan Aksu,283647,4.19,3.0,3
+2025-11-07,Genclerbirligi,Buyuksehyr,Direnç Tonusluoğlu,283660,2.98,5.0,5
+2025-11-08,Antalyaspor,Besiktas,Cihan Aydın,283654,4.19,4.0,4
+2025-11-08,Trabzonspor,Alanyaspor,Ali Şansalan,283655,4.19,4.0,4
+2025-11-08,Gaziantep,Rizespor,Oğuzhan Çakır,283658,4.2,4.0,4
+2025-11-08,Kasimpasa,Goztep,Ömer Tolga Güldibi,283653,4.42,4.0,4
+2025-11-09,Karagumruk,Konyaspor,Adnan Deniz Kayatepe,283657,3.68,4.0,4
+2025-11-09,Fenerbahce,Kayserispor,Ozan Ergün,283659,4.21,4.0,4
+2025-11-09,Kocaelispor,Galatasaray,Çağdaş Altay,283661,4.5,3.0,3
+2025-11-09,Samsunspor,Eyupspor,Yasin Kol,283656,4.26,5.0,5
+2025-11-22,Eyupspor,Karagumruk,Cihan Aydın,283662,3.75,3.0,3
+2025-11-22,Galatasaray,Genclerbirligi,Ozan Ergün,283668,4.5,8.0,6
+2025-11-22,Kayserispor,Gaziantep,Mehmet Türkmen,283670,4.21,2.0,2
+2025-11-23,Alanyaspor,Kasimpasa,Yiğit Arslan,283665,4.19,3.0,3
+2025-11-23,Besiktas,Samsunspor,Atilla Karaoğlan,283664,4.5,4.0,4
+2025-11-23,Rizespor,Fenerbahce,Çağdaş Altay,283669,4.2,5.0,4
+2025-11-23,Goztep,Kocaelispor,Ali Yılmaz,283667,4.42,6.0,6
+2025-11-24,Buyuksehyr,Trabzonspor,Halil Umut Meler,283666,2.98,5.0,5
+2025-11-24,Konyaspor,Antalyaspor,Oğuzhan Aksu,283663,3.88,3.0,3
+2025-11-28,Kocaelispor,Genclerbirligi,Oğuzhan Çakır,283679,4.5,0.0,0
+2025-11-29,Trabzonspor,Konyaspor,Alper Akarsu,283673,4.19,3.0,3
+2025-11-29,Kasimpasa,Buyuksehyr,Atilla Karaoğlan,283671,2.98,10.0,9
+2025-11-29,Rizespor,Kayserispor,Cihan Aydın,283678,3.91,5.0,5
+2025-11-29,Gaziantep,Eyupspor,Ömer Tolga Güldibi,283676,4.26,5.0,5
+2025-11-30,Karagumruk,Besiktas,Halil Umut Meler,283675,3.99,3.0,3
+2025-11-30,Antalyaspor,Goztep,Adnan Deniz Kayatepe,283672,4.11,2.0,2
+2025-12-01,Samsunspor,Alanyaspor,Kadir Sağlam,283674,4.19,6.0,6
+2025-12-01,Fenerbahce,Galatasaray,Yasin Kol,283677,4.5,7.0,7
+2025-12-05,Galatasaray,Samsunspor,Mehmet Türkmen,283686,4.5,3.0,3
+2025-12-06,Buyuksehyr,Fenerbahce,Adnan Deniz Kayatepe,283684,2.98,5.0,5
+2025-12-06,Eyupspor,Kayserispor,Yasin Kol,283680,3.97,9.0,8
+2025-12-06,Konyaspor,Rizespor,Ümit Öztürk,283681,3.89,4.0,4
+2025-12-07,Genclerbirligi,Karagumruk,Ali Yılmaz,283687,3.99,3.0,3
+2025-12-07,Goztep,Trabzonspor,Atilla Karaoğlan,283685,4.42,10.0,9
+2025-12-07,Kocaelispor,Kasimpasa,Ali Şansalan,283688,4.5,3.0,3
+2025-12-08,Besiktas,Gaziantep,Kadir Sağlam,283682,4.5,9.0,9
+2025-12-08,Alanyaspor,Antalyaspor,Oğuzhan Çakır,283683,3.88,2.0,2
+2025-12-12,Kasimpasa,Genclerbirligi,Oğuzhan Çakır,283689,4.5,5.0,5
+2025-12-13,Kayserispor,Alanyaspor,Erdem Mertoğlu,283697,3.9,2.0,2
+2025-12-13,Antalyaspor,Galatasaray,Ali Yılmaz,283690,4.19,3.0,3
+2025-12-13,Rizespor,Eyupspor,Yiğit Arslan,283696,3.96,5.0,5
+2025-12-14,Karagumruk,Kocaelispor,Çağdaş Altay,283693,3.99,4.0,4
+2025-12-14,Trabzonspor,Besiktas,Ali Şansalan,283691,4.5,8.0,8
+2025-12-14,Samsunspor,Buyuksehyr,Oğuzhan Aksu,283692,2.98,0.0,0
+2025-12-14,Gaziantep,Goztep,Cihan Aydın,283694,4.42,5.0,5
+2025-12-15,Fenerbahce,Konyaspor,Ozan Ergün,283695,4.19,4.0,4
+2025-12-19,Kocaelispor,Antalyaspor,Gürcan Hasova,283706,4.19,7.0,7
+2025-12-20,Besiktas,Rizespor,Cihan Aydın,283700,4.2,6.0,6
+2025-12-20,Eyupspor,Fenerbahce,Ali Yılmaz,283698,4.26,3.0,3
+2025-12-20,Konyaspor,Kayserispor,Ömer Tolga Güldibi,283699,3.9,4.0,4
+2025-12-21,Goztep,Samsunspor,Yasin Kol,283703,4.42,3.0,3
+2025-12-21,Galatasaray,Kasimpasa,Alper Akarsu,283704,4.5,3.0,3
+2025-12-21,Alanyaspor,Karagumruk,Adnan Deniz Kayatepe,283701,3.68,4.0,4
+2025-12-22,Genclerbirligi,Trabzonspor,Halil Umut Meler,283705,4.5,3.0,3
+2025-12-22,Buyuksehyr,Gaziantep,Ali Şansalan,283702,2.98,8.0,7
+2026-01-17,Buyuksehyr,Karagumruk,Yasin Kol,283711,2.47,4.0,4
+2026-01-17,Galatasaray,Gaziantep,Oğuzhan Çakır,283712,4.5,5.0,6
+2026-01-18,Genclerbirligi,Samsunspor,Kadir Sağlam,283710,4.5,2.0,2
+2026-01-18,Kasimpasa,Antalyaspor,Halil Umut Meler,283708,4.19,4.0,4
+2026-01-18,Kocaelispor,Trabzonspor,Adnan Deniz Kayatepe,283709,4.5,3.0,3
+2026-01-18,Alanyaspor,Fenerbahce,Mehmet Türkmen,283713,4.19,2.0,2
+2026-01-19,Konyaspor,Eyupspor,Ömer Faruk Turtay,283707,3.95,2.0,2
+2026-01-19,Goztep,Rizespor,Ali Şansalan,283714,4.12,4.0,4
+2026-01-19,Besiktas,Kayserispor,Ozan Ergün,283715,4.21,6.0,5
+2026-01-23,Trabzonspor,Kasimpasa,Ali Yılmaz,283716,4.5,5.0,4
+2026-01-24,Samsunspor,Kocaelispor,Yiğit Arslan,283724,4.5,3.0,3
+2026-01-24,Karagumruk,Galatasaray,Atilla Karaoğlan,283722,3.99,2.0,2
+2026-01-24,Kayserispor,Buyuksehyr,Batuhan Kolak,283720,2.69,1.0,1
+2026-01-25,Fenerbahce,Goztep,Cihan Aydın,283721,4.42,7.0,7
+2026-01-25,Gaziantep,Konyaspor,Kadir Sağlam,283717,4.19,9.0,9
+2026-01-25,Antalyaspor,Genclerbirligi,Reşat Onur Coşkunses,283723,4.19,5.0,5
+2026-01-25,Rizespor,Alanyaspor,Halil Umut Meler,283719,3.89,9.0,8
+2026-01-26,Eyupspor,Besiktas,Yasin Kol,283718,4.26,4.0,4
+2026-01-30,Kasimpasa,Samsunspor,Çağdaş Altay,283728,4.5,3.0,3
+2026-01-30,Antalyaspor,Trabzonspor,Oğuzhan Çakır,283727,4.19,3.0,3
+2026-01-31,Goztep,Karagumruk,Ömer Tolga Güldibi,283729,3.91,8.0,7
+2026-01-31,Alanyaspor,Eyupspor,Oğuzhan Aksu,283725,3.95,3.0,3
+2026-01-31,Besiktas,Konyaspor,Batuhan Kolak,283726,4.19,9.0,10
+2026-01-31,Buyuksehyr,Rizespor,Yiğit Arslan,283732,2.68,1.0,1
+2026-02-01,Galatasaray,Kayserispor,Adnan Deniz Kayatepe,283733,4.21,7.0,7
+2026-02-01,Genclerbirligi,Gaziantep,Erdem Mertoğlu,283730,4.5,7.0,7
+2026-02-02,Kocaelispor,Fenerbahce,Alper Akarsu,283731,4.5,5.0,5
+2026-02-07,Samsunspor,Trabzonspor,Alper Akarsu,283736,4.5,3.0,3
+2026-02-07,Karagumruk,Antalyaspor,Cihan Aydın,283735,3.68,7.0,7
+2026-02-08,Besiktas,Alanyaspor,Oğuzhan Çakır,283737,4.19,6.0,6
+2026-02-08,Rizespor,Galatasaray,Ozan Ergün,283740,4.2,2.0,2
+2026-02-08,Konyaspor,Goztep,Yasin Kol,283739,4.12,6.0,6
+2026-02-08,Eyupspor,Buyuksehyr,Halil Umut Meler,283738,2.74,2.0,2
+2026-02-09,Gaziantep,Kasimpasa,Mehmet Türkmen,283734,4.5,6.0,6
+2026-02-09,Kayserispor,Kocaelispor,Kadir Sağlam,283742,4.21,5.0,7
+2026-02-09,Fenerbahce,Genclerbirligi,Ali Şansalan,283741,4.15,4.0,4
+2026-02-13,Antalyaspor,Samsunspor,Adnan Deniz Kayatepe,283746,4.19,6.0,7
+2026-02-13,Galatasaray,Eyupspor,Çağdaş Altay,283743,4.26,3.0,3
+2026-02-14,Genclerbirligi,Rizespor,Ömer Tolga Güldibi,283750,3.85,7.0,7
+2026-02-14,Trabzonspor,Fenerbahce,Halil Umut Meler,283749,4.5,9.0,9
+2026-02-14,Alanyaspor,Konyaspor,Ali Yılmaz,283744,3.88,6.0,6
+2026-02-15,Buyuksehyr,Besiktas,Mehmet Türkmen,283745,2.98,4.0,4
+2026-02-15,Kocaelispor,Gaziantep,Fatih Tokail,283748,4.5,9.0,9
+2026-02-15,Goztep,Kayserispor,Alper Akarsu,283751,4.13,3.0,3
+2026-02-16,Kasimpasa,Karagumruk,Batuhan Kolak,283747,3.99,7.0,7
+2026-02-20,Rizespor,Kocaelispor,Mehmet Türkmen,283760,4.2,4.0,4
+2026-02-21,Eyupspor,Genclerbirligi,Ömer Faruk Turtay,283759,3.91,3.0,3
+2026-02-21,Konyaspor,Galatasaray,Atilla Karaoğlan,283758,4.19,6.0,6
+2026-02-21,Alanyaspor,Buyuksehyr,Kadir Sağlam,283756,2.67,10.0,10
+2026-02-22,Karagumruk,Samsunspor,Oğuzhan Çakır,283755,3.99,2.0,2
+2026-02-22,Kayserispor,Antalyaspor,Halil Umut Meler,283753,3.9,4.0,4
+2026-02-22,Besiktas,Goztep,Ozan Ergün,283757,4.42,3.0,3
+2026-02-22,Gaziantep,Trabzonspor,Çağdaş Altay,283754,4.5,2.0,2
+2026-02-23,Fenerbahce,Kasimpasa,Yasin Kol,283752,4.5,11.0,10
+2026-02-27,Trabzonspor,Karagumruk,Ali Yılmaz,283765,3.99,2.0,2
+2026-02-27,Buyuksehyr,Konyaspor,Oğuzhan Aksu,283762,2.67,4.0,4
+2026-02-28,Galatasaray,Alanyaspor,Ali Şansalan,283764,4.19,5.0,5
+2026-02-28,Kasimpasa,Rizespor,Adnan Deniz Kayatepe,283768,4.2,2.0,2
+2026-02-28,Goztep,Eyupspor,Batuhan Kolak,283761,4.18,4.0,4
+2026-02-28,Kocaelispor,Besiktas,Cihan Aydın,283763,4.5,3.0,3
+2026-03-01,Genclerbirligi,Kayserispor,Ümit Öztürk,283769,3.86,2.0,2
+2026-03-01,Antalyaspor,Fenerbahce,Alper Akarsu,283767,4.19,0.0,0
+2026-03-01,Samsunspor,Gaziantep,Mehmet Türkmen,283766,4.5,4.0,4
+2026-03-07,Besiktas,Galatasaray,Ozan Ergün,283776,4.5,11.0,10
+2026-03-07,Buyuksehyr,Goztep,Yasin Kol,283775,2.9,3.0,3
+2026-03-08,Fenerbahce,Samsunspor,Oğuzhan Çakır,283773,4.5,8.0,9
+2026-03-08,Konyaspor,Kasimpasa,Ümit Öztürk,283770,4.19,8.0,8
+2026-03-08,Gaziantep,Karagumruk,Ömer Tolga Güldibi,283774,3.99,4.0,4
+2026-03-08,Rizespor,Antalyaspor,Oğuzhan Aksu,283771,3.88,4.0,4
+2026-03-09,Kayserispor,Trabzonspor,Cihan Aydın,283772,4.21,5.0,5
+2026-03-09,Alanyaspor,Genclerbirligi,Reşat Onur Coşkunses,283777,3.84,3.0,3
+2026-03-09,Eyupspor,Kocaelispor,Gürcan Hasova,283778,4.26,6.0,6
+2026-03-13,Antalyaspor,Gaziantep,Gürcan Hasova,283784,4.19,8.0,8
+2026-03-13,Karagumruk,Fenerbahce,Mehmet Türkmen,283785,3.99,4.0,4
+2026-03-14,Goztep,Alanyaspor,Asen Albayrak,283782,4.11,6.0,6
+2026-03-14,Galatasaray,Buyuksehyr,Batuhan Kolak,283783,2.98,3.0,2
+2026-03-14,Kocaelispor,Konyaspor,Cihan Aydın,283780,4.19,4.0,5
+2026-03-14,Trabzonspor,Rizespor,Çağdaş Altay,283786,4.2,2.0,2
+2026-03-15,Samsunspor,Kayserispor,Adnan Deniz Kayatepe,283787,4.21,1.0,1
+2026-03-15,Kasimpasa,Eyupspor,Ali Yılmaz,283779,4.26,5.0,5
+2026-03-15,Genclerbirligi,Besiktas,Yasin Kol,283781,4.15,4.0,4
+2026-03-17,Fenerbahce,Gaziantep,Kadir Sağlam,283793,4.5,1.0,1
+2026-03-18,Eyupspor,Trabzonspor,Oğuzhan Çakır,283790,4.26,4.0,4
+2026-03-18,Alanyaspor,Kocaelispor,Yiğit Arslan,283796,4.19,3.0,3
+2026-03-18,Buyuksehyr,Antalyaspor,Reşat Onur Coşkunses,283789,2.67,7.0,7
+2026-03-19,Konyaspor,Genclerbirligi,Ali Yılmaz,283795,3.84,3.0,3
+2026-03-19,Kayserispor,Karagumruk,Halil Umut Meler,283792,3.7,4.0,3
+2026-03-19,Besiktas,Kasimpasa,Batuhan Kolak,283788,4.5,8.0,8
+2026-04-04,Genclerbirligi,Goztep,Batuhan Kolak,283802,4.07,7.0,7
+2026-04-04,Trabzonspor,Galatasaray,Cihan Aydın,283803,4.5,9.0,8
+2026-04-04,Kasimpasa,Kayserispor,Mehmet Türkmen,283805,4.21,4.0,4
+2026-04-04,Gaziantep,Alanyaspor,Atilla Karaoğlan,283800,4.19,5.0,5
+2026-04-05,Antalyaspor,Eyupspor,Kadir Sağlam,283797,3.95,13.0,12
+2026-04-05,Karagumruk,Rizespor,Yiğit Arslan,283804,3.68,3.0,3
+2026-04-05,Samsunspor,Konyaspor,Halil Umut Meler,283798,4.19,6.0,5
+2026-04-05,Fenerbahce,Besiktas,Yasin Kol,283799,4.5,8.0,8
+2026-04-06,Kocaelispor,Buyuksehyr,Ali Yılmaz,283801,2.98,1.0,1
+2026-04-08,Goztep,Galatasaray,Alper Akarsu,283794,4.42,1.0,1
+2026-04-09,Rizespor,Samsunspor,Atilla Karaoğlan,283791,4.2,3.0,3
+2026-04-10,Besiktas,Antalyaspor,Adnan Deniz Kayatepe,283807,4.19,3.0,3
+2026-04-11,Alanyaspor,Trabzonspor,Mehmet Türkmen,283808,4.19,4.0,4
+2026-04-11,Buyuksehyr,Genclerbirligi,Ali Şansalan,283813,2.63,3.0,3
+2026-04-11,Kayserispor,Fenerbahce,Ali Yılmaz,283812,4.21,6.0,6
+2026-04-12,Konyaspor,Karagumruk,Oğuzhan Aksu,283810,3.68,2.0,2
+2026-04-12,Goztep,Kasimpasa,Çağdaş Altay,283806,4.42,9.0,9
+2026-04-12,Galatasaray,Kocaelispor,Oğuzhan Çakır,283814,4.5,1.0,1
+2026-04-13,Eyupspor,Samsunspor,Yasin Kol,283809,4.26,8.0,8
+2026-04-13,Rizespor,Gaziantep,Ozan Ergün,283811,4.2,6.0,6
+2026-04-17,Antalyaspor,Konyaspor,Abdullah Buğra Taşkınsoy,283816,3.88,8.0,8
+2026-04-17,Fenerbahce,Rizespor,Adnan Deniz Kayatepe,283822,4.2,9.0,9
+2026-04-18,Karagumruk,Eyupspor,Cihan Aydın,283815,3.75,4.0,4
+2026-04-18,Genclerbirligi,Galatasaray,Batuhan Kolak,283821,4.15,4.0,4
+2026-04-18,Kocaelispor,Goztep,Ali Yılmaz,283820,4.42,13.0,12
+2026-04-19,Trabzonspor,Buyuksehyr,Alper Akarsu,283819,2.98,2.0,2
+2026-04-19,Kasimpasa,Alanyaspor,Oğuzhan Aksu,283818,4.19,6.0,6
+2026-04-19,Samsunspor,Besiktas,Gürcan Hasova,283817,4.5,7.0,7
+2026-04-20,Gaziantep,Kayserispor,Atilla Karaoğlan,283823,4.21,5.0,5
+2026-04-24,Buyuksehyr,Kasimpasa,Yiğit Arslan,283824,2.98,5.0,5
+2026-04-25,Eyupspor,Gaziantep,Reşat Onur Coşkunses,283829,4.26,4.0,4
+2026-04-25,Goztep,Antalyaspor,Oğuzhan Çakır,283825,4.11,2.0,2
+2026-04-25,Kayserispor,Rizespor,Gürcan Hasova,283831,3.91,5.0,5
+2026-04-26,Galatasaray,Fenerbahce,Yasin Kol,283830,4.5,12.0,11
+2026-04-26,Genclerbirligi,Kocaelispor,Mehmet Türkmen,283832,4.15,2.0,2
+2026-04-27,Besiktas,Karagumruk,Batuhan Kolak,283828,3.99,5.0,5
+2026-04-27,Alanyaspor,Samsunspor,Ozan Ergün,283827,4.19,5.0,5
+2026-04-27,Konyaspor,Trabzonspor,Halil Umut Meler,283826,4.19,4.0,4
+2026-05-01,Gaziantep,Besiktas,Abdullah Buğra Taşkınsoy,283835,4.5,1.0,1
+2026-05-01,Rizespor,Konyaspor,Ömer Faruk Turtay,283834,3.89,3.0,3
+2026-05-02,Trabzonspor,Goztep,Ozan Ergün,283838,4.42,11.0,10
+2026-05-02,Fenerbahce,Buyuksehyr,Oğuzhan Aksu,283837,2.98,4.0,4
+2026-05-02,Samsunspor,Galatasaray,Reşat Onur Coşkunses,283839,4.5,4.0,4
+2026-05-03,Antalyaspor,Alanyaspor,Atilla Karaoğlan,283836,3.88,9.0,9
+2026-05-03,Karagumruk,Genclerbirligi,Oğuzhan Çakır,283840,3.64,4.0,4
+2026-05-03,Kayserispor,Eyupspor,Mehmet Türkmen,283833,3.97,0.0,0
+2026-05-03,Kasimpasa,Kocaelispor,Yasin Kol,283841,4.5,1.0,1
+2026-05-09,Kocaelispor,Karagumruk,Adnan Deniz Kayatepe,283846,3.99,2.0,2
+2026-05-09,Besiktas,Trabzonspor,Oğuzhan Çakır,283844,4.5,3.0,3
+2026-05-09,Eyupspor,Rizespor,Halil Umut Meler,283849,3.96,0.0,0
+2026-05-09,Alanyaspor,Kayserispor,Yasin Kol,283850,3.9,4.0,4
+2026-05-09,Genclerbirligi,Kasimpasa,Cihan Aydın,283842,4.15,15.0,14
+2026-05-09,Buyuksehyr,Samsunspor,Gürcan Hasova,283845,2.98,4.0,4
+2026-05-09,Goztep,Gaziantep,Batuhan Kolak,283847,4.42,4.0,4
+2026-05-09,Galatasaray,Antalyaspor,Çağdaş Altay,283843,4.19,7.0,7
+2026-05-09,Konyaspor,Fenerbahce,Atilla Karaoğlan,283848,4.19,6.0,6
+2026-05-15,Rizespor,Besiktas,Asen Albayrak,283853,4.2,5.0,5
+2026-05-16,Karagumruk,Alanyaspor,Oğuzhan Aksu,283854,3.68,1.0,1
+2026-05-16,Gaziantep,Buyuksehyr,Ömer Faruk Turtay,283855,2.98,5.0,5
+2026-05-16,Samsunspor,Goztep,Ümit Öztürk,283856,4.42,7.0,6
+2026-05-17,Kasimpasa,Galatasaray,Adnan Deniz Kayatepe,283857,4.5,1.0,1
+2026-05-17,Kayserispor,Konyaspor,Melek Dakan,283852,3.9,3.0,2
+2026-05-17,Antalyaspor,Kocaelispor,Halil Umut Meler,283859,4.19,12.0,12
+2026-05-17,Trabzonspor,Genclerbirligi,Atilla Karaoğlan,283858,4.15,2.0,2
+2026-05-17,Fenerbahce,Eyupspor,Mehmet Türkmen,283851,4.26,8.0,8

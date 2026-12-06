@@ -1,0 +1,61 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+0607,2006-07-01,,Kayserispor,Intertoto,wikipedia,,A,Sopron,,,,played,wiki:2006_UEFA_Intertoto_Cup
+0607,2006-07-08,,Kayserispor,Intertoto,wikipedia,,H,Sopron,,,,played,wiki:2006_UEFA_Intertoto_Cup
+0607,2006-07-15,,Kayserispor,Intertoto,wikipedia,,A,AEL,,,,played,wiki:2006_UEFA_Intertoto_Cup
+0607,2006-07-22,,Kayserispor,Intertoto,wikipedia,,H,AEL,,,,played,wiki:2006_UEFA_Intertoto_Cup
+0607,2006-08-10,,Kayserispor,UEFA Cup,wikipedia,,A,Tirana,,,,played,wiki:2006_07_UEFA_Cup_qualifying_rounds
+0607,2006-08-10,,Trabzonspor,UEFA Cup,wikipedia,,A,APOEL,,,,played,wiki:2006_07_UEFA_Cup_qualifying_rounds
+0607,2006-08-24,,Kayserispor,UEFA Cup,wikipedia,,H,Tirana,,,,played,wiki:2006_07_UEFA_Cup_qualifying_rounds
+0607,2006-08-24,,Trabzonspor,UEFA Cup,wikipedia,,H,APOEL,,,,played,wiki:2006_07_UEFA_Cup_qualifying_rounds
+0607,2006-09-14,,Besiktas,UEFA Cup,wikipedia,,H,CSKA Sofia,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-14,,Fenerbahce,UEFA Cup,wikipedia,,H,Randers,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-14,,Kayserispor,UEFA Cup,wikipedia,,A,AZ,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-14,,Trabzonspor,UEFA Cup,wikipedia,,H,Osasuna,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-28,,Besiktas,UEFA Cup,wikipedia,,A,CSKA Sofia,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-28,,Fenerbahce,UEFA Cup,wikipedia,,A,Randers,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-28,,Kayserispor,UEFA Cup,wikipedia,,H,AZ,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-09-28,,Trabzonspor,UEFA Cup,wikipedia,,A,Osasuna,,,,played,wiki:2006_07_UEFA_Cup_first_round
+0607,2006-10-19,,Besiktas,UEFA Cup,wikipedia,,H,Tottenham Hotspur,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-10-19,,Fenerbahce,UEFA Cup,wikipedia,,A,Newcastle United,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-11-02,,Besiktas,UEFA Cup,wikipedia,,A,Dinamo București,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-11-23,,Fenerbahce,UEFA Cup,wikipedia,,H,Palermo,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-11-29,,Besiktas,UEFA Cup,wikipedia,,H,Club Brugge,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-11-30,,Fenerbahce,UEFA Cup,wikipedia,,A,Celta Vigo,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-12-13,,Fenerbahce,UEFA Cup,wikipedia,,H,Eintracht Frankfurt,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2006-12-14,,Besiktas,UEFA Cup,wikipedia,,A,Bayer Leverkusen,,,,played,wiki:2006_07_UEFA_Cup_group_stage
+0607,2007-02-14,,Fenerbahce,UEFA Cup,wikipedia,,H,AZ,,,,played,wiki:2006_07_UEFA_Cup_knockout_stage
+0607,2007-02-22,,Fenerbahce,UEFA Cup,wikipedia,,A,AZ,,,,played,wiki:2006_07_UEFA_Cup_knockout_stage
+0708,2007-07-08,,Trabzonspor,Intertoto,wikipedia,,H,Vllaznia,,,,played,wiki:2007_UEFA_Intertoto_Cup
+0708,2007-07-14,,Trabzonspor,Intertoto,wikipedia,,A,Vllaznia,,,,played,wiki:2007_UEFA_Intertoto_Cup
+0708,2007-07-21,,Trabzonspor,Intertoto,wikipedia,,A,Oțelul Galați,,,,played,wiki:2007_UEFA_Intertoto_Cup
+0708,2007-07-28,,Trabzonspor,Intertoto,wikipedia,,H,Oțelul Galați,,,,played,wiki:2007_UEFA_Intertoto_Cup
+0708,2007-08-16,,Galatasaray,UEFA Cup,wikipedia,,A,Slaven Belupo,,,,played,wiki:2007_08_UEFA_Cup_qualifying_rounds
+0708,2007-08-30,,Galatasaray,UEFA Cup,wikipedia,,H,Slaven Belupo,,,,played,wiki:2007_08_UEFA_Cup_qualifying_rounds
+0708,2007-09-20,,Galatasaray,UEFA Cup,wikipedia,,A,Sion,,,,played,wiki:2007_08_UEFA_Cup_first_round
+0708,2007-10-04,,Galatasaray,UEFA Cup,wikipedia,,H,Sion,,,,played,wiki:2007_08_UEFA_Cup_first_round
+0708,2007-10-25,,Galatasaray,UEFA Cup,wikipedia,,A,Bordeaux,,,,played,wiki:2007_08_UEFA_Cup_group_stage
+0708,2007-11-08,,Galatasaray,UEFA Cup,wikipedia,,H,Helsingborgs IF,,,,played,wiki:2007_08_UEFA_Cup_group_stage
+0708,2007-11-29,,Galatasaray,UEFA Cup,wikipedia,,A,Panionios,,,,played,wiki:2007_08_UEFA_Cup_group_stage
+0708,2007-12-19,,Galatasaray,UEFA Cup,wikipedia,,H,Austria Wien,,,,played,wiki:2007_08_UEFA_Cup_group_stage
+0708,2008-02-13,,Galatasaray,UEFA Cup,wikipedia,,H,Bayer Leverkusen,,,,played,wiki:2007_08_UEFA_Cup_knockout_stage
+0708,2008-02-21,,Galatasaray,UEFA Cup,wikipedia,,A,Bayer Leverkusen,,,,played,wiki:2007_08_UEFA_Cup_knockout_stage
+0809,2008-07-05,,Sivasspor,Intertoto,wikipedia,,A,Grbalj,,,,played,wiki:2008_UEFA_Intertoto_Cup
+0809,2008-07-13,,Sivasspor,Intertoto,wikipedia,,H,Grbalj,,,,played,wiki:2008_UEFA_Intertoto_Cup
+0809,2008-07-20,,Sivasspor,Intertoto,wikipedia,,H,Braga,,,,played,wiki:2008_UEFA_Intertoto_Cup
+0809,2008-07-26,,Sivasspor,Intertoto,wikipedia,,A,Braga,,,,played,wiki:2008_UEFA_Intertoto_Cup
+0809,2008-08-14,,Besiktas,UEFA Cup,wikipedia,,A,Široki Brijeg,,,,played,wiki:2008_09_UEFA_Cup_qualifying_rounds
+0809,2008-08-28,,Besiktas,UEFA Cup,wikipedia,,H,Široki Brijeg,,,,played,wiki:2008_09_UEFA_Cup_qualifying_rounds
+0809,2008-09-18,,Besiktas,UEFA Cup,wikipedia,,H,Metalist Kharkiv,,,,played,wiki:2008_09_UEFA_Cup_first_round
+0809,2008-09-18,,Galatasaray,UEFA Cup,wikipedia,,A,Bellinzona,,,,played,wiki:2008_09_UEFA_Cup_first_round
+0809,2008-09-18,,Kayserispor,UEFA Cup,wikipedia,,H,Paris Saint-Germain,,,,played,wiki:2008_09_UEFA_Cup_first_round
+0809,2008-10-02,,Besiktas,UEFA Cup,wikipedia,,A,Metalist Kharkiv,,,,played,wiki:2008_09_UEFA_Cup_first_round
+0809,2008-10-02,,Galatasaray,UEFA Cup,wikipedia,,H,Bellinzona,,,,played,wiki:2008_09_UEFA_Cup_first_round
+0809,2008-10-02,,Kayserispor,UEFA Cup,wikipedia,,A,Paris Saint-Germain,,,,played,wiki:2008_09_UEFA_Cup_first_round
+0809,2008-10-23,,Galatasaray,UEFA Cup,wikipedia,,H,Olympiacos,,,,played,wiki:2008_09_UEFA_Cup_group_stage
+0809,2008-11-06,,Galatasaray,UEFA Cup,wikipedia,,A,Benfica,,,,played,wiki:2008_09_UEFA_Cup_group_stage
+0809,2008-11-27,,Galatasaray,UEFA Cup,wikipedia,,H,Metalist Kharkiv,,,,played,wiki:2008_09_UEFA_Cup_group_stage
+0809,2008-12-03,,Galatasaray,UEFA Cup,wikipedia,,A,Hertha BSC,,,,played,wiki:2008_09_UEFA_Cup_group_stage
+0809,2009-02-18,,Galatasaray,UEFA Cup,wikipedia,,A,Bordeaux,,,,played,wiki:2008_09_UEFA_Cup_knockout_stage
+0809,2009-02-26,,Galatasaray,UEFA Cup,wikipedia,,H,Bordeaux,,,,played,wiki:2008_09_UEFA_Cup_knockout_stage
+0809,2009-03-12,,Galatasaray,UEFA Cup,wikipedia,,A,Hamburger SV,,,,played,wiki:2008_09_UEFA_Cup_knockout_stage
+0809,2009-03-19,,Galatasaray,UEFA Cup,wikipedia,,H,Hamburger SV,,,,played,wiki:2008_09_UEFA_Cup_knockout_stage

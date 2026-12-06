@@ -1,0 +1,109 @@
+Hafta,Tarih,Ev Sahibi,Deplasman,Hakem,Ev Gol,Dep Gol,Ev Sarı Kart,Ev Kırmızı Kart,Dep Sarı Kart,Dep Kırmızı Kart,Not
+1,2026-08-14,Galatasaray,Çorum FK,Batuhan Kolak,2,2,1,0,0,1,
+1,2026-08-15,Konyaspor,Çaykur Rizespor,Cihan Aydın,0,1,1,0,4,0,
+1,2026-08-15,Kasımpaşa SK,Trabzonspor,Gürcan Hasova,1,1,2,0,0,0,
+1,2026-08-15,Gaziantep FK,Alanyaspor,Yasin Kol,1,1,2,0,3,0,TFF: Gaziantep 2 sarı (eski dosyada 3)
+1,2026-08-15,Gençlerbirliği,Fenerbahçe,Oğuzhan Aksu,2,1,0,0,1,0,
+1,2026-08-16,İstanbul Başakşehir,Kocaelispor,Mehmet Türkmen,2,0,2,0,2,0,
+1,2026-08-16,Amed SK,Erzurumspor FK,Halil Umut Meler,3,0,1,0,0,0,
+1,2026-08-16,Beşiktaş,Eyüpspor,Oğuzhan Çakır,1,0,2,0,2,1,Eyüp: 2. sarıdan kırmızı
+1,2026-08-17,Samsunspor,Göztepe,Kadir Sağlam,3,3,1,0,4,0,
+2,2026-08-21,Erzurumspor FK,Galatasaray,Çağdaş Altay,0,4,1,0,0,0,
+2,2026-08-22,Çaykur Rizespor,Samsunspor,Ömer Faruk Turtay,0,2,1,0,1,0,
+2,2026-08-22,Fenerbahçe,Konyaspor,Atilla Karaoğlan,4,2,0,0,3,0,
+2,2026-08-22,Çorum FK,Kasımpaşa SK,Fatih Tokail,0,1,0,0,3,0,
+2,2026-08-23,Eyüpspor,Gaziantep FK,Reşat Onur Coşkunses,0,1,0,0,1,1,
+2,2026-08-23,Trabzonspor,İstanbul Başakşehir,Ali Şansalan,2,1,3,0,5,0,
+2,2026-08-23,Alanyaspor,Beşiktaş,Adnan Deniz Kayatepe,1,0,0,0,0,0,Kartsız maç — 3 kaynakta kart yok (düşük güven)
+2,2026-08-23,Göztepe,Gençlerbirliği,Batuhan Kolak,0,1,1,0,2,0,
+2,2026-08-24,Kocaelispor,Amed SK,Ümit Öztürk,2,0,0,0,2,0,TFF sayfası eksik; DHA künyesi
+3,2026-08-28,Gençlerbirliği,Erzurumspor FK,Ümit Öztürk,1,1,3,0,2,0,
+3,2026-08-29,Gaziantep FK,Çaykur Rizespor,Batuhan Kolak,1,2,1,0,2,0,
+3,2026-08-29,Galatasaray,Göztepe,Mehmet Türkmen,3,2,2,0,2,0,
+3,2026-08-29,Konyaspor,Kocaelispor,Gürcan Hasova,1,2,1,1,3,0,
+3,2026-08-30,Eyüpspor,Alanyaspor,Cihan Aydın,2,1,3,0,1,0,
+3,2026-08-30,İstanbul Başakşehir,Kasımpaşa SK,Halil Umut Meler,1,1,3,0,1,0,
+3,2026-08-30,Samsunspor,Fenerbahçe,Yasin Kol,0,2,0,0,1,0,
+3,2026-08-31,Amed SK,Trabzonspor,Atilla Karaoğlan,2,1,5,0,2,0,DHA künyesi (TD sarısı hariç)
+3,2026-08-31,Beşiktaş,Çorum FK,Çağdaş Altay,6,2,2,0,3,0,
+4,2026-09-04,İstanbul Başakşehir,Galatasaray,Kadir Sağlam,2,3,2,1,4,0,
+4,2026-09-05,Erzurumspor FK,Konyaspor,Yasin Kol,1,0,1,0,4,0,
+4,2026-09-05,Fenerbahçe,Beşiktaş,Halil Umut Meler,1,2,4,0,3,0,
+4,2026-09-06,Kocaelispor,Samsunspor,Reşat Onur Coşkunses,1,0,1,0,0,0,
+4,2026-09-06,Çorum FK,Eyüpspor,Davut Dakul Çelik,3,0,1,0,2,0,
+4,2026-09-06,Trabzonspor,Gençlerbirliği,Çağdaş Altay,5,0,3,0,1,0,
+4,2026-09-06,Kasımpaşa SK,Amed SK,Oğuzhan Çakır,2,2,5,0,2,0,
+4,2026-09-07,Göztepe,Gaziantep FK,Ümit Öztürk,2,4,3,1,2,0,
+4,2026-09-07,Çaykur Rizespor,Alanyaspor,Abdullah Buğra Taşkınsoy,0,1,1,0,1,0,
+5,2026-09-11,Beşiktaş,Erzurumspor FK,Gürcan Hasova,3,0,2,0,0,0,DHA/İHA künyesi
+5,2026-09-12,Samsunspor,Çorum FK,Ali Şansalan,1,5,0,0,3,0,DHA künyesi
+5,2026-09-12,Eyüpspor,Çaykur Rizespor,Oğuzhan Aksu,0,2,0,0,3,1,
+5,2026-09-12,Alanyaspor,Göztepe,Ozan Ergün,2,2,1,0,1,0,DHA künyesi (TD sarısı hariç)
+5,2026-09-12,Konyaspor,Trabzonspor,Reşat Onur Coşkunses,1,0,3,0,3,0,DHA künyesi
+5,2026-09-13,Gençlerbirliği,Kasımpaşa SK,Yasin Kol,1,2,3,0,3,0,
+5,2026-09-13,Amed SK,İstanbul Başakşehir,Cihan Aydın,5,0,1,0,2,0,İHA künyesi
+5,2026-09-13,Galatasaray,Kocaelispor,Atilla Karaoğlan,1,0,3,0,1,0,beIN künyesi
+5,2026-09-14,Gaziantep FK,Fenerbahçe,Mehmet Türkmen,0,0,3,0,2,0,DHA künyesi
+6,2026-09-18,Kasımpaşa SK,Konyaspor,Davut Dakul Çelik,0,0,3,0,4,0,beIN (TD sarısı hariç)
+6,2026-09-19,Trabzonspor,Galatasaray,Batuhan Kolak,4,0,4,0,1,1,DHA (Okan Buruk kırmızısı hariç)
+6,2026-09-19,İstanbul Başakşehir,Gençlerbirliği,Atilla Karaoğlan,4,0,2,0,1,0,beIN künyesi
+6,2026-09-19,Kocaelispor,Gaziantep FK,Halil Umut Meler,2,0,1,0,2,0,İHA künyesi
+6,2026-09-19,Çorum FK,Alanyaspor,Alper Akarsu,1,2,5,0,0,0,DHA künyesi
+6,2026-09-20,Göztepe,Çaykur Rizespor,Oğuzhan Çakır,2,2,5,0,1,0,İHA künyesi
+6,2026-09-20,Fenerbahçe,Eyüpspor,Kadir Sağlam,8,0,1,0,1,0,beIN künyesi
+6,2026-09-20,Amed SK,Beşiktaş,Ali Şansalan,3,2,7,1,5,0,Amed: 2. sarıdan kırmızı
+6,2026-09-20,Erzurumspor FK,Samsunspor,Abdullah Buğra Taşkınsoy,1,0,3,0,2,0,DHA künyesi
+7,2026-10-09,Galatasaray,Kasımpaşa SK,Halil Umut Meler,3,1,2,1,4,0,
+7,2026-10-10,Alanyaspor,Erzurumspor FK,Davut Dakul Çelik,0,0,3,0,3,0,
+7,2026-10-10,Gençlerbirliği,Amed SK,Ümit Öztürk,2,2,4,0,4,0,
+7,2026-10-10,Samsunspor,Trabzonspor,Oğuzhan Çakır,0,3,2,0,0,1,
+7,2026-10-10,Çaykur Rizespor,Fenerbahçe,Ozan Ergün,0,3,0,0,0,0,Kartsız maç — yalnız TFF (düşük güven)
+7,2026-10-11,Beşiktaş,Kocaelispor,Abdullah Buğra Taşkınsoy,2,1,1,0,2,0,
+7,2026-10-11,Gaziantep FK,Çorum FK,Gürcan Hasova,0,3,2,0,3,0,
+7,2026-10-11,Konyaspor,İstanbul Başakşehir,Batuhan Kolak,0,0,0,0,0,0,Kartsız maç — yalnız TFF (düşük güven)
+7,2026-10-12,Eyüpspor,Göztepe,Atilla Karaoğlan,0,4,2,1,2,0,
+8,2026-10-16,Çorum FK,Çaykur Rizespor,Davut Dakul Çelik,2,1,3,0,3,0,
+8,2026-10-17,Amed SK,Konyaspor,Ozan Ergün,1,0,1,0,3,0,
+8,2026-10-17,Erzurumspor FK,Eyüpspor,Erdem Mertoğlu,2,0,0,0,1,0,
+8,2026-10-17,Fenerbahçe,Alanyaspor,Çağdaş Altay,3,0,1,0,0,0,
+8,2026-10-17,Gençlerbirliği,Galatasaray,Reşat Onur Coşkunses,0,1,0,0,1,0,
+8,2026-10-18,Kasımpaşa SK,Samsunspor,Fatih Tokail,4,1,1,0,2,0,
+8,2026-10-18,Kocaelispor,Göztepe,Alper Akarsu,1,2,2,0,2,0,
+8,2026-10-18,İstanbul Başakşehir,Gaziantep FK,Alpaslan Şen,2,1,4,0,4,0,
+8,2026-10-19,Trabzonspor,Beşiktaş,Cihan Aydın,2,0,1,0,4,0,
+9,2026-10-23,Alanyaspor,Kocaelispor,Ali Şansalan,1,2,3,0,4,0,
+9,2026-10-24,Eyüpspor,Kasımpaşa SK,Alper Akarsu,0,1,0,0,2,0,
+9,2026-10-24,Gaziantep FK,Erzurumspor FK,Melek Dakan,1,3,2,0,0,0,
+9,2026-10-24,Samsunspor,Amed SK,Kadir Sağlam,1,2,4,1,4,1,2. sarıdan kırmızı var (TFF: Çift Sarı Kart)
+9,2026-10-25,Göztepe,Çorum FK,Mehmet Türkmen,2,0,1,0,1,0,
+9,2026-10-25,Konyaspor,Gençlerbirliği,Oğuzhan Çakır,2,0,1,0,3,0,
+9,2026-10-26,Beşiktaş,İstanbul Başakşehir,Ümit Öztürk,2,0,1,0,2,0,
+9,2026-10-26,Galatasaray,Fenerbahçe,Atilla Karaoğlan,2,1,3,1,5,1,
+9,2026-10-26,Çaykur Rizespor,Trabzonspor,Halil Umut Meler,3,4,2,0,2,0,
+10,2026-10-30,Konyaspor,Galatasaray,Cihan Aydın,0,4,2,0,1,0,
+10,2026-10-31,Erzurumspor FK,Çorum FK,Kadir Sağlam,1,3,2,0,1,0,
+10,2026-10-31,Fenerbahçe,Göztepe,Oğuzhan Çakır,1,2,2,0,4,0,
+10,2026-10-31,Kocaelispor,Çaykur Rizespor,Batuhan Kolak,0,0,4,0,3,0,
+10,2026-11-01,Amed SK,Eyüpspor,Alpaslan Şen,5,1,0,1,1,0,
+10,2026-11-01,Kasımpaşa SK,Beşiktaş,Reşat Onur Coşkunses,2,2,1,0,2,0,
+10,2026-11-01,Trabzonspor,Gaziantep FK,Abdullah Buğra Taşkınsoy,2,0,0,0,1,0,
+10,2026-11-01,İstanbul Başakşehir,Samsunspor,Ozan Ergün,5,2,0,0,2,0,
+10,2026-11-02,Gençlerbirliği,Alanyaspor,Fatih Tokail,5,0,1,0,3,0,
+11,2026-11-06,Gaziantep FK,Kasımpaşa SK,Ümit Öztürk,0,2,1,0,2,0,
+11,2026-11-07,Eyüpspor,Kocaelispor,Melek Dakan,0,2,1,0,3,0,
+11,2026-11-07,Galatasaray,Amed SK,Halil Umut Meler,4,3,0,0,3,0,
+11,2026-11-07,Göztepe,İstanbul Başakşehir,Çağdaş Altay,1,2,2,0,2,0,
+11,2026-11-07,Samsunspor,Konyaspor,Gürcan Hasova,1,0,3,0,2,0,
+11,2026-11-08,Alanyaspor,Trabzonspor,Oğuzhan Çakır,0,2,1,0,1,0,
+11,2026-11-08,Beşiktaş,Gençlerbirliği,Atilla Karaoğlan,3,0,3,0,2,1,2. sarıdan kırmızı var (TFF: Çift Sarı Kart)
+11,2026-11-08,Çaykur Rizespor,Erzurumspor FK,Direnç Tonusluoğlu,2,1,0,0,3,0,
+11,2026-11-08,Çorum FK,Fenerbahçe,Abdullah Buğra Taşkınsoy,0,5,1,0,1,0,
+12,2026-11-21,Amed SK,Çaykur Rizespor,Ümit Öztürk,0,2,2,0,5,0,
+12,2026-11-21,Galatasaray,Samsunspor,Ali Şansalan,2,1,2,0,1,0,
+12,2026-11-21,Gençlerbirliği,Gaziantep FK,Halil Umut Meler,1,0,1,0,2,0,
+12,2026-11-21,Kocaelispor,Fenerbahçe,Kadir Sağlam,2,2,4,0,6,0,
+12,2026-11-22,Erzurumspor FK,Göztepe,Alper Akarsu,0,1,2,0,1,0,
+12,2026-11-22,Kasımpaşa SK,Alanyaspor,Davut Dakul Çelik,2,1,5,0,2,0,
+12,2026-11-22,Konyaspor,Beşiktaş,Çağdaş Altay,2,4,1,0,3,0,
+12,2026-11-22,Trabzonspor,Eyüpspor,Gürcan Hasova,1,0,0,0,2,0,
+12,2026-11-23,İstanbul Başakşehir,Çorum FK,Direnç Tonusluoğlu,4,2,0,0,3,0,

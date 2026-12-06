@@ -1,0 +1,23 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+0708,2007-08-01,2007-08-01T18:00Z,Besiktas,UCL,uefa.champions,Qualifying Second Round,H,Sheriff Tiraspol,1,0,W,played,223126
+0708,2007-08-08,2007-08-08T17:00Z,Besiktas,UCL,uefa.champions,Qualifying Second Round,A,Sheriff Tiraspol,3,0,W,played,223235
+0708,2007-08-15,2007-08-15T18:15Z,Besiktas,UCL,uefa.champions,Qualifying Third Round,A,FC Zürich,1,1,D,played,226763
+0708,2007-08-15,2007-08-15T18:00Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,H,Anderlecht,1,0,W,played,224288
+0708,2007-08-29,2007-08-29T17:15Z,Besiktas,UCL,uefa.champions,Qualifying Third Round,H,FC Zürich,2,0,W,played,226768
+0708,2007-08-29,2007-08-29T18:30Z,Fenerbahce,UCL,uefa.champions,Qualifying Third Round,A,Anderlecht,2,0,W,played,224305
+0708,2007-09-18,2007-09-18T18:45Z,Besiktas,UCL,uefa.champions,Group Stage,A,Marseille,0,2,L,played,228749
+0708,2007-09-19,2007-09-19T18:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,H,Internazionale,1,0,W,played,228762
+0708,2007-10-02,2007-10-02T16:30Z,Fenerbahce,UCL,uefa.champions,Group Stage,A,CSKA Moscow,2,2,D,played,228770
+0708,2007-10-03,2007-10-03T18:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,FC Porto,0,1,L,played,228773
+0708,2007-10-23,2007-10-23T18:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,A,PSV Eindhoven,0,0,D,played,228791
+0708,2007-10-24,2007-10-24T18:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,Liverpool,2,1,W,played,228797
+0708,2007-11-06,2007-11-06T19:45Z,Besiktas,UCL,uefa.champions,Group Stage,A,Liverpool,0,8,L,played,228811
+0708,2007-11-07,2007-11-07T19:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,H,PSV Eindhoven,2,0,W,played,228832
+0708,2007-11-27,2007-11-27T19:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,A,Internazionale,0,3,L,played,228842
+0708,2007-11-28,2007-11-28T19:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,Marseille,2,1,W,played,228823
+0708,2007-12-11,2007-12-11T19:45Z,Besiktas,UCL,uefa.champions,Group Stage,A,FC Porto,0,2,L,played,228775
+0708,2007-12-12,2007-12-12T19:45Z,Fenerbahce,UCL,uefa.champions,Group Stage,H,CSKA Moscow,3,1,W,played,228810
+0708,2008-02-20,2008-02-20T19:45Z,Fenerbahce,UCL,uefa.champions,Round of 16,H,Sevilla,3,2,W,played,233733
+0708,2008-03-04,2008-03-04T19:45Z,Fenerbahce,UCL,uefa.champions,Round of 16,A,Sevilla,2,3,L,played,233737
+0708,2008-04-02,2008-04-02T18:45Z,Fenerbahce,UCL,uefa.champions,Quarter-finals,H,Chelsea,2,1,W,played,238306
+0708,2008-04-08,2008-04-08T18:45Z,Fenerbahce,UCL,uefa.champions,Quarter-finals,A,Chelsea,0,2,L,played,238332

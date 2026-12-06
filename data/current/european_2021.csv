@@ -1,0 +1,19 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+2021,2020-08-25,2020-08-25T18:00Z,Besiktas,UCL qual,uefa.champions_qual,Second Round,A,PAOK,1,3,L,played,577255
+2021,2020-09-17,2020-09-17T16:00Z,Galatasaray,UEL qual,uefa.europa_qual,Second Round,A,Neftchi,3,1,W,played,581787
+2021,2020-09-24,2020-09-24T17:00Z,Alanyaspor,UEL qual,uefa.europa_qual,Third Round,A,Rosenborg,0,1,L,played,585202
+2021,2020-09-24,2020-09-24T17:00Z,Besiktas,UEL qual,uefa.europa_qual,Third Round,H,Rio Ave,1,1,D,played,585210
+2021,2020-09-24,2020-09-24T18:00Z,Galatasaray,UEL qual,uefa.europa_qual,Third Round,H,Hajduk Split,2,0,W,played,585196
+2021,2020-10-01,2020-10-01T18:45Z,Galatasaray,UEL qual,uefa.europa_qual,Playoff,A,Rangers,1,2,L,played,585671
+2021,2020-10-20,2020-10-20T19:00Z,Buyuksehyr,UCL,uefa.champions,Group Stage,A,RB Leipzig,0,2,L,played,585850
+2021,2020-10-22,2020-10-22T19:00Z,Sivasspor,UEL,uefa.europa,Group Stage,A,Villarreal,3,5,L,played,585985
+2021,2020-10-28,2020-10-28T17:55Z,Buyuksehyr,UCL,uefa.champions,Group Stage,H,Paris Saint-Germain,0,2,L,played,585830
+2021,2020-10-29,2020-10-29T17:55Z,Sivasspor,UEL,uefa.europa,Group Stage,H,Maccabi Tel-Aviv,1,2,L,played,585970
+2021,2020-11-04,2020-11-04T17:55Z,Buyuksehyr,UCL,uefa.champions,Group Stage,H,Manchester United,2,1,W,played,585814
+2021,2020-11-05,2020-11-05T17:55Z,Sivasspor,UEL,uefa.europa,Group Stage,H,FK Qarabag,2,0,W,played,585944
+2021,2020-11-24,2020-11-24T20:00Z,Buyuksehyr,UCL,uefa.champions,Group Stage,A,Manchester United,1,4,L,played,585802
+2021,2020-11-26,2020-11-26T17:55Z,Sivasspor,UEL,uefa.europa,Group Stage,A,FK Qarabag,3,2,W,played,585925
+2021,2020-12-02,2020-12-02T17:55Z,Buyuksehyr,UCL,uefa.champions,Group Stage,H,RB Leipzig,3,4,L,played,585781
+2021,2020-12-03,2020-12-03T17:55Z,Sivasspor,UEL,uefa.europa,Group Stage,H,Villarreal,0,1,L,played,585903
+2021,2020-12-09,2020-12-09T17:55Z,Buyuksehyr,UCL,uefa.champions,Group Stage,A,Paris Saint-Germain,1,5,L,played,585769
+2021,2020-12-10,2020-12-10T20:00Z,Sivasspor,UEL,uefa.europa,Group Stage,A,Maccabi Tel-Aviv,0,1,L,played,585867

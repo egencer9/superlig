@@ -1,0 +1,32 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+1112,2011-07-14,2011-07-14T17:00Z,Gaziantepspor,UEL,uefa.europa,Second Qualifying Round,A,Minsk,1,1,D,played,324787
+1112,2011-07-21,2011-07-21T18:00Z,Gaziantepspor,UEL,uefa.europa,Second Qualifying Round,H,Minsk,4,1,W,played,324817
+1112,2011-07-27,2011-07-27T18:45Z,Trabzonspor,UCL,uefa.champions,Qualifying Third Round,A,Benfica,0,2,L,played,325779
+1112,2011-07-28,2011-07-28T17:30Z,Bursaspor,UEL,uefa.europa,Third Qualifying Round,H,Gomel,2,1,W,played,326634
+1112,2011-07-28,2011-07-28T18:00Z,Gaziantepspor,UEL,uefa.europa,Third Qualifying Round,H,Legia Warsaw,0,1,L,played,326643
+1112,2011-08-03,2011-08-03T18:45Z,Trabzonspor,UCL,uefa.champions,Qualifying Third Round,H,Benfica,1,1,D,played,325537
+1112,2011-08-04,2011-08-04T17:00Z,Bursaspor,UEL,uefa.europa,Third Qualifying Round,A,Gomel,3,1,W,played,326668
+1112,2011-08-04,2011-08-04T17:00Z,Gaziantepspor,UEL,uefa.europa,Third Qualifying Round,A,Legia Warsaw,0,0,D,played,326671
+1112,2011-08-18,2011-08-18T18:00Z,Besiktas,UEL,uefa.europa,Play-off Round,H,Alania Vladikavkaz,3,0,W,played,327649
+1112,2011-08-18,2011-08-18T18:00Z,Bursaspor,UEL,uefa.europa,Play-off Round,H,Anderlecht,1,2,L,played,327617
+1112,2011-08-18,2011-08-18T19:00Z,Trabzonspor,UEL,uefa.europa,Play-off Round,A,Athletic Club,0,0,D,played,328077
+1112,2011-08-25,2011-08-25T17:00Z,Besiktas,UEL,uefa.europa,Play-off Round,A,Alania Vladikavkaz,0,2,L,played,327650
+1112,2011-08-25,2011-08-25T18:30Z,Bursaspor,UEL,uefa.europa,Play-off Round,A,Anderlecht,2,2,D,played,327653
+1112,2011-09-14,2011-09-14T18:45Z,Trabzonspor,UCL,uefa.champions,Group Stage,A,Internazionale,1,0,W,played,331187
+1112,2011-09-15,2011-09-15T17:00Z,Besiktas,UEL,uefa.europa,2011 First Round,H,Maccabi Tel-Aviv,5,1,W,played,332023
+1112,2011-09-27,2011-09-27T18:45Z,Trabzonspor,UCL,uefa.champions,Group Stage,H,Lille,1,1,D,played,331218
+1112,2011-09-29,2011-09-29T19:05Z,Besiktas,UEL,uefa.europa,2011 First Round,A,Stoke City,1,2,L,played,332096
+1112,2011-10-18,2011-10-18T16:00Z,Trabzonspor,UCL,uefa.champions,Group Stage,A,CSKA Moscow,0,3,L,played,331211
+1112,2011-10-20,2011-10-20T19:05Z,Besiktas,UEL,uefa.europa,2011 First Round,A,Dynamo Kyiv,0,1,L,played,332098
+1112,2011-11-02,2011-11-02T19:45Z,Trabzonspor,UCL,uefa.champions,Group Stage,H,CSKA Moscow,0,0,D,played,331202
+1112,2011-11-03,2011-11-03T18:00Z,Besiktas,UEL,uefa.europa,2011 First Round,H,Dynamo Kyiv,1,0,W,played,332109
+1112,2011-11-22,2011-11-22T19:45Z,Trabzonspor,UCL,uefa.champions,Group Stage,H,Internazionale,1,1,D,played,331254
+1112,2011-12-01,2011-12-01T20:05Z,Besiktas,UEL,uefa.europa,2011 First Round,A,Maccabi Tel-Aviv,3,2,W,played,332141
+1112,2011-12-07,2011-12-07T19:45Z,Trabzonspor,UCL,uefa.champions,Group Stage,A,Lille,0,0,D,played,331250
+1112,2011-12-14,2011-12-14T18:00Z,Besiktas,UEL,uefa.europa,2011 First Round,H,Stoke City,3,1,W,played,332165
+1112,2012-02-14,2012-02-14T17:30Z,Besiktas,UEL,uefa.europa,Second Round,A,Braga,2,0,W,played,334913
+1112,2012-02-16,2012-02-16T20:05Z,Trabzonspor,UEL,uefa.europa,Second Round,H,PSV Eindhoven,1,2,L,played,334858
+1112,2012-02-23,2012-02-23T20:05Z,Besiktas,UEL,uefa.europa,Second Round,H,Braga,0,1,L,played,334872
+1112,2012-02-23,2012-02-23T18:00Z,Trabzonspor,UEL,uefa.europa,Second Round,A,PSV Eindhoven,1,4,L,played,334874
+1112,2012-03-08,2012-03-08T18:00Z,Besiktas,UEL,uefa.europa,Third Round,A,Atlético Madrid,1,3,L,played,339809
+1112,2012-03-15,2012-03-15T20:05Z,Besiktas,UEL,uefa.europa,Third Round,H,Atlético Madrid,0,3,L,played,339816

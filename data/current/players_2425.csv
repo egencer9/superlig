@@ -1,0 +1,447 @@
+season,team,player_id,name,position,jersey,age,nationality,status,injury,apps,sub_ins,goals,assists,shots,shots_on_target,yellow,red,fouls_committed,fouls_suffered,saves,goals_conceded
+2425,Alanyaspor,202714,Sergio Córdova,F,9,29,Venezuela,active,,35,4,9,3,58,16,3,0,27,58,0,39
+2425,Alanyaspor,153939,Ertugrul Taskiran,G,1,37,Türkiye,active,,34,0,0,0,0,0,5,0,2,11,102,48
+2425,Alanyaspor,202173,Fidan Aliti,D,5,33,Kosovo,active,,34,0,1,0,20,3,9,0,52,46,0,45
+2425,Alanyaspor,297014,Gaïus Makouta,M,42,29,Congo,active,,34,8,1,2,28,6,4,0,26,55,0,36
+2425,Alanyaspor,227887,Nicolas Janvier,M,17,28,France,active,,34,12,1,4,38,9,5,0,26,7,0,24
+2425,Alanyaspor,212334,Florent Hadergjonaj,D,94,32,Kosovo,active,,33,2,4,5,21,9,4,0,12,22,0,44
+2425,Alanyaspor,308850,Yusuf Ozdemir,M,88,25,Türkiye,active,,33,2,5,2,24,11,8,1,43,39,0,44
+2425,Alanyaspor,324561,Nuno Lima,D,3,25,Portugal,active,,32,4,2,0,15,4,12,0,26,14,0,36
+2425,Alanyaspor,198346,Richard,M,25,32,Brazil,active,,32,2,1,3,22,4,12,0,48,30,0,44
+2425,Alanyaspor,240187,Efecan Karaca,M,7,37,Türkiye,active,,31,9,0,0,12,4,5,0,27,30,0,32
+2425,Alanyaspor,236628,Hwang Ui-Jo,F,16,34,South Korea,active,,30,14,7,1,44,13,5,0,8,22,0,19
+2425,Alanyaspor,240971,Fatih Aksoy,D,20,29,Türkiye,active,,25,5,0,0,14,3,4,0,32,25,0,30
+2425,Alanyaspor,188962,Jure Balkovec,D,29,32,Slovenia,active,,25,5,1,2,21,7,5,0,14,16,0,29
+2425,Alanyaspor,170327,Tonny Vilhena,M,52,31,Netherlands,active,,14,4,2,1,13,6,2,0,18,20,0,17
+2425,Alanyaspor,290205,Enes Keskin,M,8,25,Türkiye,active,,11,5,1,0,3,3,3,0,10,13,0,4
+2425,Alanyaspor,189717,Andraz Sporar,F,10,32,Slovenia,active,,10,3,3,0,16,9,0,0,9,16,0,15
+2425,Alanyaspor,392055,Arda Usluoglu,F,15,20,,active,,7,6,1,0,7,2,0,0,4,0,0,0
+2425,Alanyaspor,304434,Buluthan Bulut,M,21,24,Türkiye,active,,7,6,0,0,1,0,0,0,0,2,0,1
+2425,Alanyaspor,324707,Yusuf Karagoz,G,99,27,Türkiye,active,,2,0,0,0,0,0,0,0,0,0,3,2
+2425,Alanyaspor,400057,Batuhan Yavuz,D,2,21,Türkiye,active,,1,0,0,0,0,0,0,0,1,1,0,0
+2425,Alanyaspor,387503,Mert Bayram,G,23,21,Türkiye,active,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,365762,Umut Mert Toy,D,4,22,,inactive,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,400955,Yusuf Karademir,M,38,18,Türkiye,active,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,403712,&#304;Slam Ayd&#305;N,F,14,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,404759,Ekin Ciftci,D,89,18,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,367461,Eren Altintas,M,26,22,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,398494,Hamza Koçer,G,45,18,,inactive,,,,,,,,,,,,,
+2425,Alanyaspor,399023,Hüseyin Sen,F,35,17,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,379186,Muhammet Ali Apaydin,M,30,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,397415,Nejdet Bilin,D,44,19,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,399595,Omer Karslioglu,D,46,18,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,399596,Taha Celik,M,47,17,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Alanyaspor,400954,Tunahan Kirli,G,43,18,,inactive,,,,,,,,,,,,,
+2425,Besiktas,192421,Rafa Silva,M,27,33,Portugal,active,,35,0,12,5,89,43,5,0,15,64,0,34
+2425,Besiktas,256603,Gedson Fernandes,M,83,27,Portugal,active,,34,0,7,0,52,17,2,1,44,77,0,32
+2425,Besiktas,124880,Mert Günok,G,34,37,Türkiye,active,,34,0,0,0,0,0,4,0,1,2,93,33
+2425,Besiktas,165892,Arthur Masuaku,D,26,33,Congo DR,active,,33,2,0,8,29,7,9,0,30,29,0,31
+2425,Besiktas,221961,Amir Hadziahmetovic,M,6,29,Bosnia and Herzegovina,active,,32,11,1,1,16,3,2,1,18,12,0,30
+2425,Besiktas,345212,Semih Kiliçsoy,F,9,21,Türkiye,active,,32,21,3,2,35,13,3,1,37,29,0,17
+2425,Besiktas,146896,Jonas Svensson,D,2,33,Norway,active,,31,0,0,2,6,2,7,0,40,48,0,27
+2425,Besiktas,130123,Ciro Immobile,F,17,36,Italy,active,,30,4,15,4,67,25,4,0,20,17,0,20
+2425,Besiktas,280711,Emir Han Topcu,D,53,26,Türkiye,active,,28,8,1,0,8,3,7,0,20,15,0,21
+2425,Besiktas,220705,Milot Rashica,M,7,30,Kosovo,active,,28,4,3,5,31,12,2,0,30,28,0,22
+2425,Besiktas,305542,Ernest Muçi,M,23,25,Albania,active,,27,12,4,2,44,15,2,0,16,25,0,8
+2425,Besiktas,169402,João Mário,M,18,33,Portugal,active,,27,9,5,3,32,10,1,0,20,15,0,18
+2425,Besiktas,233499,Felix Uduokhai,D,14,29,Germany,active,,26,1,0,0,13,2,3,0,22,22,0,23
+2425,Besiktas,192226,Gabriel Paulista,D,3,36,Brazil,active,,20,0,1,1,9,2,1,0,12,13,0,19
+2425,Besiktas,368543,Mustafa Hekimoglu,F,91,19,Türkiye,active,,20,14,2,1,18,7,2,0,27,16,0,13
+2425,Besiktas,145392,Alex Oxlade-Chamberlain,M,15,33,England,active,,18,4,1,0,12,3,1,0,5,9,0,11
+2425,Besiktas,173335,Onur Bulut,D,4,32,Türkiye,active,,17,15,0,1,2,2,0,0,5,6,0,8
+2425,Besiktas,183152,Salih Ucan,M,8,32,Türkiye,active,,17,11,0,0,10,3,1,0,17,10,0,7
+2425,Besiktas,245506,Tayyib Talha Sanuc,D,5,26,Türkiye,active,,15,8,0,0,2,0,1,2,10,1,0,8
+2425,Besiktas,371534,Keny Arroyo,F,10,20,Ecuador,active,,11,10,1,0,13,1,0,0,1,3,0,1
+2425,Besiktas,270809,Baktiyor Zainutdinov,D,22,28,Kazakhstan,active,,9,6,0,0,1,0,0,0,4,9,0,5
+2425,Besiktas,340579,Serkan Terzi,D,79,22,Türkiye,inactive,,4,2,0,1,1,0,1,0,6,1,0,2
+2425,Besiktas,140108,Necip Uysal,D,20,35,Türkiye,active,,3,3,0,0,0,0,0,0,1,0,0,0
+2425,Besiktas,268587,Ersin Destanoglu,G,30,25,Türkiye,active,,2,0,0,0,0,0,3,0,0,0,7,3
+2425,Besiktas,384013,Fahri Kerem Ay,M,44,21,,active,,2,2,0,0,0,0,0,0,0,0,0,0
+2425,Besiktas,375318,Yakup Kilic,F,19,21,,active,,1,1,0,0,0,0,0,0,1,0,0,1
+2425,Besiktas,377057,Adnan Karahisar,F,84,20,,inactive,,,,,,,,,,,,,
+2425,Besiktas,386871,Arda Berk Ozuarap,D,93,21,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Besiktas,399695,Baran Can,D,81,20,,inactive,,,,,,,,,,,,,
+2425,Besiktas,345259,Elan Ricardo,M,77,22,Colombia,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Besiktas,368542,Emir Yasar,G,96,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Besiktas,326295,Göktug Baytekin,G,94,22,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Besiktas,387941,Poyraz Gelen,D,82,20,,inactive,,,,,,,,,,,,,
+2425,Besiktas,383205,Yusuf Calayir,M,,20,Syria,inactive,,,,,,,,,,,,,
+2425,Buyuksehyr,177065,Deniz Turuc,F,23,33,Türkiye,active,,34,8,5,7,43,16,7,1,23,32,0,33
+2425,Buyuksehyr,236464,João Figueiredo,F,25,30,Malaysia,active,,34,21,7,0,39,18,2,0,35,27,0,30
+2425,Buyuksehyr,241800,Muhammed Sengezer,G,16,29,Türkiye,active,,34,0,0,0,0,0,4,0,1,6,94,50
+2425,Buyuksehyr,292081,Berat Özdemir,M,2,28,Türkiye,active,,33,10,0,2,10,1,6,0,20,35,0,32
+2425,Buyuksehyr,261505,Jerome Opoku,D,3,28,Ghana,active,,33,4,3,2,21,10,7,1,35,41,0,47
+2425,Buyuksehyr,237666,Krzysztof Piatek,F,9,31,Poland,active,,33,4,21,2,106,53,6,1,34,52,0,42
+2425,Buyuksehyr,212149,Olivier Kemen,M,8,30,Cameroon,active,,33,6,2,8,24,6,6,0,48,55,0,41
+2425,Buyuksehyr,262947,Yusuf Sari,F,26,28,Türkiye,active,,30,7,4,4,50,22,2,0,11,19,0,44
+2425,Buyuksehyr,234015,Léo Duarte,D,5,30,Brazil,active,,29,1,2,0,15,4,1,0,18,30,0,39
+2425,Buyuksehyr,124126,Miguel Silva,G,13,26,Venezuela,active,,29,4,2,4,23,6,9,0,56,64,0,36
+2425,Buyuksehyr,290140,Philippe Paulin Keny,F,11,27,Senegal,active,,27,16,4,3,26,9,3,0,18,22,0,21
+2425,Buyuksehyr,193147,Omer Sahiner,M,42,34,Türkiye,active,,22,4,1,1,7,5,6,0,15,9,0,21
+2425,Buyuksehyr,266576,Umut Günes,M,20,26,Türkiye,active,,22,9,0,1,17,3,0,0,36,12,0,18
+2425,Buyuksehyr,260231,Ousseynou Ba,D,27,31,Senegal,active,,21,1,0,0,4,0,8,1,43,10,0,26
+2425,Buyuksehyr,379645,Hamza Güreler,D,15,20,Türkiye,active,,20,9,0,0,4,1,4,0,17,8,0,24
+2425,Buyuksehyr,198760,Lucas Lima,D,6,35,Brazil,active,,20,2,0,1,2,0,1,0,26,19,0,19
+2425,Buyuksehyr,305571,Onur Ergün,M,4,34,Türkiye,active,,17,6,0,0,6,1,4,0,11,3,0,14
+2425,Buyuksehyr,303546,Omer Beyaz,M,17,23,Türkiye,active,,15,12,1,0,8,2,0,0,8,5,0,11
+2425,Buyuksehyr,141884,Serdar Gürler,F,7,35,Türkiye,inactive,,12,4,1,1,15,5,2,0,5,13,0,11
+2425,Buyuksehyr,249072,Christopher Operi,D,21,29,Ivory Coast,active,,11,1,1,0,9,4,2,0,16,14,0,20
+2425,Buyuksehyr,306611,Ivan Brnic,F,77,25,Croatia,active,,11,4,3,0,12,7,0,0,1,3,0,9
+2425,Buyuksehyr,290503,Matchoi Djoló,M,22,23,Portugal,active,,9,8,0,0,7,1,0,0,4,6,0,4
+2425,Buyuksehyr,290106,Festy Ebosele,D,36,24,Republic of Ireland,active,,7,6,0,0,1,0,0,0,4,4,0,5
+2425,Buyuksehyr,343095,Patryk Szysz,M,18,28,Poland,active,,3,2,0,0,0,0,0,0,0,1,0,2
+2425,Buyuksehyr,307274,Deniz Dilmen,G,98,21,Türkiye,active,,2,0,0,0,0,0,1,0,0,0,5,6
+2425,Buyuksehyr,399694,Abdoulaye Yoro,M,80,19,,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Buyuksehyr,399537,Halit Acun,D,35,20,,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Buyuksehyr,108303,Volkan Babacan,G,1,38,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Buyuksehyr,387924,Yusuf Yilmaz,G,78,20,,active,,,,,,,,,,,,,
+2425,Eyupspor,224326,Emre Akbaba,M,8,34,Türkiye,active,,36,10,7,3,49,20,3,0,23,46,0,25
+2425,Eyupspor,257267,Berke Özer,G,1,26,Türkiye,active,,34,0,0,0,0,0,5,0,0,10,115,44
+2425,Eyupspor,158212,Luccas Claro,D,4,35,Brazil,active,,34,1,1,0,10,3,8,0,36,32,0,43
+2425,Eyupspor,174979,Mame Thiam,F,9,34,Senegal,active,,32,0,15,2,77,40,8,0,43,20,0,38
+2425,Eyupspor,305565,Melih Kabasakal,M,57,30,Türkiye,active,,31,0,0,2,9,1,8,0,41,22,0,34
+2425,Eyupspor,159140,Robin Yalcin,M,6,32,Türkiye,active,,31,0,1,1,10,5,8,1,20,20,0,36
+2425,Eyupspor,272195,Umut Meras,D,77,30,Türkiye,active,,31,10,1,0,12,4,1,0,23,12,0,27
+2425,Eyupspor,187754,Halil Akbunar,F,7,33,Türkiye,inactive,,29,16,3,2,15,7,3,0,24,15,0,20
+2425,Eyupspor,322690,Prince Obeng Ampem,F,40,28,Ghana,active,,29,4,4,0,32,10,6,0,19,47,0,32
+2425,Eyupspor,261307,Tayfur Bingöl,D,75,33,Türkiye,active,,29,8,5,1,21,10,1,1,30,16,0,24
+2425,Eyupspor,98401,Caner Erkin,D,88,38,Türkiye,inactive,,26,9,0,5,12,5,6,1,14,9,0,25
+2425,Eyupspor,173401,Rúben Vezo,D,14,32,Portugal,active,,26,8,0,1,6,0,2,0,26,23,0,29
+2425,Eyupspor,252159,Umut Bozok,F,19,30,Türkiye,active,,19,14,3,1,17,7,4,0,13,23,0,16
+2425,Eyupspor,275084,Dorukhan Toköz,M,5,30,Türkiye,active,,18,13,0,0,3,1,3,0,9,3,0,10
+2425,Eyupspor,231279,Emre Mor,F,66,29,Türkiye,active,,18,6,1,4,19,6,7,0,6,20,0,16
+2425,Eyupspor,277435,Yalcin Kayan,M,30,27,Türkiye,active,,18,4,0,0,8,1,4,0,23,16,0,21
+2425,Eyupspor,203911,Léo Dubois,D,15,32,France,inactive,,12,1,0,0,1,1,0,0,9,7,0,12
+2425,Eyupspor,340085,Hamza Akman,M,81,22,Türkiye,active,,10,10,0,1,1,1,0,0,2,9,0,3
+2425,Eyupspor,151614,Fredrik Midtsjo,M,18,33,Norway,inactive,,9,0,0,2,1,0,3,0,13,8,0,8
+2425,Eyupspor,387323,Hüseyin Maldar,D,17,19,,inactive,,9,9,0,0,2,0,1,0,1,2,0,8
+2425,Eyupspor,148497,Taras Stepanenko,M,33,37,Ukraine,inactive,,7,3,0,0,1,1,1,0,8,3,0,5
+2425,Eyupspor,196296,Tashkin Ilter,M,28,32,Azerbaijan,active,,6,3,0,1,2,0,2,0,10,3,0,4
+2425,Eyupspor,387303,Birkan Tetik,G,71,31,,inactive,,3,1,0,0,0,0,0,0,0,1,4,3
+2425,Eyupspor,210805,Sinan Gumus,F,11,32,Germany,inactive,,3,3,0,0,0,0,0,0,0,1,0,0
+2425,Eyupspor,179925,Recep Niyaz,M,20,31,Türkiye,inactive,,2,1,0,0,0,0,0,0,0,1,0,1
+2425,Eyupspor,379306,Erdem Çalik,M,22,20,,active,,1,1,0,0,0,0,0,0,0,0,0,1
+2425,Eyupspor,387302,Alp Köseer,G,26,23,Türkiye,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,123069,Arda Yavuz,D,42,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,397254,Batuhan Uzgul,D,44,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,398486,Efecan Mirzaoglu,F,91,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,387305,Erdem Gökçe,D,2,23,,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,151170,Sercan Kaya,M,93,21,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,398487,Soner Yavuz,F,45,20,,active,,,,,,,,,,,,,
+2425,Eyupspor,397255,Suleyman Emre Atali,D,43,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Eyupspor,387329,Çinar Arbay,G,46,19,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Fenerbahce,122575,Dusan Tadic,F,10,38,Serbia,active,,35,7,11,13,42,21,2,0,22,38,0,28
+2425,Fenerbahce,102337,Edin Dzeko,F,9,40,Bosnia and Herzegovina,active,,35,11,14,4,107,45,1,0,17,45,0,25
+2425,Fenerbahce,243844,Sebastian Szymanski,M,53,27,Poland,active,,35,9,3,5,41,11,4,0,27,38,0,26
+2425,Fenerbahce,242736,Youssef En-Nesyri,F,19,29,Morocco,active,,34,12,20,4,108,43,4,0,18,19,0,27
+2425,Fenerbahce,161559,Fred,M,13,33,Brazil,active,,31,2,5,4,46,15,8,0,38,63,0,29
+2425,Fenerbahce,266002,Mert Müldür,D,16,27,Türkiye,active,,29,8,3,2,19,5,2,1,18,17,0,21
+2425,Fenerbahce,174496,Filip Kostic,M,18,34,Serbia,active,,27,5,1,6,15,5,5,0,29,13,0,24
+2425,Fenerbahce,211923,Irfan Can Kahveci,M,17,31,Türkiye,active,,26,17,2,3,20,8,4,0,18,13,0,9
+2425,Fenerbahce,195226,Sofyan Amrabat,M,34,30,Morocco,active,,26,8,2,3,14,5,9,0,29,15,0,24
+2425,Fenerbahce,180573,Alexander Djiku,D,6,32,Ghana,active,,25,6,0,0,9,2,7,0,30,16,0,22
+2425,Fenerbahce,217071,Bright Osayi-Samuel,D,21,28,Nigeria,active,,25,10,0,0,9,3,2,0,12,33,0,18
+2425,Fenerbahce,322813,Oguz Aydin,F,70,26,Türkiye,active,,25,7,7,3,35,15,1,0,15,14,0,20
+2425,Fenerbahce,230757,Çaglar Söyüncü,D,4,30,Türkiye,active,,25,6,1,1,11,4,5,0,20,18,0,19
+2425,Fenerbahce,187946,Dominik Livakovic,G,40,31,Croatia,active,,22,0,0,0,0,0,0,0,0,2,43,22
+2425,Fenerbahce,193281,Allan Saint-Maximin,F,97,29,France,active,,20,6,4,3,41,18,3,0,11,20,0,13
+2425,Fenerbahce,305629,Ismail Yüksek,M,5,27,Türkiye,active,,20,7,0,1,7,1,6,0,21,12,0,9
+2425,Fenerbahce,175195,Milan Skriniar,D,37,31,Slovakia,active,,16,0,3,0,12,4,2,0,22,8,0,19
+2425,Fenerbahce,201625,Talisca,M,94,32,Brazil,active,,16,4,9,1,65,30,3,0,19,16,0,13
+2425,Fenerbahce,241797,Irfan Can Egribayat,G,1,28,Türkiye,active,,13,0,0,0,0,0,0,0,0,3,31,12
+2425,Fenerbahce,261302,Mert Yandas,M,8,32,Türkiye,active,,13,10,0,2,7,3,3,0,3,4,0,4
+2425,Fenerbahce,136585,Cenk Tosun,F,23,35,Türkiye,active,,12,12,1,0,6,3,0,0,6,5,0,1
+2425,Fenerbahce,290511,Munir Mercan,D,22,25,Türkiye,active,,11,6,0,0,1,0,0,0,5,8,0,5
+2425,Fenerbahce,231291,Rodrigo Becão,D,50,30,Brazil,active,,11,5,1,0,6,1,1,0,12,4,0,6
+2425,Fenerbahce,373930,Yusuf Akcicek,D,95,20,Türkiye,active,,9,4,0,0,0,0,0,0,3,3,0,6
+2425,Fenerbahce,304866,Jayden Oosterwolde,D,24,25,Netherlands,active,,8,0,0,0,2,2,3,0,15,7,0,6
+2425,Fenerbahce,196860,Diego Carlos,D,33,33,Brazil,active,,4,1,0,0,2,0,1,0,6,0,0,4
+2425,Fenerbahce,303624,Osman Cetin,G,54,23,Türkiye,inactive,,2,1,0,0,0,0,0,0,0,0,4,5
+2425,Fenerbahce,266001,Burak Kapacak,M,7,26,Türkiye,active,,1,1,0,0,0,0,0,0,0,0,0,1
+2425,Fenerbahce,396411,Engin Biterge,G,57,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Fenerbahce,297264,Jin-Ho Jo,M,,23,,active,,,,,,,,,,,,,
+2425,Fenerbahce,383238,Kerem Kayaarasi,F,,20,Türkiye,active,,,,,,,,,,,,,
+2425,Fenerbahce,396412,Metehan Kurt,D,,19,,inactive,,,,,,,,,,,,,
+2425,Fenerbahce,396410,Muharrem Çizgili,D,65,20,,inactive,,,,,,,,,,,,,
+2425,Fenerbahce,396422,Mustafa Gülmez,M,,19,,inactive,,,,,,,,,,,,,
+2425,Fenerbahce,128643,Serdar Aziz,D,,36,Türkiye,inactive,,,,,,,,,,,,,
+2425,Fenerbahce,395004,Sukur Tograk,M,81,20,,inactive,,,,,,,,,,,,,
+2425,Fenerbahce,396413,Yigit Ekiz,M,44,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Galatasaray,89687,Dries Mertens,F,10,39,Belgium,inactive,,34,11,5,7,44,22,3,0,27,25,0,19
+2425,Galatasaray,108622,Fernando Muslera,G,1,40,Uruguay,active,,34,0,1,0,1,1,8,0,0,9,81,31
+2425,Galatasaray,193149,Abdülkerim Bardakçi,D,42,32,Türkiye,active,,32,0,3,2,19,10,4,0,26,19,0,28
+2425,Galatasaray,266562,Ahmed Kutucu,F,21,26,Türkiye,active,,32,9,9,6,73,26,9,0,50,30,0,18
+2425,Galatasaray,322538,Baris Alper Yilmaz,F,53,26,Türkiye,active,,32,3,12,3,76,30,9,0,65,48,0,27
+2425,Galatasaray,212973,Lucas Torreira,M,34,30,Uruguay,active,,32,0,4,5,26,9,4,0,41,40,0,25
+2425,Galatasaray,197105,Davinson Sánchez,D,6,30,Colombia,active,,31,0,3,1,23,7,7,0,24,21,0,22
+2425,Galatasaray,287678,Eren Elmali,D,17,26,Türkiye,active,,31,4,0,1,11,2,6,0,13,25,0,27
+2425,Galatasaray,268478,Gabriel Sara,M,20,27,Brazil,active,,31,3,2,8,54,13,4,0,19,30,0,22
+2425,Galatasaray,159146,Kaan Ayhan,D,23,32,Türkiye,active,,30,11,1,3,16,6,6,0,17,11,0,14
+2425,Galatasaray,228296,Victor Osimhen,F,45,27,Nigeria,active,,30,2,26,5,138,57,4,0,29,49,0,18
+2425,Galatasaray,266575,Yunus Akgün,F,11,26,Türkiye,active,,30,5,7,10,51,20,4,0,16,11,0,17
+2425,Galatasaray,219444,Roland Sallai,F,7,29,Hungary,active,,27,9,2,1,36,14,10,0,54,46,0,16
+2425,Galatasaray,292252,Berkan Kutlu,M,18,28,Türkiye,active,,25,19,0,1,14,1,1,0,6,8,0,12
+2425,Galatasaray,329755,Elias Jelert,D,24,23,Denmark,active,,21,16,0,0,3,1,1,0,4,10,0,11
+2425,Galatasaray,188053,Kerem Demirbay,M,8,33,Germany,active,,20,15,0,1,15,1,2,0,12,5,0,9
+2425,Galatasaray,268796,Ismail Jakobs,D,4,27,Senegal,active,,17,3,0,2,4,0,2,0,10,9,0,9
+2425,Galatasaray,181729,Mario Lemina,M,99,33,Gabon,active,,12,3,1,2,12,4,2,0,25,4,0,6
+2425,Galatasaray,190806,Przemyslaw Frankowski,M,29,31,Poland,active,,12,2,0,1,9,2,2,1,10,3,0,6
+2425,Galatasaray,154446,Álvaro Morata,F,77,34,Spain,active,,12,6,6,1,21,11,2,0,19,11,0,5
+2425,Galatasaray,345237,Metehan Baltaci,D,90,24,Türkiye,active,,10,6,0,1,2,2,0,1,6,1,0,4
+2425,Galatasaray,290227,Yusuf Demir,F,30,23,Austria,active,,8,7,0,0,11,4,0,0,2,3,0,1
+2425,Galatasaray,167411,Mauro Icardi,F,9,33,Argentina,active,,7,0,4,1,13,5,0,0,2,7,0,3
+2425,Galatasaray,235940,Carlos Cuesta,D,26,27,Colombia,active,,5,1,0,0,1,0,2,0,6,1,0,1
+2425,Galatasaray,345239,Efe Akman,M,83,20,Türkiye,active,,4,4,0,0,1,1,0,0,1,0,0,1
+2425,Galatasaray,217267,Günay Güvenc,G,19,35,Türkiye,active,,3,1,0,0,0,0,0,1,0,1,5,0
+2425,Galatasaray,346757,Eyüp Aydin,M,5,22,Türkiye,active,,2,2,0,0,0,0,0,0,1,1,0,0
+2425,Galatasaray,357512,Arda Ünyay,D,91,19,Türkiye,active,,1,1,0,0,0,0,0,0,1,0,0,0
+2425,Galatasaray,392690,Berat Lus,F,67,19,,active,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Galatasaray,350945,Atakan Ordu,G,38,21,Türkiye,inactive,,,,,,,,,,,,,
+2425,Galatasaray,400113,Furkan Koçak,M,68,18,Türkiye,active,,,,,,,,,,,,,
+2425,Galatasaray,372817,Gökdeniz Gürpüz,F,33,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Galatasaray,393330,Halim Yükseloglu,M,60,20,,inactive,,,,,,,,,,,,,
+2425,Galatasaray,400623,Hasan Turan,D,71,18,,inactive,,,,,,,,,,,,,
+2425,Galatasaray,399780,Isa Halidi,M,63,20,,inactive,,,,,,,,,,,,,
+2425,Galatasaray,324895,Jankat Yilmaz,G,50,22,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Galatasaray,387293,Kadir Subasi,D,65,20,,inactive,,,,,,,,,,,,,
+2425,Galatasaray,399781,Çagri Balta,F,72,18,Türkiye,active,,,,,,,,,,,,,
+2425,Gaziantep,173816,Alexandru Maxim,G,44,19,Romania,active,,34,1,7,5,39,13,7,0,44,37,0,43
+2425,Gaziantep,240542,Deian Sorescu,D,18,29,Romania,active,,34,3,5,6,67,24,7,0,29,33,0,41
+2425,Gaziantep,219671,Semih Guler,D,17,31,Türkiye,active,,34,4,3,0,20,7,8,0,20,7,0,59
+2425,Gaziantep,236740,Badou N'Diaye,M,20,36,Senegal,inactive,,29,1,1,2,18,6,11,0,39,56,0,35
+2425,Gaziantep,302241,Christopher Lungoyi,F,11,26,Switzerland,active,,29,9,2,0,35,16,8,0,32,54,0,29
+2425,Gaziantep,233087,David Okereke,F,77,29,Nigeria,active,,29,5,8,3,60,25,4,0,20,20,0,31
+2425,Gaziantep,273296,Halil Dervisoglu,F,9,26,Türkiye,active,,29,11,3,3,26,14,2,0,25,27,0,24
+2425,Gaziantep,224017,Bruno Viana,D,36,31,Brazil,active,,28,1,0,1,6,1,7,3,35,10,0,44
+2425,Gaziantep,316281,Kacper Kozlowski,M,10,23,Poland,active,,27,1,4,4,40,13,8,1,42,48,0,26
+2425,Gaziantep,208027,Kenan Kodro,F,19,33,Bosnia and Herzegovina,active,,27,21,2,0,14,9,2,0,10,7,0,14
+2425,Gaziantep,292078,Arda Kizildag,D,4,28,Türkiye,active,,25,4,2,0,16,6,4,0,12,22,0,24
+2425,Gaziantep,325025,Ogün Özçiçek,M,25,27,Türkiye,active,,25,14,0,1,14,3,3,0,24,22,0,20
+2425,Gaziantep,276378,Salem M'Bakata,D,22,28,France,active,,22,7,0,0,7,0,0,0,5,8,0,18
+2425,Gaziantep,178731,Sokratis Dioudis,G,1,33,Greece,active,,20,2,0,0,0,0,1,0,3,2,51,27
+2425,Gaziantep,245912,Quentin Daubin,M,6,31,France,active,,19,11,0,0,3,0,2,1,15,8,0,13
+2425,Gaziantep,204793,Furkan Soyalp,M,8,31,Türkiye,active,,18,13,2,1,10,3,2,0,19,15,0,8
+2425,Gaziantep,297997,Mustafa Burak Boznan,G,71,26,Türkiye,active,,18,1,0,1,0,0,3,0,0,6,59,21
+2425,Gaziantep,208401,Emmanuel Boateng,F,21,30,Ghana,active,,16,7,4,1,26,9,3,0,13,23,0,15
+2425,Gaziantep,217645,Emre Tasdemir,D,3,31,Türkiye,active,,15,9,1,1,7,3,1,0,9,10,0,13
+2425,Gaziantep,319399,Anel Hasic,D,51,25,Switzerland,active,,12,0,0,0,8,3,5,0,20,4,0,13
+2425,Gaziantep,307379,Omurcan Artan,D,27,27,Türkiye,inactive,,10,4,0,0,3,1,1,0,5,5,0,10
+2425,Gaziantep,283936,Muhammed Gumuskaya,M,23,25,Türkiye,active,,3,3,0,0,3,0,0,0,0,1,0,0
+2425,Gaziantep,342737,Godfrey Bitok,D,15,26,Nigeria,active,,2,1,0,0,0,0,0,0,1,0,0,1
+2425,Gaziantep,403697,Ali Osman Kalin,F,26,18,Türkiye,active,,1,1,0,0,1,0,0,0,0,1,0,0
+2425,Gaziantep,343268,Halil Bagci,G,99,23,Türkiye,inactive,,1,0,0,0,0,0,0,0,0,0,5,2
+2425,Gaziantep,397457,Nevzat Gezer,M,89,20,,inactive,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Gaziantep,397774,Taha Günes,M,93,20,Türkiye,active,,1,0,0,0,0,0,0,0,1,0,0,2
+2425,Gaziantep,397775,Ç. Tas,F,67,20,,inactive,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Gaziantep,404758,Ibrahim Alk&#305;S,G,95,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Gaziantep,399446,Izzet-Ali Erdal,D,40,21,Germany,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Gaziantep,397456,Mehmet Kalkan,D,,19,Türkiye,active,,,,,,,,,,,,,
+2425,Gaziantep,398033,Mustafa Dogru,M,86,21,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Gaziantep,404757,Yusuf Nacar,G,90,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Goztep,269503,Helintón,D,5,31,Brazil,active,,34,1,1,0,45,11,7,0,55,6,0,47
+2425,Goztep,258646,David Tijanic,M,43,29,Slovenia,active,,33,11,5,9,55,23,1,0,25,29,0,24
+2425,Goztep,387315,Anthony Dennis,M,16,22,Nigeria,active,,32,0,0,2,31,0,9,1,73,20,0,38
+2425,Goztep,222728,Mateusz Lis,G,97,29,Poland,active,,32,0,0,0,0,0,2,0,1,8,78,41
+2425,Goztep,319440,Malcom Bokele,D,26,26,Cameroon,active,,31,4,1,0,12,5,6,0,29,25,0,40
+2425,Goztep,324766,Rômulo,F,79,24,Brazil,active,,29,1,13,9,95,41,5,0,29,21,0,41
+2425,Goztep,334382,Victor Hugo,M,6,22,Brazil,active,,29,20,2,0,39,8,1,0,12,10,0,17
+2425,Goztep,333631,Kuryu Matsuki,M,7,23,Japan,active,,28,18,2,4,24,10,5,0,20,15,0,17
+2425,Goztep,121314,Lasse Nielsen,D,24,38,Denmark,active,,28,11,1,3,18,3,4,0,25,9,0,27
+2425,Goztep,140110,Ismail Köybasi,D,12,37,Türkiye,active,,26,17,2,0,15,7,4,0,10,7,0,19
+2425,Goztep,297074,Juan,F,11,24,Brazil,active,,26,5,7,3,42,13,1,0,31,21,0,25
+2425,Goztep,174616,Koray Günter,D,22,32,Germany,active,,25,4,2,0,18,5,3,1,26,13,0,26
+2425,Goztep,249073,Ahmed Ildiz,M,8,30,Türkiye,active,,24,13,3,1,25,8,2,0,19,16,0,15
+2425,Goztep,387304,Ogün Bayrak,D,77,28,Türkiye,active,,24,4,0,0,11,1,2,1,24,12,0,25
+2425,Goztep,285068,Silva,D,66,32,Brazil,active,,23,1,1,2,26,4,3,0,20,15,0,20
+2425,Goztep,330711,Taha Altikardes,D,4,23,Türkiye,active,,23,8,2,1,13,6,3,0,16,5,0,21
+2425,Goztep,320217,Novatus Miroshi,D,20,24,Tanzania,active,,22,6,4,1,16,7,4,0,32,10,0,23
+2425,Goztep,261361,Nazim Sangaré,D,30,32,Türkiye,active,,20,13,0,1,7,0,3,0,13,10,0,12
+2425,Goztep,236378,Kubilay Kanatsizkus,F,9,29,Türkiye,active,,18,8,4,1,25,13,3,0,18,9,0,14
+2425,Goztep,258888,Dogan Erdogan,M,21,30,Türkiye,inactive,,17,10,1,0,9,4,1,0,22,5,0,14
+2425,Goztep,322654,Emersonn,F,19,22,Brazil,active,,14,12,1,0,22,10,0,0,15,5,0,7
+2425,Goztep,324812,Furkan Bayir,D,23,26,Türkiye,active,,14,6,1,0,6,2,2,0,17,10,0,18
+2425,Goztep,376797,Isaac Solet,M,94,25,Central African Republic,active,,11,0,2,1,12,5,4,0,17,12,0,9
+2425,Goztep,284251,Arda Ozcimen,G,1,24,Türkiye,active,,4,0,0,0,0,0,0,0,0,0,9,9
+2425,Goztep,398495,Tibet Durakçay,F,33,20,Türkiye,active,,1,1,0,0,0,0,0,0,1,0,0,0
+2425,Goztep,400765,Arda Ercan,G,28,18,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Goztep,395690,Efe Yavman,F,80,21,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Goztep,387319,Ege Yildirim,D,45,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Goztep,388496,Emir Araz,M,87,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Goztep,392025,Emircan Secgin,G,54,24,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Goztep,397858,Omer Samet Akin,M,32,19,,inactive,,,,,,,,,,,,,
+2425,Kasimpasa,240553,Mamadou Fall,F,7,34,Senegal,active,,36,3,10,5,44,20,2,0,18,44,0,61
+2425,Kasimpasa,193180,Cafú,M,8,33,Portugal,active,,34,20,1,0,20,6,5,0,21,15,0,28
+2425,Kasimpasa,191946,Haris Hajradinovic,M,10,32,Bosnia and Herzegovina,active,,34,1,9,8,68,24,5,0,50,62,0,57
+2425,Kasimpasa,178360,Andreas Gianniotis,G,1,33,Greece,active,,33,0,0,1,0,0,3,0,2,6,78,56
+2425,Kasimpasa,273170,Mortadha Ben Ouanes,M,12,32,Tunisia,active,,32,3,5,4,30,6,10,0,44,40,0,52
+2425,Kasimpasa,175737,Aytac Kara,M,35,33,Türkiye,active,,29,6,6,1,57,13,6,0,18,27,0,38
+2425,Kasimpasa,159052,Cláudio Winck,D,2,32,Brazil,active,,29,2,3,9,37,9,8,0,39,29,0,52
+2425,Kasimpasa,173614,Kévin Rodrigues,D,77,32,Portugal,active,,29,2,1,1,18,7,8,0,24,33,0,34
+2425,Kasimpasa,224798,Nuno da Costa,F,18,35,Cape Verde Islands,active,,29,0,13,2,89,34,5,1,45,54,0,42
+2425,Kasimpasa,256836,Nicholas Opoku,D,20,29,Ghana,active,,27,2,0,0,5,1,9,1,37,16,0,37
+2425,Kasimpasa,108251,Gökhan Gül,M,6,28,Germany,active,,25,8,2,3,31,12,3,0,15,24,0,27
+2425,Kasimpasa,228321,Josip Brekalo,F,9,28,Croatia,active,,23,9,4,2,30,12,3,1,13,12,0,30
+2425,Kasimpasa,230664,Antonín Barák,M,72,31,Czechia,active,,22,11,2,0,21,8,2,0,7,8,0,20
+2425,Kasimpasa,258441,Jhon Jairo Espinoza,D,14,27,Ecuador,active,,22,13,0,0,12,2,3,0,12,15,0,12
+2425,Kasimpasa,306105,Can Keles,F,11,25,Austria,active,,19,13,3,2,32,11,2,0,1,15,0,14
+2425,Kasimpasa,187746,Sadik Ciftpinar,D,5,33,Türkiye,inactive,,17,9,0,0,1,0,3,0,11,11,0,23
+2425,Kasimpasa,316280,Kamil Piatkowski,D,91,26,Poland,active,,13,1,0,1,1,0,2,0,15,5,0,19
+2425,Kasimpasa,361678,Taylan Aydin,D,29,20,Türkiye,active,,7,3,0,0,0,0,0,0,5,3,0,10
+2425,Kasimpasa,372924,Sinan Alkas,F,23,20,,active,,4,4,0,0,1,1,0,0,2,1,0,2
+2425,Kasimpasa,369828,Yusuf Inci,M,22,21,,inactive,,4,3,0,0,3,1,0,0,1,0,0,1
+2425,Kasimpasa,69600,Sinan Bolat,G,38,38,Türkiye,inactive,,2,0,0,0,0,0,1,0,0,0,2,4
+2425,Kasimpasa,369479,Adnan Aktas,D,13,20,,active,,1,1,0,0,0,0,0,0,0,0,0,1
+2425,Kasimpasa,366757,Ali Yanar,G,25,28,Türkiye,active,,1,0,0,0,0,0,1,0,0,0,3,3
+2425,Kasimpasa,324810,Atakan Mujde,M,54,23,Türkiye,active,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,389320,Aegean Albayrak,G,61,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,396866,Bahtiyar Aras Ozden,M,27,18,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,397867,Beraat Yildiz,M,82,19,,inactive,,,,,,,,,,,,,
+2425,Kasimpasa,397865,Berkay Muratoglu,D,47,18,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,384417,Bunyamin Cetinkaya,M,83,17,Türkiye,active,,,,,,,,,,,,,
+2425,Kasimpasa,397866,Burak Turali,F,84,18,,inactive,,,,,,,,,,,,,
+2425,Kasimpasa,397868,Daghan Erdogan,M,81,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,397870,Ege Ketahte,D,86,18,Türkiye,active,,,,,,,,,,,,,
+2425,Kasimpasa,367548,Emirhan Yi&#287;It,F,42,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,397869,Eren Sehitoglu,D,24,19,Türkiye,active,,,,,,,,,,,,,
+2425,Kasimpasa,400980,Furkan Ulupinar,D,93,20,Türkiye,inactive,,,,,,,,,,,,,
+2425,Kasimpasa,397871,Kaan Dogan,M,88,18,Türkiye,active,,,,,,,,,,,,,
+2425,Kasimpasa,372927,Muhammed Ayes,F,87,20,United Arab Emirates,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,389319,Sant Kazanci,G,98,17,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,333932,Sarp Yavrucu,F,19,21,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,397873,Serhat Akçay,D,80,20,,inactive,,,,,,,,,,,,,
+2425,Kasimpasa,388677,Yaman Suakar,M,15,17,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,387540,Yunus Emre Atakaya,D,55,22,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Kasimpasa,397872,Ömer Ecin,D,85,18,Türkiye,inactive,,,,,,,,,,,,,
+2425,Konyaspor,191148,Guilherme Sityá,D,12,36,Brazil,active,,34,0,0,8,10,3,3,0,28,20,0,47
+2425,Konyaspor,190323,Yusuf Erdogan,F,10,34,Türkiye,inactive,,34,5,3,7,38,11,3,0,23,42,0,35
+2425,Konyaspor,274270,Adil Demirbag,D,4,28,Türkiye,active,,33,0,2,3,27,4,9,0,48,33,0,45
+2425,Konyaspor,224357,Mehmet Umut Nayir,F,22,33,Türkiye,active,,33,20,6,0,37,17,5,0,17,22,0,19
+2425,Konyaspor,222395,Marko Jevtovic,M,16,33,Serbia,active,,32,4,3,2,27,10,8,0,33,23,0,33
+2425,Konyaspor,301191,Pedrinho,F,8,29,Brazil,active,,32,2,4,3,57,16,4,0,45,60,0,36
+2425,Konyaspor,278432,Alassane Ndao,F,18,29,Senegal,inactive,,31,6,4,1,23,10,3,1,15,26,0,32
+2425,Konyaspor,290216,Blaz Kramer,F,99,30,Slovenia,active,,30,8,9,3,55,24,8,0,40,31,0,33
+2425,Konyaspor,137564,Danijel Aleksic,M,9,35,Serbia,inactive,,29,11,4,0,43,11,5,0,19,14,0,21
+2425,Konyaspor,296563,Melih Ibrahimoglu,M,77,26,Türkiye,active,,29,13,0,0,21,4,6,1,20,28,0,27
+2425,Konyaspor,322841,Ogulcan Ülgün,M,35,28,Türkiye,active,,29,12,2,3,13,5,9,1,45,35,0,25
+2425,Konyaspor,277382,Ugurcan Yazgili,D,5,27,Türkiye,active,,29,7,1,1,14,4,3,0,25,26,0,29
+2425,Konyaspor,188411,Riechedly Bazoer,D,20,30,Curaçao,active,,25,2,2,2,7,2,8,0,23,14,0,32
+2425,Konyaspor,182491,Jakub Slowik,G,27,35,Poland,active,,24,0,0,0,0,0,3,0,0,3,78,38
+2425,Konyaspor,237557,Nikola Boranijasevic,D,24,34,Serbia,inactive,,22,6,0,0,8,1,6,0,30,17,0,22
+2425,Konyaspor,284818,Louka Andreassen,M,11,29,Denmark,active,,21,14,1,2,20,8,1,0,4,12,0,12
+2425,Konyaspor,232158,Hamidou Keyta,F,28,31,France,active,,18,16,1,0,10,3,3,0,10,5,0,6
+2425,Konyaspor,306552,Tunahan Tasci,F,7,24,Türkiye,active,,13,8,1,1,11,2,2,0,6,7,0,7
+2425,Konyaspor,356185,Deniz Ertas,G,1,21,Türkiye,active,,12,0,0,0,0,0,2,0,1,3,35,12
+2425,Konyaspor,325185,Melih Bostan,F,91,22,Türkiye,active,,10,8,1,0,3,1,2,1,7,0,0,0
+2425,Konyaspor,333792,Morten Bjorlo,M,42,31,Norway,active,,9,6,0,1,4,1,0,0,7,4,0,6
+2425,Konyaspor,191693,Emmanuel Boateng,M,26,32,Ghana,active,,8,5,0,0,3,0,1,1,11,7,0,8
+2425,Konyaspor,188002,Josip Calusic,D,15,33,Croatia,active,,6,2,0,0,3,0,0,0,3,0,0,6
+2425,Konyaspor,358142,Filip Damjanovic,D,33,28,Serbia,active,,5,3,0,0,0,0,1,0,5,1,0,6
+2425,Konyaspor,222722,Karahan Subasi,D,3,30,Türkiye,active,,5,3,0,0,1,0,0,0,6,1,0,3
+2425,Konyaspor,360888,Kaan Akyazi,F,19,21,Türkiye,active,,2,2,0,0,2,0,0,0,2,1,0,2
+2425,Konyaspor,399241,Abdurrahman Üresin,D,17,22,,inactive,,1,0,0,0,0,0,0,0,0,1,0,2
+2425,Konyaspor,399862,Mehmet Kaya,D,,22,Türkiye,active,,1,1,0,0,0,0,0,0,1,0,0,1
+2425,Konyaspor,404754,&#304;Smail Esat Buga,M,67,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Konyaspor,399861,Ahmet Das,G,43,26,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Konyaspor,395435,Ahmet Tirpanci,D,36,19,Türkiye,active,,,,,,,,,,,,,
+2425,Konyaspor,395436,Efe Seçil,M,45,17,Türkiye,active,,,,,,,,,,,,,
+2425,Konyaspor,392695,Egemen Aydin,G,,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Konyaspor,404753,Emir Gündogdu,G,66,17,,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Konyaspor,395437,Muzaffer Eris,D,37,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Konyaspor,403010,Ridvan Dönmez,D,,23,,inactive,,,,,,,,,,,,,
+2425,Rizespor,174010,Ali Sowe,F,9,32,Gambia,active,,36,2,19,2,86,41,3,0,38,62,0,54
+2425,Rizespor,367665,Taha Sahin,D,37,26,Türkiye,active,,35,0,0,8,16,8,6,0,29,33,0,51
+2425,Rizespor,260782,Attila Mocsi,D,4,26,Hungary,active,,33,2,0,0,5,0,7,0,33,9,0,50
+2425,Rizespor,303122,Khusniddin Alikulov,D,2,27,Uzbekistan,active,,33,3,3,1,34,10,6,0,30,10,0,42
+2425,Rizespor,306808,Mithat Pala,M,54,26,Türkiye,active,,33,13,0,1,19,2,7,0,30,31,0,34
+2425,Rizespor,222608,Babajide David,F,28,30,Nigeria,active,,32,5,3,5,37,8,7,0,42,46,0,40
+2425,Rizespor,291634,Dal Varesanovic,M,8,25,Bosnia and Herzegovina,active,,32,6,3,1,56,22,5,1,49,38,0,32
+2425,Rizespor,299572,Ibrahim Olawoyin,F,10,28,Nigeria,active,,32,1,6,7,45,12,5,1,54,65,0,46
+2425,Rizespor,322407,Vaclav Jurecka,F,15,32,Czechia,active,,28,22,1,1,14,7,2,0,15,8,0,7
+2425,Rizespor,326656,Altin Zeqiri,M,77,26,Kosovo,active,,27,15,3,3,22,9,2,0,15,16,0,21
+2425,Rizespor,183094,Casper Nielsen,M,5,32,Denmark,active,,27,4,1,6,19,4,3,0,24,18,0,37
+2425,Rizespor,241168,Berkay Özcan,M,20,28,Türkiye,active,,25,11,1,1,16,7,1,0,7,17,0,22
+2425,Rizespor,173214,Rachid Ghezzal,F,19,34,Algeria,active,,23,6,3,2,25,11,4,1,23,22,0,23
+2425,Rizespor,243200,Giannis Papanikolaou,M,6,28,Greece,active,,22,2,0,0,14,4,7,0,39,21,0,27
+2425,Rizespor,194778,Ivo Grbic,G,30,30,Croatia,active,,22,0,0,0,0,0,4,0,1,2,57,31
+2425,Rizespor,365404,Emrecan Bulut,F,17,24,Türkiye,active,,20,17,2,1,12,3,2,0,7,4,0,10
+2425,Rizespor,364028,Muhamed Buljubasic,M,18,22,,active,,20,20,0,0,3,0,2,0,4,5,0,8
+2425,Rizespor,322807,Samet Akaydin,D,3,32,Türkiye,active,,19,2,2,0,9,4,7,1,23,5,0,25
+2425,Rizespor,275128,Tarik Cetin,G,1,29,Türkiye,active,,11,1,0,0,0,0,1,0,0,2,27,19
+2425,Rizespor,369974,Ayberk Karapo,D,45,22,Türkiye,active,,7,7,0,0,0,0,1,0,3,2,0,4
+2425,Rizespor,239750,Abdülkadir Ömür,M,7,27,Türkiye,active,,6,3,0,0,3,1,0,0,4,1,0,7
+2425,Rizespor,367568,Eray Korkmaz,D,27,23,,inactive,,5,5,0,0,0,0,0,0,1,2,0,4
+2425,Rizespor,404750,Deniz Yasar,F,11,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Rizespor,395999,Doganay Avci,F,97,20,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Rizespor,400055,Efe Dogan,G,35,22,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Rizespor,384648,Habil Özbakir,D,95,21,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Rizespor,404751,Muhammed Baltaci,M,96,20,,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,217643,Okan Kocuk,G,1,31,Türkiye,active,,36,0,0,0,0,0,3,0,0,4,92,41
+2425,Samsunspor,259342,Kingsley Schindler,F,17,33,Ghana,active,,35,18,2,1,21,4,1,0,16,13,0,17
+2425,Samsunspor,183149,Zeki Yavru,D,18,35,Türkiye,active,,35,0,2,7,11,5,8,0,36,24,0,40
+2425,Samsunspor,255313,Carlo Holse,F,21,27,Denmark,active,,34,0,7,2,65,23,7,0,45,36,0,35
+2425,Samsunspor,276831,Marius Mouandilmadji,F,9,28,Chad,active,,34,5,10,4,67,25,5,1,33,29,0,32
+2425,Samsunspor,257897,Arbnor Muja,F,7,27,Albania,active,,33,21,3,1,23,10,4,0,15,19,0,15
+2425,Samsunspor,249112,Marc Bola,D,16,28,England,active,,33,1,1,4,23,5,5,0,17,24,0,32
+2425,Samsunspor,229562,Rick Van Drongelen,D,4,27,Netherlands,active,,33,0,3,0,23,8,9,1,35,16,0,39
+2425,Samsunspor,224064,Olivier Ntcham,M,10,30,Cameroon,active,,32,4,6,2,71,23,7,0,25,19,0,32
+2425,Samsunspor,261298,Emre Kilinc,M,11,32,Türkiye,active,,31,1,3,12,32,11,7,0,35,42,0,29
+2425,Samsunspor,204701,Lubomir Satka,D,37,30,Slovakia,active,,31,0,0,1,9,3,1,0,13,7,0,31
+2425,Samsunspor,238804,Landry Dimata,F,14,29,Belgium,active,,30,13,7,3,44,20,8,0,48,71,0,18
+2425,Samsunspor,223556,Youssef Aït Bennasser,M,6,30,Morocco,active,,30,1,1,2,13,1,6,0,43,21,0,33
+2425,Samsunspor,129556,Soner Aydogdu,M,8,35,Türkiye,inactive,,29,24,8,1,22,11,1,0,10,6,0,7
+2425,Samsunspor,251850,Soner Gonul,D,28,29,Türkiye,active,,25,22,0,0,5,2,2,0,7,4,0,8
+2425,Samsunspor,272734,Celil Yuksel,M,5,28,Türkiye,active,,20,10,0,1,4,2,6,0,23,31,0,9
+2425,Samsunspor,338308,Yunus Emre Çift,D,55,23,Türkiye,active,,14,5,0,0,1,0,2,0,15,3,0,16
+2425,Samsunspor,183932,Flavien Tait,M,13,33,France,inactive,,10,7,1,1,6,3,1,0,3,7,0,6
+2425,Samsunspor,365745,Bedirhan Çetin,D,96,20,Türkiye,active,,4,3,0,0,0,0,0,0,3,0,0,1
+2425,Samsunspor,365747,Muhammet Özbaskici,M,20,21,Türkiye,active,,3,3,0,0,1,1,0,0,1,0,0,0
+2425,Samsunspor,395640,Ali Tarkan,D,66,20,,inactive,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,269153,Nanu,D,2,32,Guinea-Bissau,active,,1,1,0,0,0,0,0,0,0,0,0,2
+2425,Samsunspor,365748,Alper Efe Pazar,F,52,21,Türkiye,active,,,,,,,,,,,,,
+2425,Samsunspor,395639,Berat Eser,D,3,20,,inactive,,,,,,,,,,,,,
+2425,Samsunspor,397294,Efe Töruz,G,25,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,266703,Elhadj Bah,D,,25,Guinea,active,,,,,,,,,,,,,
+2425,Samsunspor,376456,Emre Koroglu,M,99,20,,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,403321,Eyup Degirmenci,M,73,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,273991,Halil Yeral,G,45,26,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,379309,Kerem Fidan,D,33,20,,active,,,,,,,,,,,,,
+2425,Samsunspor,379310,Mehmet Kablan,M,71,20,,inactive,,,,,,,,,,,,,
+2425,Samsunspor,365763,Taha Tosun,G,64,21,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Samsunspor,401740,Timur Bulbul,G,48,19,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,324588,Pedro Malheiro,D,79,25,Portugal,active,,33,0,6,4,23,8,9,0,41,13,0,40
+2425,Trabzonspor,265917,Batista Mendy,M,6,26,France,active,,32,3,1,2,28,8,8,1,41,50,0,38
+2425,Trabzonspor,159450,John Lundstram,M,5,32,England,active,,32,9,3,1,23,4,4,0,24,6,0,30
+2425,Trabzonspor,222922,Ugurcan Çakir,G,1,30,Türkiye,active,,32,0,0,0,0,0,3,0,1,12,115,41
+2425,Trabzonspor,293919,Muhammed-Cham Saracevic,M,10,26,Austria,active,,31,17,5,10,37,11,4,0,27,39,0,21
+2425,Trabzonspor,231161,Simon Banza,F,17,30,Congo DR,active,,31,2,19,4,75,36,5,0,62,44,0,36
+2425,Trabzonspor,154647,Edin Visca,M,7,36,Bosnia and Herzegovina,active,,30,5,4,6,62,12,3,1,16,22,0,30
+2425,Trabzonspor,270325,Mustafa Eskihellac,D,19,29,Türkiye,active,,30,2,0,3,25,8,4,0,29,45,0,28
+2425,Trabzonspor,177084,Ozan Tufan,M,11,31,Türkiye,active,,30,11,4,2,29,16,3,0,28,14,0,23
+2425,Trabzonspor,321113,Cihan Canak,F,61,21,Türkiye,active,,23,14,0,1,13,1,2,0,29,14,0,9
+2425,Trabzonspor,169512,Okay Yokuslu,M,35,32,Türkiye,active,,23,3,1,1,13,3,6,0,27,24,0,31
+2425,Trabzonspor,222548,Tony Nwakaeme,F,9,37,Nigeria,active,,20,7,1,4,30,5,4,0,19,15,0,18
+2425,Trabzonspor,326671,Arsenii Batahov,D,44,24,Ukraine,active,,18,0,1,1,8,1,1,0,11,2,0,19
+2425,Trabzonspor,262595,Denis Dragus,F,70,27,Romania,active,,18,7,2,1,21,9,1,0,23,20,0,14
+2425,Trabzonspor,317076,Enis Destan,F,94,24,Türkiye,active,,18,14,0,1,13,6,2,0,10,10,0,6
+2425,Trabzonspor,355367,Arif Bosluk,D,77,23,Türkiye,active,,16,9,0,1,8,3,0,0,10,5,0,12
+2425,Trabzonspor,228267,Oleksandr Zubkov,M,22,30,Ukraine,active,,15,4,6,3,30,15,3,0,15,19,0,17
+2425,Trabzonspor,288490,Danylo Sikan,F,14,25,Ukraine,active,,14,5,3,1,18,7,1,0,26,5,0,13
+2425,Trabzonspor,150541,Stefan Savic,D,15,35,Montenegro,active,,14,2,0,0,3,0,3,0,10,3,0,8
+2425,Trabzonspor,308739,Serdar Saatci,D,29,23,Türkiye,active,,11,6,0,0,2,1,5,0,10,7,0,12
+2425,Trabzonspor,315227,Tim Jabol-Folcarelli,M,26,26,France,active,,7,3,0,0,1,0,0,0,5,3,0,2
+2425,Trabzonspor,17429,Ali Yilmaz,D,84,22,Türkiye,active,,6,4,0,0,1,0,2,0,7,0,0,1
+2425,Trabzonspor,363186,Salih Malkoçoglu,M,74,21,Türkiye,active,,5,2,0,0,4,0,0,0,3,2,0,3
+2425,Trabzonspor,304115,M. Tepe,G,54,25,Türkiye,inactive,,4,0,0,0,0,0,0,0,0,1,11,4
+2425,Trabzonspor,402466,Boran Baskan,M,80,20,Türkiye,active,,1,1,0,0,0,0,0,0,1,1,0,0
+2425,Trabzonspor,284715,Serkan Asan,D,20,27,Türkiye,inactive,,1,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,404648,Taha Ince,D,92,19,Türkiye,active,,1,1,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,31006,Ahmet Yildirim,G,88,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,403233,Ali Eren Öztürk,G,96,18,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,397606,Arda Öztürk,D,21,19,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,403174,Batin Sarsmaz,M,24,18,,inactive,,,,,,,,,,,,,
+2425,Trabzonspor,403336,Erol Çolak,G,99,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,403337,Muhammetcan Aktas,G,90,19,,inactive,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,398045,Onuralp Cakiroglu,F,30,18,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,365027,Onuralp Çevikkan,G,25,20,Türkiye,active,,0,0,0,0,0,0,0,0,0,0,0,0
+2425,Trabzonspor,403176,Umut Besli,F,91,18,,inactive,,,,,,,,,,,,,
+2425,Trabzonspor,403175,Yigithan Çubukcu,M,82,18,Türkiye,active,,,,,,,,,,,,,

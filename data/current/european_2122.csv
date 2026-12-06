@@ -1,0 +1,41 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+2122,2021-07-21,2021-07-21T19:00Z,Galatasaray,UCL qual,uefa.champions_qual,Second Round,A,PSV Eindhoven,1,5,L,played,606303
+2122,2021-07-22,2021-07-22T17:00Z,Sivasspor,UECL qual,uefa.europa.conf_qual,Second Round,A,Petrocub,1,0,W,played,615144
+2122,2021-07-28,2021-07-28T18:00Z,Galatasaray,UCL qual,uefa.champions_qual,Second Round,H,PSV Eindhoven,1,2,L,played,606298
+2122,2021-07-29,2021-07-29T17:00Z,Sivasspor,UECL qual,uefa.europa.conf_qual,Second Round,H,Petrocub,1,0,W,played,615122
+2122,2021-08-05,2021-08-05T18:00Z,Galatasaray,UEL qual,uefa.europa_qual,Third Round,H,St Johnstone,1,1,D,played,615477
+2122,2021-08-05,2021-08-05T17:00Z,Sivasspor,UECL qual,uefa.europa.conf_qual,Third Round,A,Dinamo Batumi,2,1,W,played,616867
+2122,2021-08-05,2021-08-05T17:30Z,Trabzonspor,UECL qual,uefa.europa.conf_qual,Third Round,H,Molde,3,3,D,played,616868
+2122,2021-08-12,2021-08-12T18:00Z,Galatasaray,UEL qual,uefa.europa_qual,Third Round,A,St Johnstone,4,2,W,played,615475
+2122,2021-08-12,2021-08-12T18:00Z,Sivasspor,UECL qual,uefa.europa.conf_qual,Third Round,H,Dinamo Batumi,1,1,D,played,616881
+2122,2021-08-12,2021-08-12T16:00Z,Trabzonspor,UECL qual,uefa.europa.conf_qual,Third Round,A,Molde,1,1,D,played,616886
+2122,2021-08-19,2021-08-19T18:45Z,Fenerbahce,UEL qual,uefa.europa_qual,Playoff Round,H,HJK Helsinki,1,0,W,played,618160
+2122,2021-08-19,2021-08-19T17:00Z,Galatasaray,UEL qual,uefa.europa_qual,Playoff Round,A,Randers FC,1,1,D,played,618163
+2122,2021-08-19,2021-08-19T18:00Z,Sivasspor,UECL qual,uefa.europa.conf_qual,Playoff Round,H,F.C. København,1,2,L,played,618193
+2122,2021-08-19,2021-08-19T17:30Z,Trabzonspor,UECL qual,uefa.europa.conf_qual,Playoff Round,H,AS Roma,1,2,L,played,618203
+2122,2021-08-26,2021-08-26T16:00Z,Fenerbahce,UEL qual,uefa.europa_qual,Playoff Round,A,HJK Helsinki,5,2,W,played,618148
+2122,2021-08-26,2021-08-26T18:00Z,Galatasaray,UEL qual,uefa.europa_qual,Playoff Round,H,Randers FC,2,1,W,played,618152
+2122,2021-08-26,2021-08-26T17:00Z,Sivasspor,UECL qual,uefa.europa.conf_qual,Playoff Round,A,F.C. København,0,5,L,played,618182
+2122,2021-08-26,2021-08-26T17:00Z,Trabzonspor,UECL qual,uefa.europa.conf_qual,Playoff Round,A,AS Roma,0,3,L,played,618187
+2122,2021-09-15,2021-09-15T16:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,Borussia Dortmund,1,2,L,played,618782
+2122,2021-09-16,2021-09-16T19:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Eintracht Frankfurt,1,1,D,played,618796
+2122,2021-09-16,2021-09-16T16:45Z,Galatasaray,UEL,uefa.europa,Group Stage,H,Lazio,1,0,W,played,618842
+2122,2021-09-28,2021-09-28T16:45Z,Besiktas,UCL,uefa.champions,Group Stage,A,Ajax Amsterdam,0,2,L,played,618774
+2122,2021-09-30,2021-09-30T16:45Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Olympiacos,0,3,L,played,618807
+2122,2021-09-30,2021-09-30T19:00Z,Galatasaray,UEL,uefa.europa,Group Stage,A,Marseille,0,0,D,played,618851
+2122,2021-10-19,2021-10-19T16:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,Sporting CP,1,4,L,played,618759
+2122,2021-10-21,2021-10-21T16:45Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Antwerp,2,2,D,played,618857
+2122,2021-10-21,2021-10-21T19:00Z,Galatasaray,UEL,uefa.europa,Group Stage,A,Lokomotiv Moscow,1,0,W,played,618858
+2122,2021-11-03,2021-11-03T20:00Z,Besiktas,UCL,uefa.champions,Group Stage,A,Sporting CP,0,4,L,played,618730
+2122,2021-11-04,2021-11-04T20:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Antwerp,3,0,W,played,618866
+2122,2021-11-04,2021-11-04T17:45Z,Galatasaray,UEL,uefa.europa,Group Stage,H,Lokomotiv Moscow,1,1,D,played,618860
+2122,2021-11-24,2021-11-24T17:45Z,Besiktas,UCL,uefa.champions,Group Stage,H,Ajax Amsterdam,1,2,L,played,618718
+2122,2021-11-25,2021-11-25T20:00Z,Fenerbahce,UEL,uefa.europa,Group Stage,A,Olympiacos,0,1,L,played,618829
+2122,2021-11-25,2021-11-25T17:45Z,Galatasaray,UEL,uefa.europa,Group Stage,H,Marseille,4,2,W,played,618871
+2122,2021-12-07,2021-12-07T20:00Z,Besiktas,UCL,uefa.champions,Group Stage,A,Borussia Dortmund,0,5,L,played,618705
+2122,2021-12-09,2021-12-09T17:45Z,Fenerbahce,UEL,uefa.europa,Group Stage,H,Eintracht Frankfurt,1,1,D,played,618830
+2122,2021-12-09,2021-12-09T20:00Z,Galatasaray,UEL,uefa.europa,Group Stage,A,Lazio,0,0,D,played,618877
+2122,2022-02-17,2022-02-17T17:45Z,Fenerbahce,UECL,uefa.europa.conf,Knockout Round Playoffs,H,Slavia Prague,2,3,L,played,622984
+2122,2022-02-24,2022-02-24T20:00Z,Fenerbahce,UECL,uefa.europa.conf,Knockout Round Playoffs,A,Slavia Prague,2,3,L,played,622972
+2122,2022-03-10,2022-03-10T20:00Z,Galatasaray,UEL,uefa.europa,Round of 16,A,Barcelona,0,0,D,played,632485
+2122,2022-03-17,2022-03-17T17:45Z,Galatasaray,UEL,uefa.europa,Round of 16,H,Barcelona,1,2,L,played,632476

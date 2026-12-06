@@ -1,0 +1,47 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+2627,2026-07-21,2026-07-21T18:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Second Round,H,Gornik Zabrze,1,0,W,played,401877768
+2627,2026-07-22,2026-07-22T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,H,FC Inter Turku,1,1,D,played,401893763
+2627,2026-07-23,2026-07-23T18:00Z,Besiktas,UEL qual,uefa.europa_qual,Second Round,H,FC Midtjylland,1,0,W,played,401878085
+2627,2026-07-29,2026-07-29T18:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Second Round,A,Gornik Zabrze,1,1,D,played,401877767
+2627,2026-07-30,2026-07-30T17:00Z,Besiktas,UEL qual,uefa.europa_qual,Second Round,A,FC Midtjylland,2,0,W,played,401878084
+2627,2026-07-30,2026-07-30T16:00Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,A,FC Inter Turku,0,2,L,played,401893758
+2627,2026-08-05,2026-08-05T18:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Third Round,H,SK Sturm Graz,2,0,W,played,401902674
+2627,2026-08-06,2026-08-06T17:00Z,Besiktas,UEL qual,uefa.europa_qual,Third Round,A,FC Hradec Králové,1,0,W,played,401902936
+2627,2026-08-11,2026-08-11T18:30Z,Fenerbahce,UCL qual,uefa.champions_qual,Third Round,A,SK Sturm Graz,1,0,W,played,401902700
+2627,2026-08-13,2026-08-13T17:00Z,Besiktas,UEL qual,uefa.europa_qual,Third Round,H,FC Hradec Králové,1,0,W,played,401902935
+2627,2026-08-18,2026-08-18T19:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Playoff Round,H,Lyon,1,1,D,played,401909204
+2627,2026-08-20,2026-08-20T17:00Z,Besiktas,UEL qual,uefa.europa_qual,Playoff Round,H,Kauno Zalgiris,3,0,W,played,401909829
+2627,2026-08-20,2026-08-20T17:00Z,Trabzonspor,UEL qual,uefa.europa_qual,Playoff Round,H,Ferencvaros,0,1,L,played,401909832
+2627,2026-08-26,2026-08-26T19:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Playoff Round,A,Lyon,2,1,W,played,401909203
+2627,2026-08-27,2026-08-27T17:00Z,Besiktas,UEL qual,uefa.europa_qual,Playoff Round,A,Kauno Zalgiris,0,1,L,played,401909828
+2627,2026-08-27,2026-08-27T18:30Z,Trabzonspor,UEL qual,uefa.europa_qual,Playoff Round,A,Ferencvaros,0,4,L,played,401909831
+2627,2026-09-09,2026-09-09T19:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,Sporting CP,1,3,L,played,401915447
+2627,2026-09-10,2026-09-10T16:45Z,Fenerbahce,UCL,uefa.champions,League Phase,H,AS Roma,1,1,D,played,401915444
+2627,2026-09-17,2026-09-17T19:00Z,Besiktas,UEL,uefa.europa,League Phase,H,Marseille,4,1,W,played,401915591
+2627,2026-10-13,2026-10-13T19:00Z,Galatasaray,UCL,uefa.champions,League Phase,H,Barcelona,1,4,L,played,401915435
+2627,2026-10-14,2026-10-14T19:00Z,Fenerbahce,UCL,uefa.champions,League Phase,A,Aston Villa,0,6,L,played,401915409
+2627,2026-10-15,2026-10-15T19:00Z,Besiktas,UEL,uefa.europa,League Phase,A,TSG Hoffenheim,3,2,W,played,401915563
+2627,2026-10-15,2026-10-15T16:45Z,Trabzonspor,UECL,uefa.europa.conf,League Phase,A,KuPS Kuopio,4,2,W,played,401915858
+2627,2026-10-20,2026-10-20T16:45Z,Fenerbahce,UCL,uefa.champions,League Phase,H,Slavia Prague,2,2,D,played,401915403
+2627,2026-10-21,2026-10-21T16:45Z,Galatasaray,UCL,uefa.champions,League Phase,A,Lille,4,2,W,played,401915396
+2627,2026-10-22,2026-10-22T19:00Z,Besiktas,UEL,uefa.europa,League Phase,H,Crystal Palace,2,2,D,played,401915553
+2627,2026-10-22,2026-10-22T16:45Z,Trabzonspor,UECL,uefa.europa.conf,League Phase,H,Heart of Midlothian,2,0,W,played,401915745
+2627,2026-11-03,2026-11-03T17:45Z,Galatasaray,UCL,uefa.champions,League Phase,H,VfB Stuttgart,2,0,W,played,401915311
+2627,2026-11-04,2026-11-04T17:45Z,Fenerbahce,UCL,uefa.champions,League Phase,H,Liverpool,3,2,W,played,401915382
+2627,2026-11-05,2026-11-05T20:00Z,Besiktas,UEL,uefa.europa,League Phase,A,Celtic,2,3,L,played,401915522
+2627,2026-11-05,2026-11-05T17:45Z,Trabzonspor,UECL,uefa.europa.conf,League Phase,H,SC Freiburg,0,1,L,played,401915825
+2627,2026-11-24,2026-11-24T17:45Z,Galatasaray,UCL,uefa.champions,League Phase,H,Aston Villa,1,0,W,played,401915300
+2627,2026-11-25,2026-11-25T20:00Z,Fenerbahce,UCL,uefa.champions,League Phase,A,Shakhtar Donetsk,1,0,W,played,401915375
+2627,2026-11-26,2026-11-26T17:45Z,Besiktas,UEL,uefa.europa,League Phase,H,Hapoel Be'er,2,1,W,played,401915506
+2627,2026-11-26,2026-11-26T20:00Z,Trabzonspor,UECL,uefa.europa.conf,League Phase,A,CSKA Sofia,2,1,W,played,401915803
+2627,2026-12-08,2026-12-08T20:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,AEK Athens,,,,scheduled,401915289
+2627,2026-12-09,2026-12-09T20:00Z,Fenerbahce,UCL,uefa.champions,League Phase,A,LASK Linz,,,,scheduled,401915281
+2627,2026-12-10,2026-12-10T20:00Z,Besiktas,UEL,uefa.europa,League Phase,A,Bayer Leverkusen,,,,scheduled,401915492
+2627,2026-12-10,2026-12-10T17:45Z,Trabzonspor,UECL,uefa.europa.conf,League Phase,H,Jablonec,,,,scheduled,401915796
+2627,2026-12-17,2026-12-17T20:00Z,Trabzonspor,UECL,uefa.europa.conf,League Phase,A,Red Star Belgrade,,,,scheduled,401915622
+2627,2027-01-19,2027-01-19T17:45Z,Galatasaray,UCL,uefa.champions,League Phase,H,Feyenoord Rotterdam,,,,scheduled,401915363
+2627,2027-01-20,2027-01-20T17:45Z,Fenerbahce,UCL,uefa.champions,League Phase,H,Villarreal,,,,scheduled,401915277
+2627,2027-01-21,2027-01-21T17:45Z,Besiktas,UEL,uefa.europa,League Phase,H,Union St.-Gilloise,,,,scheduled,401915509
+2627,2027-01-27,2027-01-27T20:00Z,Fenerbahce,UCL,uefa.champions,League Phase,A,Atlético Madrid,,,,scheduled,401915347
+2627,2027-01-27,2027-01-27T20:00Z,Galatasaray,UCL,uefa.champions,League Phase,A,Paris Saint-Germain,,,,scheduled,401915267
+2627,2027-01-28,2027-01-28T20:00Z,Besiktas,UEL,uefa.europa,League Phase,A,Omonia Nicosia,,,,scheduled,401915469

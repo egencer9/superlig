@@ -1,0 +1,57 @@
+season,date,kickoff_utc,team,competition,comp_slug,stage,venue,opponent,gf,ga,result,status,event_id
+2425,2024-07-23,2024-07-23T18:30Z,Fenerbahce,UCL qual,uefa.champions_qual,Second Round,A,FC Lugano,4,3,W,played,715903
+2425,2024-07-25,2024-07-25T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,H,Fiorita,6,1,W,played,716305
+2425,2024-07-25,2024-07-25T16:30Z,Trabzonspor,UEL qual,uefa.europa_qual,Second Round,A,MFK Ruzomberok,2,0,W,played,716246
+2425,2024-07-30,2024-07-30T17:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Second Round,H,FC Lugano,2,1,W,played,715906
+2425,2024-08-01,2024-08-01T18:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Second Round,A,Fiorita,4,0,W,played,716306
+2425,2024-08-01,2024-08-01T17:30Z,Trabzonspor,UEL qual,uefa.europa_qual,Second Round,H,MFK Ruzomberok,1,0,W,played,716257
+2425,2024-08-06,2024-08-06T18:30Z,Fenerbahce,UCL qual,uefa.champions_qual,Third Round,A,Lille,1,2,L,played,717337
+2425,2024-08-08,2024-08-08T16:00Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Third Round,A,Iberia 1999,1,0,W,played,717809
+2425,2024-08-08,2024-08-08T17:00Z,Trabzonspor,UEL qual,uefa.europa_qual,Third Round,H,Rapid Vienna,0,1,L,played,717761
+2425,2024-08-13,2024-08-13T17:00Z,Fenerbahce,UCL qual,uefa.champions_qual,Third Round,H,Lille,1,1,D,played,717344
+2425,2024-08-15,2024-08-15T17:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Third Round,H,Iberia 1999,2,0,W,played,717810
+2425,2024-08-15,2024-08-15T16:00Z,Trabzonspor,UEL qual,uefa.europa_qual,Third Round,A,Rapid Vienna,0,2,L,played,717764
+2425,2024-08-21,2024-08-21T19:00Z,Galatasaray,UCL qual,uefa.champions_qual,Playoff Round,A,Young Boys,2,3,L,played,718511
+2425,2024-08-22,2024-08-22T18:30Z,Besiktas,UEL qual,uefa.europa_qual,Playoff Round,A,FC Lugano,3,3,D,played,718520
+2425,2024-08-22,2024-08-22T18:45Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Playoff Round,A,St Patrick's Athletic,0,0,D,played,719082
+2425,2024-08-22,2024-08-22T19:00Z,Trabzonspor,UECL qual,uefa.europa.conf_qual,Playoff Round,A,St. Gallen,0,0,D,played,719083
+2425,2024-08-27,2024-08-27T19:00Z,Galatasaray,UCL qual,uefa.champions_qual,Playoff Round,H,Young Boys,0,1,L,played,718514
+2425,2024-08-28,2024-08-28T16:00Z,Buyuksehyr,UECL qual,uefa.europa.conf_qual,Playoff Round,H,St Patrick's Athletic,2,0,W,played,719094
+2425,2024-08-29,2024-08-29T18:00Z,Besiktas,UEL qual,uefa.europa_qual,Playoff Round,H,FC Lugano,5,1,W,played,718522
+2425,2024-08-29,2024-08-29T17:00Z,Trabzonspor,UECL qual,uefa.europa.conf_qual,Playoff Round,H,St. Gallen,1,1,D,played,719101
+2425,2024-09-25,2024-09-25T19:00Z,Galatasaray,UEL,uefa.europa,League Phase,H,PAOK,3,1,W,played,720511
+2425,2024-09-26,2024-09-26T19:00Z,Besiktas,UEL,uefa.europa,League Phase,A,Ajax Amsterdam,0,4,L,played,720525
+2425,2024-09-26,2024-09-26T16:45Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Union St.-Gilloise,2,1,W,played,720519
+2425,2024-10-02,2024-10-02T14:30Z,Buyuksehyr,UECL,uefa.europa.conf,League Phase,H,Rapid Vienna,1,2,L,played,720609
+2425,2024-10-03,2024-10-03T19:00Z,Besiktas,UEL,uefa.europa,League Phase,H,Eintracht Frankfurt,1,3,L,played,720542
+2425,2024-10-03,2024-10-03T19:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,FC Twente,1,1,D,played,720538
+2425,2024-10-03,2024-10-03T16:45Z,Galatasaray,UEL,uefa.europa,League Phase,A,Rigas Futbola Skola,2,2,D,played,720528
+2425,2024-10-23,2024-10-23T14:30Z,Galatasaray,UEL,uefa.europa,League Phase,H,IF Elfsborg,4,3,W,played,720545
+2425,2024-10-24,2024-10-24T19:00Z,Besiktas,UEL,uefa.europa,League Phase,A,Lyon,1,0,W,played,720558
+2425,2024-10-24,2024-10-24T16:45Z,Buyuksehyr,UECL,uefa.europa.conf,League Phase,A,NK Celje,1,5,L,played,720636
+2425,2024-10-24,2024-10-24T19:00Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Manchester United,1,1,D,played,720561
+2425,2024-11-06,2024-11-06T15:30Z,Besiktas,UEL,uefa.europa,League Phase,H,Malmö FF,2,1,W,played,720563
+2425,2024-11-07,2024-11-07T20:00Z,Buyuksehyr,UECL,uefa.europa.conf,League Phase,A,F.C. København,2,2,D,played,720662
+2425,2024-11-07,2024-11-07T20:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,AZ Alkmaar,1,3,L,played,720580
+2425,2024-11-07,2024-11-07T17:45Z,Galatasaray,UEL,uefa.europa,League Phase,H,Tottenham Hotspur,3,2,W,played,720564
+2425,2024-11-27,2024-11-27T15:30Z,Buyuksehyr,UECL,uefa.europa.conf,League Phase,H,Petrocub,1,1,D,played,720663
+2425,2024-11-28,2024-11-28T17:45Z,Besiktas,UEL,uefa.europa,League Phase,H,Maccabi Tel-Aviv,1,3,L,played,720583
+2425,2024-11-28,2024-11-28T20:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,Slavia Prague,2,1,W,played,720598
+2425,2024-11-28,2024-11-28T17:45Z,Galatasaray,UEL,uefa.europa,League Phase,A,AZ Alkmaar,1,1,D,played,720581
+2425,2024-12-11,2024-12-11T15:30Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Athletic Club,0,2,L,played,720599
+2425,2024-12-12,2024-12-12T20:00Z,Besiktas,UEL,uefa.europa,League Phase,A,Bodo/Glimt,1,2,L,played,720470
+2425,2024-12-12,2024-12-12T17:45Z,Buyuksehyr,UECL,uefa.europa.conf,League Phase,H,1. FC Heidenheim 1846,3,1,W,played,720682
+2425,2024-12-12,2024-12-12T17:45Z,Galatasaray,UEL,uefa.europa,League Phase,A,Malmö FF,2,2,D,played,720605
+2425,2024-12-19,2024-12-19T20:00Z,Buyuksehyr,UECL,uefa.europa.conf,League Phase,A,Cercle Brugge KSV,1,1,D,played,720709
+2425,2025-01-21,2025-01-21T15:30Z,Galatasaray,UEL,uefa.europa,League Phase,H,Dynamo Kyiv,3,3,D,played,720473
+2425,2025-01-22,2025-01-22T15:30Z,Besiktas,UEL,uefa.europa,League Phase,H,Athletic Club,4,1,W,played,720474
+2425,2025-01-23,2025-01-23T17:45Z,Fenerbahce,UEL,uefa.europa,League Phase,H,Lyon,0,0,D,played,720481
+2425,2025-01-30,2025-01-30T20:00Z,Besiktas,UEL,uefa.europa,League Phase,A,FC Twente,0,1,L,played,720495
+2425,2025-01-30,2025-01-30T20:00Z,Fenerbahce,UEL,uefa.europa,League Phase,A,FC Midtjylland,2,2,D,played,720494
+2425,2025-01-30,2025-01-30T20:00Z,Galatasaray,UEL,uefa.europa,League Phase,A,Ajax Amsterdam,1,2,L,played,720491
+2425,2025-02-13,2025-02-13T17:45Z,Fenerbahce,UEL,uefa.europa,Knockout Round Playoffs,H,Anderlecht,3,0,W,played,732206
+2425,2025-02-13,2025-02-13T20:00Z,Galatasaray,UEL,uefa.europa,Knockout Round Playoffs,A,AZ Alkmaar,1,4,L,played,732201
+2425,2025-02-20,2025-02-20T20:00Z,Fenerbahce,UEL,uefa.europa,Knockout Round Playoffs,A,Anderlecht,2,2,D,played,732210
+2425,2025-02-20,2025-02-20T17:45Z,Galatasaray,UEL,uefa.europa,Knockout Round Playoffs,H,AZ Alkmaar,2,2,D,played,732209
+2425,2025-03-06,2025-03-06T17:45Z,Fenerbahce,UEL,uefa.europa,Round of 16,H,Rangers,1,3,L,played,733621
+2425,2025-03-13,2025-03-13T20:00Z,Fenerbahce,UEL,uefa.europa,Round of 16,A,Rangers,2,0,W,played,733629
